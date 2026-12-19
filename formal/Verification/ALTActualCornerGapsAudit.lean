@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualCornerGaps
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTUnitarySplit.exists_unitary_split
+#print axioms ALTCornerUnitarySplit.fixes_right_of_average
+#print axioms ALTCornerUnitarySplit.exists_corner_split
+#print axioms ALTDiagonalCheeger.nonnegative_diagonal_gap
+#print axioms ALTDiagonalCheeger.diagonal_mean_gap
+#print axioms ALTSpectralCheeger.hermitian_gap
+#print axioms ALTComplexCheeger.complex_gap
+#print axioms ALTCornerGapFrame.compressed_le_pair
+#print axioms ALTCornerGapFrame.exact_corner_pair_gap
+#print axioms ALTActualCornerGaps.actual_corners_with_scalar_gap

@@ -1,0 +1,10 @@
+import VidickWirePromiseTheorem
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ALTFiniteReconstruction.coordinate_reconstruction
+#print axioms PrecisionCoordinateReconstruction.ambient_of_coordinate_reconstruction
+#print axioms VidickWirePromiseTheorem.pinned_ambient_reconstruction
+#print axioms VidickWirePromiseTheorem.wire_promise_re_complete
+#print axioms VidickWirePromiseTheorem.halt_wire_reduction
+#print axioms VidickWirePromiseTheorem.universal_game_gap_semidecider

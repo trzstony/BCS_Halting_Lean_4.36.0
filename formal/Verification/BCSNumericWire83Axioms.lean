@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.NumericMachineWireComputability
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms NumericMachineWireRows.rows_exact
+#print axioms NumericMachineWireRows.positiveRows_exact
+#print axioms NumericMachineWireComputability.rows_computable
+#print axioms NumericMachineWireComputability.positiveRows_computable

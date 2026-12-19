@@ -1,0 +1,28 @@
+import Papers.LowTotalDegree.TupleChargedAnswerReduction
+import Papers.LowTotalDegree.TupleChargedLineSampler
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms chargedBinaryTails_exact
+#print axioms chargedBinaryTails_cost
+#print axioms chargedResidueMul_exact
+#print axioms chargedResidueMul_cost
+#print axioms chargedResidueInv_exact
+#print axioms chargedResidueInv_cost
+#print axioms chargedResidueDiv_exact
+#print axioms chargedResidueDiv_cost
+#print axioms chargedFieldExpr_exact
+#print axioms chargedFieldExpr_cost
+#print axioms chosenFieldOpCharge_cubic
+#print axioms chargedFiveCore_exact
+#print axioms chargedFiveCore_cost
+#print axioms searchedVerifierCoreCharged_exact
+#print axioms searchedVerifierCoreCharged_cost
+#print axioms chargedSearchModulus_exact
+#print axioms chargedSearchModulus_cost
+#print axioms chargedSearchedAnswerVerifier_exact
+#print axioms chargedSearchedAnswerVerifier_cost
+
+#print axioms chargedLineRepresentative_exact
+#print axioms chargedLineRepresentative_cost
+#print axioms searchedChargedLineRun

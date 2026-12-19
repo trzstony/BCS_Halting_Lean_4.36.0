@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.FixedPrecisionCompiler
+
+open Papers.LowTotalDegree.BCSHalting.FixedPrecisionCompiler
+
+#print axioms reduce_with_uniform_precision
+#print axioms counterexamples_at_unbounded_precisions

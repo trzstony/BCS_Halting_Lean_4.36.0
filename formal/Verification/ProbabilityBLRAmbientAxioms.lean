@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientSigns
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ProbabilityBLRNormalMass.complete_hamming
+#print axioms ProbabilityBLRAmbientProjections.operator_starProjection
+#print axioms ProbabilityBLRAmbientProjections.projectionJoin_isLUB
+#print axioms ProbabilityBLRAmbientCorrection.projection_hamming_complete
+#print axioms ProbabilityBLRAmbientCorrection.correction_and_separation
+#print axioms ProbabilityBLRAmbientSigns.existsUnique_projection_of_sign
+#print axioms ProbabilityBLRAmbientSigns.fromProj_symmDiff
+#print axioms ProbabilityBLRAmbientSigns.fromProj_action
+#print axioms ProbabilityBLRAmbientSigns.sign_hamming_eq_trace

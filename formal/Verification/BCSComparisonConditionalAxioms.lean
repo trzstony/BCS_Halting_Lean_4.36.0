@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonFourierEffects
+import Papers.LowTotalDegree.BCSHalting.FiniteConditionalProjection
+import Papers.LowTotalDegree.BCSHalting.BinaryAffineExtraction
+import Papers.LowTotalDegree.BCSHalting.TraceCharacter
+
+#print axioms Papers.LowTotalDegree.BCSHalting.sum_fourierEffects_le_one
+#print axioms Papers.LowTotalDegree.BCSHalting.exists_completed_fourierMeasurement
+#print axioms Papers.LowTotalDegree.BCSHalting.FiniteConditionalProjection.mean_weighted_sum
+#print axioms Papers.LowTotalDegree.BCSHalting.FiniteConditionalProjection.residual_orthogonal
+#print axioms Papers.LowTotalDegree.BCSHalting.FiniteConditionalProjection.pythagoras
+#print axioms Papers.LowTotalDegree.BCSHalting.BinaryAffineExtraction.exists_extract
+
+#print axioms Papers.LowTotalDegree.BCSHalting.TraceCharacter.sum_sign
+#print axioms Papers.LowTotalDegree.BCSHalting.TraceCharacter.sum_sign_mul

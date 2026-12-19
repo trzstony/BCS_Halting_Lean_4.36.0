@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.RobinsonPeriodDescent
+#print axioms Papers.LowTotalDegree.BCSHalting.Wang.no_horizontal_period_of_hierarchy
+#print axioms Papers.LowTotalDegree.BCSHalting.Robinson.decodeParent_children
+#print axioms Papers.LowTotalDegree.BCSHalting.Robinson.no_independent_periods
+#print axioms Papers.LowTotalDegree.BCSHalting.Robinson.no_independent_tile_periods

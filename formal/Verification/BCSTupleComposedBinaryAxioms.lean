@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.TupleComposedBinaryVerifier
+import Papers.LowTotalDegree.TupleComposedBinaryBudget
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms chargedBinaryQuestion_exact
+#print axioms chargedBinaryQuestion_cost
+#print axioms chargedBinaryDraw_eq_with
+#print axioms chargedBinaryDrawWith_exact
+#print axioms composedBinaryReject_exact
+#print axioms composedBinary_answer_soundness
+#print axioms eval_binaryCompositePolynomial
+#print axioms chargedBinaryDraw_cost
+#print axioms chargedBinaryDraw_poly_in_source_size

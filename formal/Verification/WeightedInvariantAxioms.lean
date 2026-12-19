@@ -1,0 +1,31 @@
+import Papers.LowTotalDegree.BCSHalting.WeightedSmoothingRealization
+import Papers.LowTotalDegree.BCSHalting.WeightedInvariantBoundedClosure
+import Papers.LowTotalDegree.BCSHalting.WeightedCompletedLaziness
+import Papers.LowTotalDegree.BCSHalting.WeightedFixedDenseAlgebra
+open Papers.LowTotalDegree.BCSHalting.WeightedInvariant
+open Papers.LowTotalDegree.BCSHalting.WeightedFixedVonNeumann
+
+#print axioms dirichletSq_mul_le
+#print axioms dirichletSq_le_massSq
+#print axioms mkClass_eq_iff
+#print axioms energyNull_congr
+#print axioms mem_invariantAlgebra_iff
+#print axioms traceLimit_exists
+#print axioms trace_faithful
+#print axioms innerCore
+#print axioms dirichletSq_trace
+#print axioms mem_invariantAlgebra_iff_fixed
+#print axioms norm_completeClass_limit
+#print axioms weightedTestLift_bound
+#print axioms weightedTestLift_distance
+#print axioms denseWalk_norm_le
+#print axioms completedWalk_class_pow
+#print axioms dirichletSq_le_massSq_of_lazy
+#print axioms reversible_inner_trace
+#print axioms completedWalk_contracts
+#print axioms completedWalk_nonneg_of_lazy
+#print axioms fixed_set_eq_projectionCommutant_of_dense
+#print axioms completeClass_distance_limit
+#print axioms constrainedBall_isClosed
+#print axioms completed_energy_limit
+#print axioms actualRealization

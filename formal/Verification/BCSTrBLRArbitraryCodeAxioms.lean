@@ -1,0 +1,3 @@
+import Papers.LowTotalDegree.BCSHalting.TracialBLRArbitraryCode
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialBLRArbitraryCode.correction_actual

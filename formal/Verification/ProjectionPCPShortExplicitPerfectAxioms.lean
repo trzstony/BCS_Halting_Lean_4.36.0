@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.ProjectionPCPShortExplicitPerfect
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortExplicitPerfect.local_deterministic
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortExplicitPerfect.perfect_explicit_tables
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortExplicitPerfect.perfect_explicit_game

@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.TracialArbitrarySignCorrection
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialArbitrarySignCorrection.pair_defect_lipschitz
+#print axioms TracialArbitrarySignCorrection.reduce_arbitrary_correction

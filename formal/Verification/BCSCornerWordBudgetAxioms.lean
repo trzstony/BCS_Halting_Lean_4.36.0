@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.CornerWordTable
+import Papers.LowTotalDegree.BCSHalting.CornerBasisTransfer
+import Papers.LowTotalDegree.BCSHalting.PrecisionTripleBudget
+open Papers.LowTotalDegree.BCSHalting
+#print axioms PrecisionTripleBudget.measured_triple
+#print axioms PrecisionTripleBudget.normalized_triple_sum_budget
+#print axioms CornerWordTable.projected_energy
+#print axioms CornerWordTable.exists_envelope
+#print axioms CornerBasisTransfer.unitary_word
+#print axioms CornerBasisTransfer.mass_distance

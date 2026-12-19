@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionHComponent
+import Papers.LowTotalDegree.BCSHalting.PrecisionHBoundary
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionHLocal.target_bound
+#print axioms PrecisionHLocal.exists_local_slack
+#print axioms PrecisionHPolar.weighted_polarCost
+#print axioms PrecisionHPolar.conjugate_polar_error
+#print axioms PrecisionHSelected.exists_cost
+#print axioms PrecisionHSelected.selected_h_polars
+#print axioms PrecisionHPolarBound.bound_after_polars
+#print axioms PrecisionHComponent.uniform_selected_h
+#print axioms PrecisionHBoundary.mean_signed_sq
+#print axioms PrecisionHBoundary.energy_from_commuting_signed

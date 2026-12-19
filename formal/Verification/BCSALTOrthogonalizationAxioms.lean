@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.ALTTheorem34
+import Papers.LowTotalDegree.BCSHalting.ALTOrthogonalPieces
+import Papers.LowTotalDegree.BCSHalting.ALTStackedFamily
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ALTStretchLogDet.stretch_logdet_deriv
+#print axioms ALTStretchCube.exists_small_curvature
+#print axioms ALTStretchChoice.exists_stretch_small_leakage
+#print axioms ALTPartialPolarLipschitz.partial_polar_lipschitz
+#print axioms ALTSupportedPolar.exists_supported_polar
+#print axioms ALTPartitionRound.round_partial_isometry
+#print axioms ALTTheorem34Square.orthogonalize_supported_square
+#print axioms ALTStretchedPolarChoice.exists_stretched_polar
+#print axioms ALTTheorem34.orthogonalize
+#print axioms ALTOrthogonalPieces.orthogonal_pieces
+#print axioms ALTStackedFamily.exists_column_stack

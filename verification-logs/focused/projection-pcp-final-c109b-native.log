@@ -1,0 +1,3326 @@
+⚠ [8195/8261] Replayed Papers.LowTotalDegree.BCSHalting.VidickDilation
+warning: Papers/LowTotalDegree/BCSHalting/VidickDilation.lean:170:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+ℹ [11599/11623] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORFourier
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFourier.lean:149:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORFourier.fourierBias_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFourier.lean:149:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11601/11623] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORSampler
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORSampler.lean:277:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORSampler.rawEdgeBias_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORSampler.lean:277:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORSampler.lean:278:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORSampler.rawBias_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORSampler.lean:278:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11603/11623] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORNormalize
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNormalize.lean:92:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORNormalize.foldedBias_eq_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNormalize.lean:92:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNormalize.lean:93:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORNormalize.totalAbs_le_weight_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNormalize.lean:93:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNormalize.lean:94:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORNormalize.rawBias_le_totalAbs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNormalize.lean:94:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11605/11623] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORFolded
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:198:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORFolded.normalization_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:198:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:279:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORFolded.coordinate_normalized_bias' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:279:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:280:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORFolded.normalizedBias_eq_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:280:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:281:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORFolded.normalizedBias_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORFolded.lean:281:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11607/11623] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORCoordinates
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORCoordinates.lean:123:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORCoordinates.oddImage_pos_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORCoordinates.lean:123:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORCoordinates.lean:124:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORCoordinates.one_div_level_le_projectionChance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORCoordinates.lean:124:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11613/11623] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORDecoder
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORDecoder.lean:195:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORDecoder.reduceRight_expect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORDecoder.lean:195:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORDecoder.lean:196:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORDecoder.projectionChance_eq_povm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORDecoder.lean:196:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORDecoder.lean:197:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORDecoder.decodedMass_le_entangledValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORDecoder.lean:197:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11615/11623] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORSoundness
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORSoundness.lean:158:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORSoundness.normalized_projection_bias_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORSoundness.lean:158:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+⚠ [11635/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part01
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:38:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:86:4: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:86:8: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:86:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:190:2: `simp [winningEffect, outcomeProbability, Matrix.mul_sum,
+    Matrix.trace_sum]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:192:2: `apply Finset.sum_congr rfl`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 190!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:190:2: `simp [winningEffect, outcomeProbability, Matrix.mul_sum,
+    Matrix.trace_sum]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:193:2: `intro a _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 190!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:190:2: `simp [winningEffect, outcomeProbability, Matrix.mul_sum,
+    Matrix.trace_sum]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:194:2: `apply Finset.sum_congr rfl`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 190!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:190:2: `simp [winningEffect, outcomeProbability, Matrix.mul_sum,
+    Matrix.trace_sum]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:195:2: `intro b _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 190!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:221:8: `posSemidef_blockDiagonal'` does not use the following hypotheses in its type:
+  • [Fintype ι] (#2)
+  • [(j : ι) → Fintype (d j)] (#5)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:254:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype J] [DecidableEq J] in⏎⏎theorem mixtureMatchedIndex_injective (S : J → Strategy G) :⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:300:8: `mixtureBlockMatrix_posSemidef` does not use the following hypothesis in its type:
+  • [Fintype J] (#10)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:1178:8: `posSemidef_hermitian_sandwich` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:1185:8: `shifted_posSemidef_matrix_posDef` does not use the following hypothesis in its type:
+  • [Fintype d] (#2)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:1201:8: `matrix_weighted_centered` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:1201:8: `matrix_weighted_centered` does not use the following hypothesis in its type:
+  • [Fintype d] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:1212:8: `weighted_positive_matrix_mean` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:1212:8: `weighted_positive_matrix_mean` does not use the following hypothesis in its type:
+  • [Fintype d] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:2065:8: `posSemidef_kernel_of_sub_posSemidef` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:2127:8: `refinement_complement_posSemidef` does not use the following hypotheses in its type:
+  • [DecidableEq ι] (#4)
+  • [DecidableEq d] (#6)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:2127:8: `refinement_complement_posSemidef` does not use the following hypothesis in its type:
+  • [Fintype d] (#5)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:2152:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:2361:8: `purifiedRefinementCore_compression` does not use the following hypothesis in its type:
+  • [DecidableEq ι] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:2469:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:2960:8: `conditionedEffects_postselection_sum` does not use the following hypotheses in its type:
+  • [DecidableEq A] (#9)
+  • [DecidableEq B] (#10)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:3061:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:3061:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:3062:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:3062:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:3064:8: `fullQuestionConditionedBornMass_eq` does not use the following hypotheses in its type:
+  • [DecidableEq A] (#9)
+  • [DecidableEq B] (#10)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:3147:8: `fullSubsetHistory_mass_eq_postselection` does not use the following hypotheses in its type:
+  • [DecidableEq A] (#9)
+  • [DecidableEq B] (#10)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:3469:8: `bochner_integral_posSemidef` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:4424:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:4568:8: `matrixLogEntropy_born_nonpos_left` does not use the following hypothesis in its type:
+  • [DecidableEq dB] (#6)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:4592:8: `matrixLogEntropy_born_nonpos_right` does not use the following hypothesis in its type:
+  • [DecidableEq dA] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:5705:8: `sharedThresholdDiagonal_eq_block` does not use the following hypotheses in its type:
+  • [Fintype κ] (#3)
+  • [Fintype d] (#4)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:5745:8: `projectorProduct_hilbertSchmidt_trace` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:5765:8: `weightedProjectorProduct_hilbertSchmidt_trace` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:6357:2: `simp [Matrix.trace, Matrix.mul_apply,
+    Matrix.diagonal_apply, Matrix.transpose_apply,
+    mul_assoc, mul_left_comm, mul_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:6360:2: `rw [Finset.sum_comm]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 6357!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:6537:29: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7568:8: `simp [LU, LV,
+          harmonicTargetLiftUnitary_apply,
+          schmidtVector_apply,
+          Fintype.sum_prod_type,
+          mul_assoc, mul_comm, mul_left_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7568:8: Try this:
+  [apply] simp only [ite_mul, zero_mul, mul_ite, mul_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7573:8: `rw [Finset.mul_sum]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7568!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7568:8: `simp [LU, LV,
+          harmonicTargetLiftUnitary_apply,
+          schmidtVector_apply,
+          Fintype.sum_prod_type,
+          mul_assoc, mul_comm, mul_left_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7568:8: Try this:
+  [apply] simp only [ite_mul, zero_mul, mul_ite, mul_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7574:8: `apply Finset.sum_congr rfl`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7568!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7568:8: `simp [LU, LV,
+          harmonicTargetLiftUnitary_apply,
+          schmidtVector_apply,
+          Fintype.sum_prod_type,
+          mul_assoc, mul_comm, mul_left_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7568:8: Try this:
+  [apply] simp only [ite_mul, zero_mul, mul_ite, mul_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7575:8: `intro k _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7568!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7862:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7890:2: `simp [spectralPartitionPOVM,
+    spectralAtomOverlap,
+    Matrix.sum_mul, Matrix.mul_sum,
+    Matrix.trace_sum]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:7894:2: `rw [Finset.sum_comm]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7890!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8036:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8267:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8343:29: `Set.restrict` has been deprecated: Use `Set.domRestrict` instead
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8530:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8572:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8575:8: `dSVProjectorSquaredDifference_trace` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8601:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8664:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part01.lean:8688:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+⚠ [11637/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part02
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:24:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:242:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:553:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:748:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem markedFirst_mem (rank : α ≃ Fin (Fintype.card α))⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:759:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem markedFirst_rank (rank : α ≃ Fin (Fintype.card α))⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:769:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem markedFirst_rank_le (rank : α ≃ Fin (Fintype.card α))⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:779:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem markedFirst_eq_of_mem_of_rank_le⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:793:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem markedFirst_subset_eq_of_mem⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:885:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                      ↓
+  ⏎omit [Fintype α] in⏎⏎theorem swap_mem_iff_of_mem {marked : Finset α} {x y : α}⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1188:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq β] in⏎⏎theorem rationalNumerator_le_denominator⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1197:8: `rationalMarked_card` does not use the following hypothesis in its type:
+  • [DecidableEq β] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1221:8: `rationalMarked_nonempty` does not use the following hypothesis in its type:
+  • [DecidableEq β] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1692:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype ι] [DecidableEq ι] in⏎⏎theorem distributionFloorNumerator_cast_le⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1702:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype ι] [DecidableEq ι] in⏎⏎theorem distributionFloorProbability_le⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1713:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype ι] [DecidableEq ι] in⏎⏎theorem distributionFloorProbability_error_lt⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1731:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq ι] in⏎⏎theorem distributionFloorNumerator_sum_le⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1767:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq ι] in⏎⏎theorem distributionFloorResidual_probability_eq_sum⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1872:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype ι] [DecidableEq ι] in⏎⏎theorem finite_log_sum_inequality⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:1941:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq ι] in⏎⏎theorem finite_relative_entropy_data_processing⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2001:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype ι] [DecidableEq ι] in⏎⏎theorem jointFirstMarginal_nonneg⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2009:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq ι] in⏎⏎theorem jointFirstMarginal_sum (joint : ι × κ → ℝ) :⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2016:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype ι] [DecidableEq ι] in⏎⏎theorem jointFirstMarginal_absolute_continuity⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2034:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype ι] [DecidableEq ι] in⏎⏎theorem jointConditional_sum⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2044:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq ι] in⏎⏎theorem finite_relative_entropy_joint_chain_rule⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2464:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2763:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:2898:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4084:8: `reindexedMatrixQuadratic` does not use the following hypothesis in its type:
+  • [DecidableEq d] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4126:8: `purificationJointEffect_submatrix` does not use the following hypotheses in its type:
+  • [Fintype dA] (#3)
+  • [Fintype dB] (#4)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4418:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4487:8: `dSVUniformDensityPhysicalAsync_doubleProductSum` does not use the following hypotheses in its type:
+  • [DecidableEq β] (#7)
+  • [DecidableEq γ] (#9)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4617:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4622:8: `dSVUniformDensityPhysicalMatched_doubleTensorSourceFactor` does not use the following hypothesis in its type:
+  • [DecidableEq β] (#6)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4722:2: `simp [dSVUniformDensityPhysicalAsyncSigmaContinuation,
+    dSVUniformDensityCorrectedMatchedSigmaWeightedResidual,
+    coherentSharedRandomControlledUnitary,
+    localUnitaryAction, Matrix.mulVec, dotProduct,
+    Matrix.kroneckerMap_apply, Matrix.blockDiagonal'_apply,
+    Fintype.sum_prod_type, Fintype.sum_sigma,
+    mul_assoc, mul_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:4729:2: `simp_rw [Finset.mul_sum]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4722!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:7277:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:7591:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:7622:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:7751:8: `dSVDensityRationalPublicBucketCoherentPhaseSigmaReset_distance_sq` does not use the following hypothesis in its type:
+  • [DecidableEq I] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part02.lean:8117:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [11639/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part03
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:24:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:87:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:98:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:300:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:303:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:321:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1249:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem fairPartitionWeight_sum :⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1255:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem reversePartitionWeight_nonneg (s : Finset α) :⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1265:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎@[simp] theorem reversePartitionWeight_empty :⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1271:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq α] in⏎⏎theorem reversePartitionWeight_pos_iff⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1295:43: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1307:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1675:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1809:8: `fullHistoryAtomBornMass_sum` does not use the following hypotheses in its type:
+  • [DecidableEq A] (#9)
+  • [DecidableEq B] (#10)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1825:8: `fullHistoryAtomEntropy_le` does not use the following hypotheses in its type:
+  • [DecidableEq A] (#9)
+  • [DecidableEq B] (#10)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:1874:8: `fullHistoryAliceEntropyPotential_lower_bound` does not use the following hypotheses in its type:
+  • [DecidableEq A] (#9)
+  • [DecidableEq B] (#10)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:2082:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:2579:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:3052:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:4136:8: `finiteLocalPurificationJointMatrix_compression` does not use the following hypotheses in its type:
+  • [DecidableEq eA] (#13)
+  • [DecidableEq eB] (#14)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:4357:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:5376:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:5678:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:5704:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:5707:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:5962:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype J] [DecidableEq J] in⏎⏎theorem flaggedQuestionWeight_nonneg⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:5972:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq J] in⏎⏎theorem flaggedQuestionWeight_sum⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6192:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6444:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6444:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6446:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6446:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6485:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6485:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6487:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6487:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6855:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq ι] in⏎⏎theorem allWinMass_le_postselectionMass⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:6864:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                          ↓
+  ⏎omit [DecidableEq ι] in⏎⏎theorem postselectionMass_le_one⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7019:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7160:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7651:8: `fullCoordinateAcceptedPostselectedMass_eq` does not use the following hypotheses in its type:
+  • [DecidableEq A] (#9)
+  • [DecidableEq B] (#10)
+
+Consider removing these hypotheses and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7700:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7755:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7927:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7957:4: `simp [EuclideanSpace.norm_sq_eq, taggedTensorVector,
+      Fintype.sum_prod_type, Fintype.sum_sum_type, Fintype.sum_sigma]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7957:4: Try this:
+  [apply] simp only [norm_nonneg, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, pow_left_inj₀]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7959:4: `calc
+  _ =
+      ∑ a : ι r,
+        ∑ rB : R, ∑ b : ι rB, ‖if hA : (r : R) = r then if hB : rB = r then z (hA ▸ a, hB ▸ b) else 0 else 0‖ ^ 2 :=
+    by
+    apply Fintype.sum_eq_single r
+    intro rA hA
+    simp [hA]
+  _ = ∑ a : ι r, ∑ rB : R, ∑ b : ι rB, ‖if hB : rB = r then z (a, hB ▸ b) else 0‖ ^ 2 := by simp
+  _ = ∑ a : ι r, ∑ b : ι r, ‖if hB : (r : R) = r then z (a, hB ▸ b) else 0‖ ^ 2 :=
+    by
+    apply Finset.sum_congr rfl
+    intro a _
+    apply Fintype.sum_eq_single r
+    intro rB hB
+    simp [hB]
+  _ = _ := by simp`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7957!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:7982:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                           ↓
+  ⏎omit [Fintype R] [∀ r, Fintype (ι r)] in⏎⏎theorem taggedTensorVector_sub⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8029:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8223:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8523:8: `groupedMass_nonneg` does not use the following hypothesis in its type:
+  • [Fintype κ] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8531:8: `groupedMass_absolute_continuity` does not use the following hypothesis in its type:
+  • [Fintype κ] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8550:8: `groupedMass_comp` does not use the following hypothesis in its type:
+  • [Fintype θ] (#6)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8668:8: `reversePartition_relativeEntropy_budget` does not use the following hypothesis in its type:
+  • [DecidableEq M] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8726:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part03.lean:8812:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+⚠ [11641/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part04
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:23:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:36:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:284:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:304:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:645:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:897:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:1555:8: `exactAliceConditionalMatrix_eq_joint` does not use the following hypothesis in its type:
+  • [Fintype d] (#10)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:1638:8: `exactBobConditionalMatrix_eq_joint` does not use the following hypothesis in its type:
+  • [Fintype d] (#10)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:1826:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:2150:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:2335:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:2477:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:2633:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:2891:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3180:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3208:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3211:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3296:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3327:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3403:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3431:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3495:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:3724:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:4130:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:4386:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:4980:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5080:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5080:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5447:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5676:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5750:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5756:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5776:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5782:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:5795:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6088:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6253:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6364:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6636:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6724:8: `exactSigmaFinCutTransport` does not use the following hypothesis in its type:
+  • [DecidableEq M] (#2)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6736:8: `exactSigmaSideRankTransport` does not use the following hypothesis in its type:
+  • [DecidableEq M] (#2)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6751:4: `simp [Equiv.trans_apply]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6751:4: Try this:
+  [apply] simp only [finCongr_refl, Equiv.trans_refl, Equiv.trans_apply, EmbeddingLike.apply_eq_iff_eq]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6752:4: `apply Subtype.ext`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 6751!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:6984:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7221:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7549:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7723:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7912:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7943:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7956:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7964:8: `exactFixedQuestionPrefix_insert_iff` does not use the following hypothesis in its type:
+  • [DecidableEq T] (#2)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:7999:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8286:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8286:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8417:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8520:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8626:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8666:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8666:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8666:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8689:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8732:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part04.lean:8803:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [11643/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part05
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:23:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:37:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:228:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:230:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:252:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:254:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:263:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:309:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:311:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:333:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:335:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:344:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:409:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:952:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1015:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1020:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1021:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1022:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1023:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1024:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1027:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1048:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1053:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1054:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1055:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1056:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1057:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1060:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1082:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1082:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1107:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1107:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1165:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1166:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1168:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1190:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1191:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1193:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1238:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1253:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1249:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1254:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1257:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1303:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1318:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1314:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1319:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1322:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1509:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1678:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1678:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1680:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1681:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1740:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1740:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1742:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1743:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1808:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1808:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1814:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1815:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1880:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1880:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1886:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1887:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1897:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1924:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1931:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1932:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1933:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1934:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1935:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1938:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1961:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1968:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1969:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1970:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1971:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1972:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1975:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1998:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:1998:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2002:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2002:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2024:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2024:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2028:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2028:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2104:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2155:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2155:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2158:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2158:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2217:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2422:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2475:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2909:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:2970:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3073:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3276:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3331:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3581:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3739:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3739:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3748:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3748:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3802:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3802:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3811:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3811:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3821:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3964:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3964:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3973:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:3973:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4028:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4028:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4037:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4037:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4159:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4260:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4261:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4263:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4263:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4346:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4404:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4462:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4526:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4659:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:4931:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:5174:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:5219:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:5321:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:5350:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:5942:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:5964:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:5952:8: `exactReversePartitionInverseCard_le` does not use the following hypothesis in its type:
+  • [DecidableEq M] (#3)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:6828:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:6830:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:6848:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:6865:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: `simp [mul_ite, ite_mul, mul_assoc, Finset.sum_mul]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: Try this:
+  [apply] simp only [mul_ite, ite_mul, zero_mul, mul_zero, ofReal_inv, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7215:8: `simp_rw [Finset.mul_sum]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7213!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: `simp [mul_ite, ite_mul, mul_assoc, Finset.sum_mul]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: Try this:
+  [apply] simp only [mul_ite, ite_mul, zero_mul, mul_zero, ofReal_inv, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7216:8: `apply Finset.sum_congr rfl`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7213!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: `simp [mul_ite, ite_mul, mul_assoc, Finset.sum_mul]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: Try this:
+  [apply] simp only [mul_ite, ite_mul, zero_mul, mul_zero, ofReal_inv, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7217:8: `intro x _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7213!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: `simp [mul_ite, ite_mul, mul_assoc, Finset.sum_mul]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: Try this:
+  [apply] simp only [mul_ite, ite_mul, zero_mul, mul_zero, ofReal_inv, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7218:8: `apply Finset.sum_congr rfl`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7213!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: `simp [mul_ite, ite_mul, mul_assoc, Finset.sum_mul]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7213:6: Try this:
+  [apply] simp only [mul_ite, ite_mul, zero_mul, mul_zero, ofReal_inv, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7219:8: `intro y _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7213!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7954:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:7960:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8170:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8520:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8599:27: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8630:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8630:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8634:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8634:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8744:4: `simp [zero_r]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8745:4: `positivity`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8744!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8747:4: `simp [zero_s]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part05.lean:8748:4: `positivity`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8747!
+⚠ [11645/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part06
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:23:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:1440:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:1837:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:2069:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:2125:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:2394:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:2405:8: `exactIndependentCoordinateQuestion_marginal` does not use the following hypothesis in its type:
+  • [Fintype V] (#7)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:2595:8: `exactGroupedMass_equiv` does not use the following hypothesis in its type:
+  • [Fintype V] (#6)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:3390:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:3500:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:3619:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:3720:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:3728:8: `finiteSupportedConditionalHistoryReferenceFirstMarginal_eq` does not use the following hypothesis in its type:
+  • [Fintype I] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:3773:8: `finiteSupportedConditionalHistoryReferenceConditional_eq` does not use the following hypothesis in its type:
+  • [Fintype I] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:3860:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4214:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4640:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4648:8: `groupedMass_product_injective_seed` does not use the following hypotheses in its type:
+  • [Fintype C] (#7)
+  • [Fintype T] (#8)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4666:2: `simp [injective.eq_iff]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4666:2: Try this:
+  [apply] simp only [Prod.mk.injEq, mul_ite, mul_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4667:2: `rw [Finset.sum_eq_single seed]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4666!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4666:2: `simp [injective.eq_iff]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4666:2: Try this:
+  [apply] simp only [Prod.mk.injEq, mul_ite, mul_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4669:4: `intro other _ different`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4666!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4683:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:4691:8: `jointConditional_groupedMass_eq_of_fiber` does not use the following hypotheses in its type:
+  • [Fintype C] (#6)
+  • [Fintype D] (#7)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:5418:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:5598:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:5635:8: `jointFirstMarginal_groupedContextNext` does not use the following hypothesis in its type:
+  • [Fintype C] (#5)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:5672:8: `finiteNextInformation_eq_atom_sum` does not use the following hypothesis in its type:
+  • [DecidableEq C] (#7)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:5708:8: `jointAtom_eq_zero_of_firstMarginal_zero` does not use the following hypothesis in its type:
+  • [Fintype I] (#3)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:5722:8: `nestedFirstMarginal_mul_conditional` does not use the following hypothesis in its type:
+  • [Fintype I] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:5750:8: `nestedConditional_eq_flat` does not use the following hypothesis in its type:
+  • [Fintype I] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6039:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6290:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                      ↓
+  ⏎omit [Fintype T] in⏎⏎theorem exactFiniteFiberLift_groupedMass⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6355:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                      ↓
+  ⏎omit [Fintype T] in⏎⏎theorem exactFiniteFiberLift_absolute_groupedMass⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6487:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6496:8: `existsCommonSupportPreservingRationalApproximations` does not use the following hypothesis in its type:
+  • [DecidableEq I] (#4)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6496:8: `existsCommonSupportPreservingRationalApproximations` does not use the following hypothesis in its type:
+  • [Fintype K] (#5)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6792:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:6975:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7298:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7482:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7520:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7568:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7607:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7612:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7626:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7725:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7726:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7727:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7728:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7729:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7730:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7790:34: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7848:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7848:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7858:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7858:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7873:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7900:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7983:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:7991:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8032:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8120:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8156:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8354:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8600:17: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8601:15: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8611:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8699:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8760:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8896:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8936:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part06.lean:8907:8: `exactStrategyQuestionCodeGroupedMass` does not use the following hypothesis in its type:
+  • [Fintype C] (#10)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+⚠ [11647/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part07
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:23:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:36:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:47:8: `exactStrategyStableBobQuestionCode_joint_factor` does not use the following hypothesis in its type:
+  • [Fintype C] (#10)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:189:8: `exactStrategyStableAliceQuestionCode_joint_factor` does not use the following hypothesis in its type:
+  • [Fintype C] (#10)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:303:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:359:47: `Equiv.apply_eq_iff_eq_symm_apply` has been deprecated: Use `Equiv.eq_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u_1} {β : Sort u_2} (e : α ≃ β) {x : β} {y : α}, y = e.symm x ↔ e y = x
+instead of
+  ∀ {α : Sort u} {β : Sort v} {x : α} {y : β} (f : α ≃ β), f x = y ↔ x = f.symm y
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:388:47: `Equiv.apply_eq_iff_eq_symm_apply` has been deprecated: Use `Equiv.eq_symm_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Sort u_1} {β : Sort u_2} (e : α ≃ β) {x : β} {y : α}, y = e.symm x ↔ e y = x
+instead of
+  ∀ {α : Sort u} {β : Sort v} {x : α} {y : β} (f : α ≃ β), f x = y ↔ x = f.symm y
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:509:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:540:8: `jointConditional_product_context_seed` does not use the following hypothesis in its type:
+  • [Fintype C] (#7)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1008:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1145:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1153:8: `groupedMass_product_stable_context_fiber` does not use the following hypotheses in its type:
+  • [Fintype I] (#8)
+  • [Fintype C] (#9)
+  • [Fintype V] (#10)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1196:8: `jointConditional_product_stable_context_seed` does not use the following hypotheses in its type:
+  • [Fintype I] (#8)
+  • [Fintype C] (#9)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1250:8: `groupedMass_pos_of_supported_atom` does not use the following hypothesis in its type:
+  • [Fintype I] (#4)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1350:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1358:8: `groupedMass_productCode_weighted_sum` does not use the following hypothesis in its type:
+  • [Fintype C] (#6)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1377:8: `groupedMass_flagSeedOutcome_reassoc` does not use the following hypothesis in its type:
+  • [Fintype C] (#8)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1416:8: `mixedStableBobQuestionCode_joint_factor` does not use the following hypothesis in its type:
+  • [Fintype C] (#12)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:1507:8: `mixedStableAliceQuestionCode_joint_factor` does not use the following hypothesis in its type:
+  • [Fintype C] (#12)
+
+Consider replacing this hypothesis with the corresponding instance of `Finite` and using `Fintype.ofFinite` in the proof, or removing it entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:2032:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:2342:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:2460:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:2845:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:3250:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:3352:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:3563:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:3914:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:3947:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4122:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4335:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4377:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: `simp [exactSourceGlobalCatalystWinningEffect,
+        exactSourceGlobalWinningEffect,
+        exactSourceGlobalCatalystBasisEquiv,
+        Matrix.sum_apply, Matrix.kroneckerMap_apply,                         bob_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4581:6: `apply Finset.sum_eq_zero`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4577!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: `simp [exactSourceGlobalCatalystWinningEffect,
+        exactSourceGlobalWinningEffect,
+        exactSourceGlobalCatalystBasisEquiv,
+        Matrix.sum_apply, Matrix.kroneckerMap_apply,                         bob_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4582:6: `intro a _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4577!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: `simp [exactSourceGlobalCatalystWinningEffect,
+        exactSourceGlobalWinningEffect,
+        exactSourceGlobalCatalystBasisEquiv,
+        Matrix.sum_apply, Matrix.kroneckerMap_apply,                         bob_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4583:6: `apply Finset.sum_eq_zero`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4577!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: `simp [exactSourceGlobalCatalystWinningEffect,
+        exactSourceGlobalWinningEffect,
+        exactSourceGlobalCatalystBasisEquiv,
+        Matrix.sum_apply, Matrix.kroneckerMap_apply,                         bob_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4577:6: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4584:6: `intro b _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4577!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: `simp [exactSourceGlobalCatalystWinningEffect,
+      exactSourceGlobalWinningEffect,
+      exactSourceGlobalCatalystBasisEquiv,
+      Matrix.sum_apply, Matrix.kroneckerMap_apply,                   alice_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4595:4: `apply Finset.sum_eq_zero`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4591!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: `simp [exactSourceGlobalCatalystWinningEffect,
+      exactSourceGlobalWinningEffect,
+      exactSourceGlobalCatalystBasisEquiv,
+      Matrix.sum_apply, Matrix.kroneckerMap_apply,                   alice_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4596:4: `intro a _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4591!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: `simp [exactSourceGlobalCatalystWinningEffect,
+      exactSourceGlobalWinningEffect,
+      exactSourceGlobalCatalystBasisEquiv,
+      Matrix.sum_apply, Matrix.kroneckerMap_apply,                   alice_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4597:4: `apply Finset.sum_eq_zero`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4591!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: `simp [exactSourceGlobalCatalystWinningEffect,
+      exactSourceGlobalWinningEffect,
+      exactSourceGlobalCatalystBasisEquiv,
+      Matrix.sum_apply, Matrix.kroneckerMap_apply,                   alice_residual]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4591:4: Try this:
+  [apply] simp only [kroneckerMap_apply]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4598:4: `intro b _`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 4591!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4740:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4845:8: `unconditionalMatchedVerifierEffect_tensor_complement` does not use the following hypotheses in its type:
+  • [Fintype s] (#3)
+  • [Fintype t] (#4)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4865:8: `unconditionalMatchedVerifierEffect_tensor_posSemidef` does not use the following hypothesis in its type:
+  • [DecidableEq s] (#5)
+
+Consider removing this hypothesis and using `classical` in the proof instead. For terms, consider using `open scoped Classical in` at the term level (not the command level).
+
+Note: This linter can be disabled with `set_option linter.unusedDecidableInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4865:8: `unconditionalMatchedVerifierEffect_tensor_posSemidef` does not use the following hypotheses in its type:
+  • [Fintype s] (#3)
+  • [Fintype t] (#4)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:4873:8: `unconditionalMatchedVerifierEffect_tensor_complement_posSemidef` does not use the following hypotheses in its type:
+  • [Fintype s] (#3)
+  • [Fintype t] (#4)
+
+Consider replacing these hypotheses with the corresponding instances of `Finite` and using `Fintype.ofFinite` in the proof, or removing them entirely.
+
+Note: This linter can be disabled with `set_option linter.unusedFintypeInType false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:6279:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype R] [DecidableEq R] in⏎⏎theorem actualStoppingBranchWinningEffect_posSemidef⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:6300:0: Please, write a comment here or remove this line, but do not place empty lines within commands!
+Context:
+                                      ↓
+  ⏎omit [Fintype R] [DecidableEq R] in⏎⏎theorem actualStoppingBranchBorn_nonneg⏎
+
+Note: This linter can be disabled with `set_option linter.style.emptyLine false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:6466:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7737:4: `simp` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7737:4: Try this:
+  [apply] simp only [Prod.mk.eta, Equiv.symm_apply_apply, unconditionalSourcePhysicalCleanedSelectedHistoryEquiv_hit,
+    Sigma.mk.injEq, Prod.mk.injEq, true_and, heq_eq_eq, and_true]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7738:4: `exact
+  (unconditionalSourcePhysicalCleanedSelectedHistoryEquiv j (DSVUniformDensityThresholdLocalIndex N d)).symm_apply_apply
+    history`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7737!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7745:4: `simp` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7745:4: Try this:
+  [apply] simp only [Equiv.apply_symm_apply, finProdFinEquiv_symm_apply, Prod.mk.injEq, Sigma.mk.injEq, heq_eq_eq,
+    true_and, and_true]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7746:4: `exact finProdFinEquiv.apply_symm_apply packed`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7745!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7876:4: `simp` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7876:4: Try this:
+  [apply] simp only [finProdFinEquiv_symm_apply, Sigma.mk.injEq, heq_eq_eq, true_and]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:7877:4: `exact finProdFinEquiv.apply_symm_apply work`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 7876!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8067:4: `simp` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8067:4: Try this:
+  [apply] simp only [finProdFinEquiv_symm_apply, Sigma.mk.injEq, heq_eq_eq, true_and]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8068:4: `exact finProdFinEquiv.apply_symm_apply work`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8067!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8296:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8299:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: `simp [dSVDensityRationalCanonicalPrefixSpectralOutcome, ePRState,
+    Matrix.mulVec, dotProduct, Matrix.kroneckerMap_apply,
+    Fintype.sum_prod_type, Finset.mul_sum,
+    mul_assoc, mul_left_comm, mul_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: Try this:
+  [apply] simp only [UnitaryGroup.inv_val, star_apply, RCLike.star_def, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8278:2: `let alice : Matrix (DSVUniformDensityThresholdLocalIndex N d) (DSVUniformDensityThresholdLocalIndex N d) ℂ :=
+  dSVUniformDensityAliceHistorySpectralCopy (N := N) ξ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8274!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: `simp [dSVDensityRationalCanonicalPrefixSpectralOutcome, ePRState,
+    Matrix.mulVec, dotProduct, Matrix.kroneckerMap_apply,
+    Fintype.sum_prod_type, Finset.mul_sum,
+    mul_assoc, mul_left_comm, mul_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: Try this:
+  [apply] simp only [UnitaryGroup.inv_val, star_apply, RCLike.star_def, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8282:2: `let bob : Matrix (DSVUniformDensityThresholdLocalIndex N d) (DSVUniformDensityThresholdLocalIndex N d) ℂ :=
+  dSVUniformDensityBobHistoryCopyBasis (N := N) ζ`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8274!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: `simp [dSVDensityRationalCanonicalPrefixSpectralOutcome, ePRState,
+    Matrix.mulVec, dotProduct, Matrix.kroneckerMap_apply,
+    Fintype.sum_prod_type, Finset.mul_sum,
+    mul_assoc, mul_left_comm, mul_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: Try this:
+  [apply] simp only [UnitaryGroup.inv_val, star_apply, RCLike.star_def, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8286:2: `let summand : DSVUniformDensityThresholdLocalIndex N d → DSVUniformDensityThresholdLocalIndex N d → ℂ := fun x y =>
+  (↑(Real.sqrt (B : ℝ)) : ℂ)⁻¹ *
+    (embezzlementState m (a, b) *
+      (dSVDensityRationalPhysicalAcceptedOutcome w N ξ ζ (x, y) * (alice ⟨k, i⟩ x * (starRingEnd ℂ) (bob y ⟨l, j⟩))))`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8274!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: `simp [dSVDensityRationalCanonicalPrefixSpectralOutcome, ePRState,
+    Matrix.mulVec, dotProduct, Matrix.kroneckerMap_apply,
+    Fintype.sum_prod_type, Finset.mul_sum,
+    mul_assoc, mul_left_comm, mul_comm]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8274:2: Try this:
+  [apply] simp only [UnitaryGroup.inv_val, star_apply, RCLike.star_def, sum_ite_irrel, sum_ite_eq, mem_univ, ↓reduceIte,
+    sum_const_zero]
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8297:4: `exact unconditionalActualPhysicalMixedAcceptedSpectralGauge_sum summand`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8274!
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8652:2: `simp [unconditionalMixedConjugateSelectedBranchLocalAction,
+    unconditionalMixedConjugateSelectedBranchUnitary,
+    Matrix.mulVec_mulVec, Matrix.mul_kronecker_mul]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part07.lean:8655:2: `apply congrArg (fun (W : Matrix ((s × s) × t) ((s × s) × t) ℂ) => W.mulVec (ofLp z))`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 8652!
+⚠ [11649/11723] Replayed Papers.LowTotalDegree.BCSHalting.RepetitionProof.Part08
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part08.lean:24:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part08.lean:38:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+warning: Papers/LowTotalDegree/BCSHalting/RepetitionProof/Part08.lean:3657:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ℹ [11651/11723] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORRepetition
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORRepetition.lean:118:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORRepetition.exists_xor_repetition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORRepetition.lean:118:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORRepetition.lean:119:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORRepetition.repeat_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORRepetition.lean:119:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORRepetition.lean:120:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORRepetition.repeated_perfect_labels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORRepetition.lean:120:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11653/11723] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerBellThresholds
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:128:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerBellThresholds.bell_value_eq_twice_win_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:128:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:129:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerBellThresholds.xor_additive_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:129:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:130:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerBellThresholds.xor_multiplicative_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:130:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:131:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerBellThresholds.bell_additive_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:131:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:132:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerBellThresholds.bell_multiplicative_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerBellThresholds.lean:132:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11655/11723] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORReduction
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORReduction.lean:115:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORReduction.local_coordinate_completeness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORReduction.lean:115:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORReduction.lean:116:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORReduction.normalized_flip_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORReduction.lean:116:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+✔ [11964/12047] Built Papers.LowTotalDegree.ProjectionPCPCompactEmitterFinal (45s)
+ℹ [11978/12047] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORNative
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNative.lean:136:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORNative.normalizedWire_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNative.lean:136:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNative.lean:137:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORNative.mem_tuples_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORNative.lean:137:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+ℹ [11986/12047] Replayed Papers.LowTotalDegree.BCSHalting.ThreePlayerXORKernel
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:121:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORKernel.signedMass_edge_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:121:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:122:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORKernel.conditional_kernel_integer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:122:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:123:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORKernel.normalized_cancel_denominator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:123:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:162:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORKernel.normalized_integer_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:162:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:163:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORKernel.repeated_weight_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:163:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:195:0: 'Papers.LowTotalDegree.BCSHalting.ThreePlayerXORKernel.exists_native_kernel_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/LowTotalDegree/BCSHalting/ThreePlayerXORKernel.lean:195:0: `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+✔ [12046/12047] Built Papers.LowTotalDegree.ProjectionPCPManuscriptHardness (2.8s)
+Build completed successfully (12047 jobs).

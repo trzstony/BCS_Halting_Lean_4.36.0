@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.ColumnInvariantProjections
+
+#print axioms Papers.LowTotalDegree.BCSHalting.WeightedHilbertAngles.good_cross_bound
+#print axioms Papers.LowTotalDegree.BCSHalting.UniformTupleCollisions.columnMass_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.UniformTupleCollisions.intersection_bound
+#print axioms Papers.LowTotalDegree.BCSHalting.FixedSpanAngleAveraging.projected_average_bound
+#print axioms Papers.LowTotalDegree.BCSHalting.FixedSpanAngleAveraging.tuple_average_sq_bound
+#print axioms Papers.LowTotalDegree.BCSHalting.FixedSpanAngleAveraging.angle_of_tuple_averages
+#print axioms Papers.LowTotalDegree.BCSHalting.FixedSpanAngleAveraging.numeric_angle
+#print axioms Papers.LowTotalDegree.BCSHalting.FixedSpanPermutationOrbit.same_inner_of_disjoint
+#print axioms Papers.LowTotalDegree.BCSHalting.CommutingColumnProjections.tuple_residual
+#print axioms Papers.LowTotalDegree.BCSHalting.ColumnInvariantProjections.project_columns_eq_fixed

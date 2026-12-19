@@ -1,0 +1,23 @@
+import Papers.LowTotalDegree.ProjectionPCPManuscriptHardness
+
+open Papers.LowTotalDegree
+open ProjectionPCPManuscriptHardness
+
+#print axioms ProjectionPCPFieldBitNativeModulusCorrect.chosenModulus_is_field
+#print axioms ProjectionPCPCompactNativeCounts.counts_exact
+#print axioms ProjectionPCPCompactNativeDrawExact.formulaDraws_perm
+#print axioms ProjectionPCPFieldBitNativeQuestionExact.nativeQuestions_exact
+#print axioms ProjectionPCPShortNativeCaseAgreement.emitConstraints_perm
+#print axioms ProjectionPCPShortNativeTicketPermutation.semanticTickets_perm
+#print axioms ProjectionPCPCompactNativePayloadExact.emitDraw_perm
+#print axioms ProjectionPCPCompactNativeSetup.compiledTickets_polytime
+#print axioms exactEmitter
+#print axioms projection_npHard
+#print axioms indexed_projection_npHard
+#print axioms indexed_projection_reduction
+#print axioms xor_npHard
+#print axioms bell_npHard
+#print axioms xor_additive
+#print axioms xor_one_sided
+#print axioms bell_additive
+#print axioms bell_two_sided

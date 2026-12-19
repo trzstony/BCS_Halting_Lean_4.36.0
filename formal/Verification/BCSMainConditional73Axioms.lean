@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.TracialBLRArbitraryCode
+import Papers.LowTotalDegree.BCSHalting.PrecisionKilledComponent
+import Papers.LowTotalDegree.BCSHalting.CenterExpandingPartitionSequence
+import Papers.LowTotalDegree.BCSHalting.CenterWalkCompression
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialBLRInvariantCode.correction_of_small_invariant_defect
+#print axioms TracialBLRArbitraryCode.correction_actual
+#print axioms PrecisionKilledComponent.exists_component
+#print axioms CenterExpandingPartitionSequence.partition_sequence
+#print axioms CenterWalkCompression.walk_compression

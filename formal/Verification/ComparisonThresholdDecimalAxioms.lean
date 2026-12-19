@@ -1,0 +1,3 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonThresholdDecimal
+
+#print axioms Papers.LowTotalDegree.BCSHalting.ComparisonAdjustableGap.threshold_decimal

@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.TupleIndividualMalformed
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms legalize_comparison_le
+#print axioms legalize_readout_le
+#print axioms rawIndividualBranchReject_nonneg
+#print axioms individualBranchReject_legalize_le
+#print axioms individualVerifierReject_legalize_le
+#print axioms individual_degree_relabel_errors
+#print axioms individual_degree_axis_before_restore
+#print axioms restore_point_right
+#print axioms restore_point_left
+#print axioms rawIndividualPointBudget
+#print axioms simultaneous_individual_degree_raw

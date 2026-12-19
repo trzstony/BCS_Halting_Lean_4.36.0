@@ -1,0 +1,30 @@
+'Papers.LowTotalDegree.BCSHalting.ALTRectangularOverlapEvidence.full_trace_cauchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTRectangularOverlapEvidence.almost_orthogonal_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTRectangularOverlapEvidence.isometry_product_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTRectangularPartialBridge.bridge_product_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTTransitivityRankArithmetic.near_ranks_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualHighLineUniqueness.rounded_high_line_contradiction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualHighLineMoment.high_rounded_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualHighLineBoth.high_unit_orthogonal_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualHighBridge.high_bridge_of_eigenvector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualHighTransitivity.high_bridge_transitivity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

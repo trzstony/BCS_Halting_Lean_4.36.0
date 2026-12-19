@@ -1,0 +1,4 @@
+[replay output]/upstream-src/MIPRE/Foundations/CL/Closure.lean:11:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic

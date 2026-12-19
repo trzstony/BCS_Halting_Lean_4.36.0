@@ -1,0 +1,8 @@
+import ProjectionPCPGap
+open Papers.LowTotalDegree
+#print axioms Cslib.Complexity.GapExactThreeSAT_npHard
+#print axioms Cslib.Complexity.GapExactThreeSAT.countUnsat_toExactThreeSAT
+#print axioms Cslib.Complexity.GapExactThreeSAT.unsatVal_contradiction
+#print axioms ProjectionPCPGap.ensure_polytime
+#print axioms ProjectionPCPGap.nonempty_gap_npHard
+#print axioms ProjectionPCPGap.finite_gap_inputs

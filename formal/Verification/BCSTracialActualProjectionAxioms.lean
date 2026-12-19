@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.TracialHilbertAction
+import Papers.LowTotalDegree.BCSHalting.TracialL2Projection
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialCompletionAction.action
+#print axioms TracialHilbertAction.action_coe
+#print axioms TracialHilbertAction.traceVector_fixed
+#print axioms TracialHilbertAction.expectation_traceVector
+#print axioms TracialL2Projection.project_mem
+#print axioms TracialL2Projection.project_contracts

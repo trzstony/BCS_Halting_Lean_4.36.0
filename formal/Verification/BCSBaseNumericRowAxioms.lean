@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.BaseMachineRowComputability
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms BaseLayoutNumericCodes.tag_rec
+#print axioms BaseLayoutNumericCodes.mid_code
+#print axioms BaseLayoutNumericCodes.six_aux_code
+#print axioms BaseLayoutNumericConjugacy.conjugacyCode_rec
+#print axioms BaseLayoutNumericConjugacy.conjugacyCode_exact
+#print axioms BaseLayoutNumericRows.row_rec
+#print axioms BaseLayoutNumericRows.row_exact
+#print axioms BaseLayoutNumericTable.pack_rec
+#print axioms BaseLayoutNumericTable.lookup_pack_blocks
+#print axioms BaseLayoutNumericTable.machineTable_computable
+#print axioms BaseLayoutNumericTable.machineTable_exact
+#print axioms BaseMachineRowComputability.machineRow_computable
+#print axioms BaseMachineRowComputability.machineRow_exact

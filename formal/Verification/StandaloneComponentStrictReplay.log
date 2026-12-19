@@ -1,0 +1,27 @@
+'Papers.LowTotalDegree.BCSHalting.PrecisionSelectedComplexCenter.action_preserves_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionSelectedComplexCenter.full_center_column_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionSelectedComplexCenter.full_center_constant_ergodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionSelectedSignBundle.selected_sign_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionSelectedComponentRead.root_any_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionSelectedComponentRead.equation_roots_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionStandaloneComponent.data_of_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionStandaloneComponentExistence.exists_of_ambient_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionStandaloneComponentExistence.exists_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

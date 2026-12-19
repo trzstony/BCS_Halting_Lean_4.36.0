@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRecovery
+
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRecovery.same_state_old_recovery
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRecovery.oldRejection_le
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRecovery.ratio_fixed
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRecovery.projective_recovery_of_lines

@@ -1,0 +1,18 @@
+import Papers.LowTotalDegree.BCSHalting.TracialLimitFunctional
+import Papers.LowTotalDegree.BCSHalting.TracialGrowingTests
+import Papers.LowTotalDegree.BCSHalting.HilbertFixedProjection
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialCoordinateTrace.τ_norm_le
+#print axioms TracialCoordinateTrace.τ_star_mul_self_re
+#print axioms TracialLimitFunctional.trace_limit_exists
+#print axioms TracialLimitFunctional.trace_one
+#print axioms TracialLimitFunctional.trace_add
+#print axioms TracialLimitFunctional.trace_mul_comm
+#print axioms TracialLimitFunctional.trace_positive
+#print axioms TracialLimitFunctional.trace_faithful
+#print axioms TracialGrowingTests.testedAction
+#print axioms HilbertFixedProjection.expectation_fixed
+#print axioms HilbertFixedProjection.expectation_residual_orthogonal
+#print axioms HilbertFixedProjection.expectation_contracts

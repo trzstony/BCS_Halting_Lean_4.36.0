@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.ALTAssemblyUniformRate
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTAssemblyUniformRate.rate_tendsto_zero
+#print axioms ALTAssemblyUniformRate.eventually_uniform_lt
+#print axioms ALTAssemblyUniformRate.finite_compare

@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionSelectedCenterErgodicity
+import Papers.LowTotalDegree.BCSHalting.CenterRankExpectation
+open Papers.LowTotalDegree.BCSHalting
+#print axioms PrecisionSelectedCenterErgodicity.constant_root_table
+#print axioms PrecisionSelectedCenterErgodicity.constant_ergodic
+#print axioms CenterRankExpectation.E_trace_orthogonal
+#print axioms CenterRankExpectation.E_nearest
+#print axioms CenterRankExpectation.E_mul_embed

@@ -1,0 +1,17 @@
+import VidickTaggedData
+import Papers.LowTotalDegree.BCSHalting.TaggedVerifierValue
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms MIPRE.ValueApprox.rePred_lt_quantumValue
+#print axioms VidickGameValueBridge.value_eq
+#print axioms TaggedVerifierValue.tagged_value
+#print axioms TaggedVerifierValue.padded_value
+#print axioms TaggedRawVerifierWeights.normalized_weight_at
+#print axioms VidickTaggedData.questionWeight_diagonal
+#print axioms VidickTaggedData.encoded_pair_probability
+#print axioms VidickTaggedData.mem_acc_iff
+#print axioms VidickTaggedData.tagged_game_predicate
+#print axioms VidickTaggedData.encoded_slot_predicate
+#print axioms VidickTaggedData.allow_eq_verifier_accept
+#print axioms VidickTaggedData.promise_semidecider_of_exact_description

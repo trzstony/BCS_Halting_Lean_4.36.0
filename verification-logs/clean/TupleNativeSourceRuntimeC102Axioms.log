@@ -1,0 +1,43 @@
+'Papers.LowTotalDegree.Tuple.nativeSourceTreeList_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeSourceTreeList_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeSourceGateRead_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeSourceGateRead_mipre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeSourceCircuitRead_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeSourceCircuitRead_mipre_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativePreparedStep_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativePreparedRun_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativePreparedRunClocked_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPreparedRun_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPreparedRun_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativePreparedTapeLoad_repr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativePreparedTapeLoad_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREInit_desc' depends on axioms: [propext, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREInit_rep' depends on axioms: [propext, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREInitialPrepared_represents' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREInitialPrepared_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREFinalEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREFinalEntry_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREReturnRead_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREReturnRead_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREReadPrepared_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREReadPrepared_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.Interp.sim_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREEval_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREEval_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeUnaryPolynomial_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPolyTimeRun_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPolyTimeFun_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

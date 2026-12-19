@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.TupleComposedBinaryWire
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms parseBinaryFixed_eq_some_iff
+#print axioms parseBinaryCoefficientPacket_eq_some_iff
+#print axioms binaryAlicePacket_length_le
+#print axioms parseBinaryBobPacket_encode
+#print axioms fiveAliceQuestion_binaryTagValid
+#print axioms parseBinaryAlicePacket_encode
+#print axioms parseBinaryAlicePacket_actual
+#print axioms parseBinaryAliceReply_eq_some_iff
+#print axioms parseBinaryBobReply_eq_some_iff
+#print axioms chargedBinaryAcceptOnPackets_encode
+#print axioms chargedBinaryAcceptOnPackets_malformed

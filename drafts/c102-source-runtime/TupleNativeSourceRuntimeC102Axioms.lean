@@ -1,0 +1,34 @@
+import Papers.LowTotalDegree.TupleNativeMIPRECircuitRead
+import Papers.LowTotalDegree.TupleNativeMIPREPolyTime
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms nativeSourceTreeList_polytime
+#print axioms nativeSourceTreeList_exact
+#print axioms nativeSourceGateRead_polytime
+#print axioms nativeSourceGateRead_mipre
+#print axioms nativeSourceCircuitRead_polytime
+#print axioms nativeSourceCircuitRead_mipre_exact
+#print axioms nativePreparedStep_polytime
+#print axioms nativePreparedRun_represents
+#print axioms nativePreparedRunClocked_polytime
+#print axioms nativeMIPREPreparedRun_polytime
+#print axioms nativeMIPREPreparedRun_represents
+#print axioms nativePreparedTapeLoad_repr
+#print axioms nativePreparedTapeLoad_polytime
+#print axioms nativeMIPREInit_desc
+#print axioms nativeMIPREInit_rep
+#print axioms nativeMIPREInitialPrepared_represents
+#print axioms nativeMIPREInitialPrepared_polytime
+#print axioms nativeMIPREFinalEntry
+#print axioms nativeMIPREFinalEntry_unique
+#print axioms nativeMIPREReturnRead_polytime
+#print axioms nativeMIPREReturnRead_exact
+#print axioms nativeMIPREReadPrepared_polytime
+#print axioms nativeMIPREReadPrepared_exact
+#print axioms MIPRE.TM.Interp.sim_run
+#print axioms nativeMIPREEval_polytime
+#print axioms nativeMIPREEval_exact
+#print axioms nativeUnaryPolynomial_polytime
+#print axioms nativeMIPREPolyTimeRun_polytime
+#print axioms nativeMIPREPolyTimeFun_exact

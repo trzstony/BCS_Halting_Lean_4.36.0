@@ -1,0 +1,24 @@
+import Papers.LowTotalDegree.BCSHalting.CVYFullSpectralAmbientSlice
+import Papers.LowTotalDegree.BCSHalting.CVYFullCornerWord
+import Papers.LowTotalDegree.BCSHalting.CVYFullSpectralAveraging
+import Papers.LowTotalDegree.BCSHalting.CVYFullRelatorAveraging
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CVYFullSpectralClipScalar.clip_difference
+#print axioms CVYFullSpectralThreshold.exists_thresholdLaw
+#print axioms CVYFullSpectralThreshold.ThresholdLaw.cross
+#print axioms CVYFullSpectralWeightedLeakage.average_leakage_le
+#print axioms CVYFullSpectralMatrixSlice.trace_mean
+#print axioms CVYFullSpectralMatrixSlice.right_mean_le
+#print axioms CVYFullSpectralMatrixSlice.matrix_leakage_mean_le
+#print axioms CVYFullSpectralAmbientSlice.projection_realized
+#print axioms CVYFullSpectralAmbientSlice.trace_mean_normalized
+#print axioms CVYFullSpectralAmbientSlice.right_mean_normalized
+#print axioms CVYFullSpectralAmbientSlice.leakage_mean_normalized
+#print axioms CVYFullCornerPolar.exists_polar_leakage
+#print axioms CVYFullCornerWord.exists_signed_polars
+#print axioms CVYFullCornerWord.relator_error_le
+#print axioms CVYFullSpectralAveraging.generator_average
+#print axioms CVYFullSpectralAveraging.relator_average
+#print axioms CVYFullRelatorAveraging.occurrence_average_le
+#print axioms CVYFullRelatorAveraging.signed_relator_mean

@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.WeightedCutMinority
+import Papers.LowTotalDegree.BCSHalting.WeightedSmoothingPartition
+import Papers.LowTotalDegree.BCSHalting.SmoothingDiagonal
+open Papers.LowTotalDegree.BCSHalting
+#print axioms WeightedCoarea.integrated_symmetric_cut_le
+#print axioms WeightedCoareaEnergy.integrated_boundary_bound
+#print axioms WeightedCutReplacement.exists_threshold_replacement
+#print axioms WeightedCutReplacement.partition_of_smoothing
+#print axioms WeightedCutSigns.first_exception_budget
+#print axioms WeightedCutSigns.second_exception_budget
+#print axioms WeightedCutExceptions.discard_two
+#print axioms WeightedSmoothingPartition.exists_partition
+#print axioms SmoothingDiagonal.exists_depth
+#print axioms WeightedCutMinority.sum_minority_boundaries
+#print axioms WeightedCutMinority.union_approximation

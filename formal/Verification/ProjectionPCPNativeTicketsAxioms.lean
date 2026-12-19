@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.ProjectionPCPFieldBitTicketBridge
+import Papers.LowTotalDegree.ProjectionPCPFieldBitNativeTranspose
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPNativeTicketTable.table_polytime
+#print axioms ProjectionPCPNativeTicketCorrect.rows_nodup
+#print axioms ProjectionPCPNativeTicketCorrect.tableWeight_exact
+#print axioms ProjectionPCPFieldBitTicketDenominators.shortMass_inv
+#print axioms ProjectionPCPFieldBitTicketDenominators.shortDenominator_pos
+#print axioms ProjectionPCPNativeTicketPush.table_correct_of_perm
+#print axioms ProjectionPCPFieldBitTicketBridge.exactTable_of_perm
+#print axioms ProjectionPCPFieldBitNativeTranspose.nativeTranspose_polytime
+#print axioms ProjectionPCPFieldBitNativeTranspose.nativeTranspose_exact

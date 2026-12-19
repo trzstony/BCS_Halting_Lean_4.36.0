@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionAmbientCenter
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionAmbientCenter.cEntry_commutes_h
+#print axioms PrecisionAmbientCenter.cEntry_add
+#print axioms PrecisionAmbientCenter.cEntry_sq
+#print axioms PrecisionAmbientCenter.cEntry_conj
+#print axioms PrecisionAmbientCenter.mem_hCommutant
+#print axioms PrecisionAmbientCenter.hCentral_mem_commutant
+#print axioms PrecisionAmbientCenter.hCentral_mem_center
+#print axioms PrecisionAmbientCenter.p_conj_normalizes_commutant
+#print axioms PrecisionAmbientCenter.commutantConjugation
+#print axioms PrecisionAmbientCenter.p_conj_normalizes_center
+#print axioms PrecisionAmbientCenter.hCentral_marked
+#print axioms PrecisionAmbientCenter.marked_central_sign
+#print axioms PrecisionAmbientCenter.marked_central_distance

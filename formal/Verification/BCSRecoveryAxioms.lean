@@ -1,0 +1,41 @@
+import Papers.LowTotalDegree.BCSHalting.RecoveryDistance
+import Papers.LowTotalDegree.BCSHalting.RecoveryComparison
+import Papers.LowTotalDegree.BCSHalting.RecoveryWeights
+import Papers.LowTotalDegree.BCSHalting.RecoveryProjectivePair
+import Papers.LowTotalDegree.BCSHalting.RecoveryConcreteComparison
+import Papers.LowTotalDegree.BCSHalting.RecoveryScore
+import Papers.LowTotalDegree.BCSHalting.RecoveryAffineDecoder
+import Papers.LowTotalDegree.BCSHalting.RecoveryBLRReadout
+import Papers.LowTotalDegree.BCSHalting.RecoveryIntegration
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms RecoveryDistance.chain3
+#print axioms RecoveryDistance.chain5
+#print axioms RecoveryComparison.comparison_row
+#print axioms RecoveryComparison.comparison_averaged
+#print axioms RecoveryWeights.rejected_le_new
+#print axioms RecoveryMaskMarginals.left₁
+#print axioms RecoveryReadout.endpoint_mismatch
+#print axioms RecoveryReadout.uniform_trace_half
+#print axioms RecoveryReadout.reject_field_le_trace
+#print axioms RecoveryReadout.grouped_coefficients
+#print axioms RecoveryProjectivePair.field_comparison
+#print axioms RecoveryConcreteComparison.same_state_field_pair
+#print axioms RecoveryFinal.same_state_recovered
+#print axioms RecoveryScore.comparison_rejection
+#print axioms RecoveryScore.newLoss_eq
+#print axioms RecoveryScore.mainTex_projective_recovery
+#print axioms RecoveryAffineWords.eval_degree_one
+#print axioms RecoveryAffineWords.readLeft_eval
+#print axioms RecoveryAffineDecoder.leftLocal_of_words
+#print axioms RecoveryAffineDecoder.rightLocal_of_words
+#print axioms RecoveryNonzeroTrace.full_sign_law
+#print axioms RecoveryNonzeroTrace.wordLocal_of_lineLoss
+#print axioms RecoveryLineExtension.extendLine_code
+#print axioms RecoveryLineExtension.uniform_parameter
+#print axioms RecoveryLineConditioning.condition_nonzero
+#print axioms RecoveryLineAdapter.line_loss_le_punctured
+#print axioms RecoveryLineAdapter.wordLocal_from_punctured
+#print axioms RecoveryBLRReadout.puncturedLoss_readPair
+#print axioms RecoveryIntegration.recover_from_actual_punctured

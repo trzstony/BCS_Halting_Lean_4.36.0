@@ -1,0 +1,54 @@
+'Papers.LowTotalDegree.ProjectionPCPFieldBitNativeModulusCorrect.chosenModulus_is_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPCompactNativeCounts.counts_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPCompactNativeDrawExact.formulaDraws_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPFieldBitNativeQuestionExact.nativeQuestions_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPShortNativeCaseAgreement.emitConstraints_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPShortNativeTicketPermutation.semanticTickets_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPCompactNativePayloadExact.emitDraw_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPCompactNativeSetup.compiledTickets_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.exactEmitter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.projection_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.indexed_projection_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.indexed_projection_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.xor_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.bell_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.xor_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.xor_one_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.bell_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.bell_two_sided' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

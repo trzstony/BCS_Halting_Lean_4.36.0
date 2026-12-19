@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.GaussianRationalSOSCandidate
+import Papers.LowTotalDegree.BCSHalting.RationalSOSWordChecker
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms GaussianRationalGroupAlgebra.embed_injective
+#print axioms GaussianRationalGroupAlgebra.dense_embed
+#print axioms GaussianRationalSOSResidual.absorb
+#print axioms GaussianRationalSOSApproximation.rationalSOS_of_slack
+#print axioms GaussianRationalSOSCandidate.candidate_rationalSOS_of_bound
+#print axioms PrimitiveGaussianCodes.value_encode
+#print axioms RationalSOSWordChecker.accepts_spec

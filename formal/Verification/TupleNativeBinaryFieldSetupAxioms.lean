@@ -1,0 +1,31 @@
+import Papers.LowTotalDegree.TupleNativeBinaryFieldSetup
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms native_enumList_lastBit
+#print axioms native_enumList_eq_counted
+#print axioms nativeLayoutFieldBudget_fieldExponent
+#print axioms nativeBoundedWidth_polytime
+#print axioms nativeBoundedWidth_bound
+#print axioms nativeBoundedWidth_exact
+#print axioms nativeBoundedEnumeration_polytime
+#print axioms nativeBoundedEnumeration_exact
+#print axioms nativeBinaryInverseFind_polytime
+#print axioms nativeBinaryInverseFind_counted
+#print axioms nativeBinaryFieldInverse_polytime
+#print axioms nativeBinaryFieldInverse_counted
+#print axioms nativeBinaryFieldDiv_polytime
+#print axioms nativeBinaryFieldDiv_counted
+#print axioms nativeMonicTrial_polytime
+#print axioms nativeMonicTrial_counted
+#print axioms nativeModulusDegreeCheck_polytime
+#print axioms nativeCheckModulus_polytime
+#print axioms nativeCheckModulus_counted
+#print axioms nativeModulusCandidates_counted
+#print axioms nativeSearchModulus_polytime
+#print axioms nativeSearchModulus_counted
+#print axioms nativeSearchModulus_actual
+#print axioms nativeFieldExponent_polytime
+#print axioms nativeLayoutFieldSetup_polytime
+#print axioms nativeLayoutFieldSetup_counted
+#print axioms nativeLayoutFieldSetup_succeeds

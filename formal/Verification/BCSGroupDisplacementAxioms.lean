@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.BoundedOrbit
+import Papers.LowTotalDegree.BCSHalting.GroupDisplacement
+import Papers.LowTotalDegree.BCSHalting.KazhdanDisplacement
+open Papers.LowTotalDegree.BCSHalting
+#print axioms GroupDisplacement.commutator_le
+#print axioms GroupDisplacement.prod_le_length_mul
+#print axioms KazhdanDisplacement.displacement_bound
+#print axioms BoundedOrbit.fixed_near

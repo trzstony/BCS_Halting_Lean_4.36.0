@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.WeightedCutGlobal
+open Papers.LowTotalDegree.BCSHalting
+#print axioms WeightedCutGlobal.sum_boundaries_le_of_list
+#print axioms WeightedCutGlobal.exists_block_label
+#print axioms WeightedCutGlobal.partition_with_boundary

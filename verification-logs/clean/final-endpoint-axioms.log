@@ -1,0 +1,22 @@
+'Papers.LowTotalDegree.BCSHalting.sharp_line_with_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.sharp_line_absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.sharp_line_absolute_seeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.sharp_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.MarkedPresentationEndpoint.exists_universal_group_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionStandaloneComponentExistence.exists_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.Theorem2Sharp.exists_pinned_sharp_paired_output' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.projection_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.xor_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.bell_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

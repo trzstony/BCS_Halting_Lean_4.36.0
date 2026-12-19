@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.TableauPeriodicAlgebra
+
+#print axioms Papers.LowTotalDegree.BCSHalting.TableauPeriodicRules.compile_iff
+#print axioms Papers.LowTotalDegree.BCSHalting.TableauPeriodicCrop.halts_of_periodic
+#print axioms Papers.LowTotalDegree.BCSHalting.TableauPeriodicFill.fill_valid
+#print axioms Papers.LowTotalDegree.BCSHalting.TableauPeriodicCompiler.compile_periodic_iff_halts
+#print axioms Papers.LowTotalDegree.BCSHalting.TableauPeriodicCompiler.compile_torus_iff_halts
+#print axioms Papers.LowTotalDegree.BCSHalting.TableauPeriodicAlgebra.halts_iff_finite_equation_model
+#print axioms Papers.LowTotalDegree.BCSHalting.TableauPeriodicAlgebra.halts_iff_finite_four_relator_model

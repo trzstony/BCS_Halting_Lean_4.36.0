@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.MatrixSOSCompilerComputable
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms MatrixSOSRelatorTests.tests_true
+#print axioms MatrixSOSRelatorTests.tests_complete
+#print axioms MatrixSOSRelatorTests.massBound_upper
+#print axioms MatrixSOSRelatorTests.toleranceCode_spec
+#print axioms MatrixConjugationRepresentation.rep_apply_normalized
+#print axioms GroupAlgebraOperatorForm.expect_gram
+#print axioms RationalSOSFreeGroupEvaluation.expand_nonnegative
+#print axioms MatrixSOSEffectiveCertificate.compile_true
+#print axioms MatrixSOSEffectiveCertificate.compile_positive
+#print axioms MatrixSOSEffectiveCertificate.compile_bound
+#print axioms MatrixSOSCompilerComputable.compile_computable

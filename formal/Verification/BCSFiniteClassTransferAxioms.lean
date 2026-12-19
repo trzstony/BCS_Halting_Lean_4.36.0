@@ -1,0 +1,18 @@
+import Papers.LowTotalDegree.BCSHalting.FiniteCodeCorrectionThreshold
+import Papers.LowTotalDegree.BCSHalting.FiniteCircuitWitness
+import Papers.LowTotalDegree.BCSHalting.FiniteGateActionLaws
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms FiniteCodeClasses.eventually_all_of_sections
+#print axioms FiniteCodeClasses.Data.eventually_equivalence
+#print axioms FiniteCodeClasses.Data.defect_uniformly_vanishes
+#print axioms FiniteCodeClasses.Data.classLimitEquiv
+#print axioms FiniteCodeCorrectionThreshold.Input.toClassData
+#print axioms FiniteCircuitGates.transfer_polynomials
+#print axioms FiniteGateGerms.gateSubring_bounded_depth
+#print axioms FiniteGateGerms.gateSubring_eventually_available
+#print axioms FiniteClassModule.AddTransfer.eventually_binary_laws
+#print axioms FiniteGateActionLaws.Transfer.eventually_zero_and_add
+#print axioms FiniteGateActionLaws.Transfer.eventually_ring_gates
+#print axioms FiniteCircuitWitness.eventually_periodic_of_gate_laws

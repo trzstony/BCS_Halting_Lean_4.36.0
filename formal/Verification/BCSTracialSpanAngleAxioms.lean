@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.TracialSpanAngle
+
+#print axioms Papers.LowTotalDegree.BCSHalting.ComplexSpanAngle.expectation_real_eq_complex
+#print axioms Papers.LowTotalDegree.BCSHalting.ComplexSpanAngle.orthogonal_real_eq_complex
+#print axioms Papers.LowTotalDegree.BCSHalting.ComplexSpanAngle.arbitrary_complex_projection_angle
+#print axioms Papers.LowTotalDegree.BCSHalting.TracialSpanAngle.tracial_arbitrary_projection_angle

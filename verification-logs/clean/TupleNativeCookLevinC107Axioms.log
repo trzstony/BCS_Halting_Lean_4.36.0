@@ -1,0 +1,26 @@
+'MIPRE.TM.CookLevin.Desc.logValid_of_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.logValid_powerOfTwo_example' depends on axioms: [propext, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.not_valid_powerOfTwo_example' depends on axioms: [propext, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.LogValid.bitIndex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.LogValid.natIndex_le_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.LogValid.natIndex_le_tape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.runBound_le_relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.runBound_le_two_pow_relaxed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Desc.fixedLen_of_logValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Pad.describe_describes_logValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MIPRE.TM.CookLevin.Pad.describe_size_le_logValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPaddedValidClauseProgram_logValid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPaddedCircuitSpec_logValid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPaddedAnswerCircuit_logValid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPaddedProtocol_instantiates_logValid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREPaddedPacket_size_manuscript' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,18 @@
+import Papers.LowTotalDegree.ProjectionPCPChosenParameters
+import Papers.LowTotalDegree.ProjectionPCPShortFormulaPerfect
+import Papers.LowTotalDegree.ProjectionPCPShortChosenGame
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPChosenParameters.cubic_lt
+#print axioms ProjectionPCPChosenParameters.cubic_le_restriction
+#print axioms ProjectionPCPChosenParameters.card_field
+#print axioms ProjectionPCPChosenParameters.field_decode
+#print axioms ProjectionPCPChosenParameters.field_decode_restriction
+#print axioms ProjectionPCPChosenParameters.place
+#print axioms ProjectionPCPChosenParameters.grid
+#print axioms ProjectionPCPChosenParameters.basis
+#print axioms ProjectionPCPChosenParameters.read_exists
+#print axioms ProjectionPCPShortFormulaPerfect.finite_perfect
+
+#print axioms ProjectionPCPShortChosenGame.chosen_perfect

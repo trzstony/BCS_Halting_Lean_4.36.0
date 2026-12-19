@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.RecoveryPuncturedFourier
+
+open Papers.LowTotalDegree.BCSHalting.RecoveryPuncturedFourier
+
+#print axioms full_space_classical
+#print axioms degenerate_pairs_pass
+#print axioms exists_punctured_approximation

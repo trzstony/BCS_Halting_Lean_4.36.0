@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.UniversalTaggedWireInput
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms UniversalFiniteTM0.exact_halting_encoder
+#print axioms NumericMachineWireRows.rows_exact
+#print axioms NumericMachineWireRows.positiveRows_exact
+#print axioms NumericMachineWireComputability.positiveRows_computable
+#print axioms PrecisionComputableVerifierEndpoint.exists_pinned_computable_output_of_reconstruction
+#print axioms UniversalComputableVerifierEndpoint.exists_pinned_universal_output_of_reconstruction
+#print axioms UniversalTaggedWireInput.computable_tagged_input

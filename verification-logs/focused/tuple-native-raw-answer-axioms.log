@@ -1,0 +1,13 @@
+'Papers.LowTotalDegree.Tuple.nativeAnswerRawTape_accept_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeRawAccepted_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeRawAnswerRejection_readout_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.native_raw_answer_reduction_soundness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.Tuple.native_raw_answer_reduction_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

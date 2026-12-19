@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.CenterSelectedLocalCommutant
+import Papers.LowTotalDegree.BCSHalting.CenterRankPolarBoundary
+import Papers.LowTotalDegree.BCSHalting.PrecisionHExactNormalization
+import Papers.LowTotalDegree.BCSHalting.NumericVerifierIndices
+import Papers.LowTotalDegree.BCSHalting.NumericRepeatedMass
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialContractionCoordinates.exists_scaled_gram
+#print axioms TracialLocalContractionGap.commutant_of_contraction_gap
+#print axioms CenterRankPolarBoundary.exists_from_boundary
+#print axioms CornerExpectationCoordinates.cut_contraction
+#print axioms CornerExpectationCoordinates.cut_idem
+#print axioms CenterSelectedLocalCommutant.exact_relative_commutant
+#print axioms PrecisionHExactNormalization.action_normalizes
+#print axioms PrecisionHExactNormalization.preserves_rank_signs

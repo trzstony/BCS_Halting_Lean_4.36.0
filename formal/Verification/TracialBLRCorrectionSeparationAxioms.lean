@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.TracialBLRCorrectionSeparation
+
+open Papers.LowTotalDegree.BCSHalting.TracialBLRCorrectionSeparation
+
+#print axioms eta_attained
+#print axioms first_second_independent
+#print axioms correction_and_separation

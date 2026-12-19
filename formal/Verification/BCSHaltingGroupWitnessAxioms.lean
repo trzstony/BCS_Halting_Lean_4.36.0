@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.HaltingPresentedCompleteness
+import Papers.LowTotalDegree.BCSHalting.BaseGapArithmetic
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms HaltingGroupWitness.finiteWitness_of_group
+#print axioms HaltingGroupWitness.groupWitness_exists_perfect
+#print axioms HaltingGroupWitness.presentedWitness_exists_perfect
+#print axioms BaseGapArithmetic.rationalGap_pos
+#print axioms BaseGapArithmetic.rounding_budget
+#print axioms BaseGapArithmetic.entangledValue_gap_of_obstruction

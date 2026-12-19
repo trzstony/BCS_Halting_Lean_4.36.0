@@ -1,0 +1,19 @@
+import Papers.LowTotalDegree.ProjectionPCPActualDecodedWire
+import Papers.LowTotalDegree.ProjectionPCPFoldNativeTable
+
+open Papers.LowTotalDegree
+#print axioms ProjectionPCPFieldBitNativeVisibleKeys.aliceKey
+#print axioms ProjectionPCPFieldBitNativeVisibleKeys.bobKey
+#print axioms ProjectionPCPVisibleTableRead.readMass_eq
+#print axioms ProjectionPCPVisibleTableRead.readBit_eq_of_pos
+#print axioms ProjectionPCPNativeTableUnpack.unpackTyped_exact
+#print axioms ProjectionPCPNativeTableUnpack.typedRows_polytime
+#print axioms ProjectionPCPSupportGameIso.SupportIso.win_pull
+#print axioms ProjectionPCPSupportGameIso.SupportIso.value_eq
+#print axioms ProjectionPCPSupportGameIso.SupportIso.perfect_iff
+#print axioms ProjectionPCPTableAlphabets.leftWordEquiv
+#print axioms ProjectionPCPTableAlphabets.rightWordEquiv
+#print axioms ProjectionPCPDecodedWire.isProjection
+#print axioms ProjectionPCPActualDecodedWire.wireValid
+#print axioms ProjectionPCPActualDecodedWire.wireIso
+#print axioms ProjectionPCPFoldNativeTable.foldTickets_polytime

@@ -1,0 +1,49 @@
+[replay output]/upstream-src/MIPRE/TM/Interp/Repr.lean:105:58: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [frameBody, List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Repr.lean:114:58: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [frameBody, List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Repr.lean:121:58: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [frameBody, List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Repr.lean:130:58: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [frameBody, List.mem_append, List.mem_cons, List.not_mem_nil, or_false] at hs
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Repr.lean:163:6: warning: This simp argument is unused:
+  List.length_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [frameRepr, List.length_append, List.length_cons, List.length_nil, length_S]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Repr.lean:175:6: warning: This simp argument is unused:
+  List.length_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [frameRepr, List.length_append, List.length_cons, List.length_nil, length_S]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Repr.lean:187:6: warning: This simp argument is unused:
+  List.length_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [frameRepr, List.length_append, List.length_cons, List.length_nil, length_S]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

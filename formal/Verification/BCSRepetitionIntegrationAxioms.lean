@@ -1,0 +1,3 @@
+import Papers.LowTotalDegree.BCSHalting.RepetitionIntegration
+
+#print axioms Papers.LowTotalDegree.BCSHalting.RepetitionIntegration.amplify_of_exponential

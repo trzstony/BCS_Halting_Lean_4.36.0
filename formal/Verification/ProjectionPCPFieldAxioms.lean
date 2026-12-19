@@ -1,0 +1,16 @@
+import Papers.LowTotalDegree.ProjectionPCPFieldScore
+import Papers.LowTotalDegree.ProjectionPCPFieldOuterLaw
+import Papers.LowTotalDegree.ProjectionPCPFieldLineWords
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPFieldSampler.inner_point_uniform
+#print axioms ProjectionPCPFieldSampler.inner_outer_same_alice
+#print axioms ProjectionPCPFieldOuterLaw.outer_mixed_uniform
+#print axioms ProjectionPCPFieldChecks.exists_decodeAnswer
+#print axioms ProjectionPCPFieldPerfect.honest_line_wins
+#print axioms ProjectionPCPFieldPerfect.honest_inner_wins
+#print axioms ProjectionPCPFieldPerfect.honest_outer_wins
+#print axioms ProjectionPCPFieldFromFormula.perfect_of_satisfiable
+#print axioms ProjectionPCPFieldScore.perfect_classicalWin
+#print axioms ProjectionPCPFieldLineWords.accepts_implies_agrees

@@ -1,0 +1,16 @@
+import Papers.LowTotalDegree.BCSHalting.SharpLine
+import Papers.LowTotalDegree.BCSHalting.Theorem2Sharp
+import Papers.LowTotalDegree.BCSHalting.MarkedPresentationEndpoint
+import Papers.LowTotalDegree.BCSHalting.PrecisionStandaloneComponentExistence
+import Papers.LowTotalDegree.ProjectionPCPManuscriptHardness
+
+#print axioms Papers.LowTotalDegree.BCSHalting.sharp_line_with_R
+#print axioms Papers.LowTotalDegree.BCSHalting.sharp_line_absolute
+#print axioms Papers.LowTotalDegree.BCSHalting.sharp_line_absolute_seeded
+#print axioms Papers.LowTotalDegree.BCSHalting.sharp_block
+#print axioms Papers.LowTotalDegree.BCSHalting.MarkedPresentationEndpoint.exists_universal_group_reduction
+#print axioms Papers.LowTotalDegree.BCSHalting.PrecisionStandaloneComponentExistence.exists_component
+#print axioms Papers.LowTotalDegree.BCSHalting.Theorem2Sharp.exists_pinned_sharp_paired_output
+#print axioms Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.projection_npHard
+#print axioms Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.xor_npHard
+#print axioms Papers.LowTotalDegree.ProjectionPCPManuscriptHardness.bell_npHard

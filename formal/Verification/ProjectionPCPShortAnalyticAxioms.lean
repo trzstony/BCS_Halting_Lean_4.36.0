@@ -1,0 +1,18 @@
+import Papers.LowTotalDegree.ProjectionPCPShortAnalyticEndpoint
+import Papers.LowTotalDegree.ProjectionPCPShortFieldPerfect
+
+/-! Axiom audit of the literal short-verifier analytic endpoint. -/
+
+set_option linter.hashCommand false
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortDecodedBudget.exists_decoded
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortDecodedBudget.decoded_occurrence_450
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortTestedBudget.tested_error_bound
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldRecovery.field_loss_exact
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldParity.parityFailure_le
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldClause.concrete_clause_le
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldRejection.field_loss_le_parity_add_clause
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldSoundness.recovered_field_loss
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortAnalyticEndpoint.whole_short_transfer
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortAnalyticEndpoint.formula_short_gap
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldPerfect.honest_short_words

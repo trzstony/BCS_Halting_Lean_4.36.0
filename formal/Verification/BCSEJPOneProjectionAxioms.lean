@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.EJPOneProjection
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms EJPOneProjection.topEmbed_injective
+#print axioms EJPOneProjection.top_fixColumn_mapsTo
+#print axioms EJPOneProjection.columnToMachine_bijective
+#print axioms EJPOneProjection.columnEquiv_generator
+#print axioms EJPOneProjection.fixed_distance_of_orbit
+#print axioms EJPOneProjection.column_displacement
+#print axioms EJPOneProjection.column_fixed_distance
+#print axioms EJPOneProjection.column_fixed_energy

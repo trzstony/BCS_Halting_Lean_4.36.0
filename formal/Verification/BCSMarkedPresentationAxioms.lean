@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.MarkedPresentationEndpoint
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms MarkedPresentationEndpoint.exists_universal_group_reduction
+#print axioms MarkedPresentationEndpoint.finite_quotient_not_tracial_obstruction

@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.TracialQuotientAction
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialUnitaryQuotient.ofAsymptoticMul
+#print axioms TracialUnitaryQuotient.presentedHom_survives
+#print axioms TracialMatrixQuotient.q_unitaryMatrix_eq_iff
+#print axioms TracialQuotientAction.embedUnits_injective
+#print axioms TracialQuotientAction.exactAction_apply

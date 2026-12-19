@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.ALTFiniteExpandingPartition
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTGlobalCornerUnits.assembled
+#print axioms ALTGlobalCornerUnits.global_corners_gap
+#print axioms ALTGlobalCornerEdit.corner_trace_leak
+#print axioms ALTGlobalCornerEdit.retained_row_error
+#print axioms ALTGlobalCornerEdit.assembled_edit
+#print axioms ALTGlobalCornerEdit.filled_edit_bound
+#print axioms ALTRankOneRefinement.exists_atoms
+#print axioms ALTRankOneRefinement.rank_one_corner_scalar
+#print axioms ALTFiniteExpandingPartition.actual_finite_expanding_partition

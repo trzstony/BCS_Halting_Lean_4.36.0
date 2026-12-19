@@ -1,0 +1,20 @@
+import Papers.LowTotalDegree.BCSHalting.CenterCompressionInvariance
+import Papers.LowTotalDegree.BCSHalting.CenterSlowAmbientControls
+import Papers.LowTotalDegree.BCSHalting.CenterLiveExpandingPartition
+import Papers.LowTotalDegree.BCSHalting.CenterExactBoundedLift
+import Papers.LowTotalDegree.BCSHalting.CenterFiniteTwirlLimit
+import Papers.LowTotalDegree.BCSHalting.TracialBLRArbitraryCode
+import Papers.LowTotalDegree.BCSHalting.PrecisionKilledComponent
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterWalkCompression.walk_compression
+#print axioms CenterWalkPowerBridge.norm_transfer
+#print axioms CenterUniformCompression.uniform_defect
+#print axioms CenterCompressionInvariance.defect_of_invariance
+#print axioms CenterSlowAmbientControls.exists_slow_controls
+#print axioms CenterExpandingPartitionSequence.partition_sequence
+#print axioms CenterLiveExpandingPartition.expands_live
+#print axioms CenterExactBoundedLift.exact_coefficient_lift
+#print axioms CenterFiniteTwirlLimit.twirl_tendsto
+#print axioms TracialBLRArbitraryCode.correction_actual
+#print axioms PrecisionKilledComponent.exists_component

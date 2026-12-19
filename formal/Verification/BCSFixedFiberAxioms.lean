@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonFixedFiber
+
+open Papers.LowTotalDegree.BCSHalting.ComparisonOperatorCauchy
+
+#print axioms comparison_of_paired_reflections
+#print axioms fixed_fiber_comparison

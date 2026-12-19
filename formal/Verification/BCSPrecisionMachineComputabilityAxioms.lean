@@ -1,0 +1,27 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionMachineComputability
+import Papers.LowTotalDegree.BCSHalting.EJPrecisionCompilerComputable
+import Papers.LowTotalDegree.BCSHalting.BaseCertificateComputability
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrimitiveTableauCompiler.compile_rec
+#print axioms PrimitiveTilingPrograms.equationPrograms_exact
+#print axioms PrimitiveTilingPrograms.equationPrograms_rec
+#print axioms PrimitiveTransvectionWords.codedKill_exact
+#print axioms PrimitiveTransvectionWords.codedKill_rec
+#print axioms PrecisionSetupComputability.wireSetup_exact
+#print axioms PrecisionSetupComputability.wireOutput_computable
+#print axioms PrecisionMachineComputability.machinePrograms_rec
+#print axioms PrecisionMachineComputability.machineWireOutput_exact
+#print axioms PrecisionMachineComputability.machineWireOutput_computable
+#print axioms PrecisionMachineComputability.machineWireKills_exact
+#print axioms PrecisionMachineComputability.machineWireKills_rec
+#print axioms PrecisionMachineComputability.machineWireFull_exact
+#print axioms PrecisionMachineComputability.machineWireFull_computable
+#print axioms PrecisionMachineComputability.machineWireFull_tolerance_pos
+#print axioms EJPrecisionCompilerComputable.compile_computable
+#print axioms EJPrecisionCompilerComputable.compile_exact
+#print axioms EJPrecisionCompilerComputable.compile_tolerance_pos
+#print axioms BaseCertificateComputability.reduce_rec
+#print axioms BaseCertificateComputability.certAt_rec
+#print axioms BaseCertificateComputability.certificateLength_computable

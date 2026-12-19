@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionSelectedComponentAvailability
+
+open Papers.LowTotalDegree.BCSHalting
+
+set_option linter.hashCommand false in
+#print axioms PrecisionSelectedComponentAvailability.roots_eventually_tested

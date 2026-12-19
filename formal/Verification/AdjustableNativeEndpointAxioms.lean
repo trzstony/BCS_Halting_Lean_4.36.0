@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.AdjustableNativeEndpoint
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ComparisonAdjustableGap.poly_root
+#print axioms NumericAdjustableWire.positiveRows_computable
+#print axioms NumericAdjustableWire.rows_exact_at
+#print axioms AdjustableSharpRecovery.projective_recovery
+#print axioms AdjustableSharpRecovery.serialized_recovery
+#print axioms AdjustableNativeWire.exact_verifier
+#print axioms AdjustableNativeEndpoint.exactEmitter
+#print axioms AdjustableNativeEndpoint.exists_pinned_paired_output

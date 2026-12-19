@@ -1,0 +1,16 @@
+import Papers.LowTotalDegree.BCSHalting.GroupAlgebraSOSInterior
+import Papers.LowTotalDegree.BCSHalting.GroupAlgebraSOSCertificate
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ComplexGroupAlgebraStar.involution_mul
+#print axioms GroupAlgebraSOSOrderUnit.unit_group_square
+#print axioms GroupAlgebraSOSOrderUnit.orderUnit
+#print axioms GroupAlgebraSOSInterior.one_algebraic_interior
+#print axioms OrderUnitRieszSeparation.separate
+#print axioms GroupAlgebraSOSSeparation.candidate_separator
+#print axioms GroupAlgebraPositiveFunctional.candidate_state
+#print axioms GroupAlgebraGNS.representation
+#print axioms GroupAlgebraGNS.defect_displacement
+#print axioms GroupAlgebraSOSCertificate.candidate_isSOS
+#print axioms GroupAlgebraSOSCertificate.candidate_isSOS_of_kazhdan_projection

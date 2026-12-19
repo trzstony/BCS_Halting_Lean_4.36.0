@@ -1,0 +1,35 @@
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:427:62: warning: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:485:54: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:531:41: warning: Unused tactic linter: `(try simp only [length_flattenAt])` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:532:40: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:533:40: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:572:41: warning: Unused tactic linter: `(try simp only [length_flattenAt])` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:573:40: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:574:40: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:601:41: warning: Unused tactic linter: `(try simp only [length_flattenAt])` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/Foundations/SAT/Formula.lean:602:40: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

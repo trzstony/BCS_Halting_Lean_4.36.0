@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.AdjustableVerifierWireLaw
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms AdjustableVerifierWireLaw.exists_perfect_iff
+#print axioms AdjustableVerifierWireLaw.wireWeight_eq
+#print axioms AdjustableVerifierWireLaw.row_properties
+#print axioms AdjustableVerifierWireLaw.machine_rows_normalized

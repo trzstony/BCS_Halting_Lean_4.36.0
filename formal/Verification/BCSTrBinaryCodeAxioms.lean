@@ -1,0 +1,3 @@
+import Papers.LowTotalDegree.BCSHalting.TracialBinaryCode
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialBinaryCode.exact_code_of_zero_defect

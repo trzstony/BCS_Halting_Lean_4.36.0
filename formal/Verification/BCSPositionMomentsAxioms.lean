@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonPositionMoments
+open Papers.LowTotalDegree.BCSHalting.ComparisonOperatorCauchy
+#print axioms sum_positionWeight
+#print axioms positionWeight_unpositioned
+#print axioms unpositionedWeight_normalized
+#print axioms mean_positionedHalfPair
+#print axioms position_moment_bounds
+#print axioms expect_mono
+#print axioms position_fourth_le_one

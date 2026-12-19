@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.ALTFiniteReconstruction
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTFiniteReconstruction.finite_comparison
+#print axioms ALTFiniteReconstruction.coordinate_reconstruction

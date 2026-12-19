@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionCountersequenceLivePartition
+import Papers.LowTotalDegree.BCSHalting.CenterInternalTwirlLift
+import Papers.LowTotalDegree.BCSHalting.PrecisionAmbientCenterPartition
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterExactBoundedLift.coefficient_conj_vanishes
+#print axioms CenterTracialPartition.invariant_uniform_defect
+#print axioms CenterTracialPartition.partition_of_invariant_center
+#print axioms PrecisionCountersequencePartition.invariant_of_center_lifts
+#print axioms PrecisionCountersequencePartition.exists_partition
+#print axioms PrecisionCountersequenceLivePartition.exists_live_partition
+#print axioms CenterInternalTwirlLift.conjugated_box_lift_via_internal
+#print axioms PrecisionAmbientCenterPartition.pGen_exact
+#print axioms PrecisionAmbientCenterPartition.invariant_of_internal_twirl

@@ -1,0 +1,4 @@
+[replay output]/upstream-src/MIPRE/TM/Interp/Instr.lean:12:0: warning: 
+'Mathlib.Data.Sign.Defs' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Sign.Defs

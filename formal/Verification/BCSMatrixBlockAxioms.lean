@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.MatrixBlockKazhdanConstants
+import Papers.LowTotalDegree.BCSHalting.MatrixBlockTransport
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms MatrixGroupGeneration.top_mem
+#print axioms MatrixGroupGeneration.middle_mem
+#print axioms MatrixGroupGeneration.c_comm
+#print axioms MatrixBlockDecomposition.parabolic_factors
+#print axioms MatrixBlockDecomposition.hBlock_factors
+#print axioms MatrixBlockTransport.inMachine_mid
+#print axioms MatrixBlockDisplacement.hBlock_displacement
+#print axioms MatrixBlockDisplacement.parabolic_displacement
+#print axioms MatrixBlockKazhdanConstants.h_constant
+#print axioms MatrixBlockKazhdanConstants.parabolic_constant

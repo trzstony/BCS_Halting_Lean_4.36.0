@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.TracialWeakBoundAssembly
+import Papers.LowTotalDegree.BCSHalting.TracialEventUnion
+import Papers.LowTotalDegree.BCSHalting.TracialInvariantSignCorrection
+import Papers.LowTotalDegree.BCSHalting.TracialCenterPlaneMargin
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialCenterWeakMask.weak_mask_norm_cap
+#print axioms TracialWeakMaskCovariance.weak_event_conj
+#print axioms TracialWeakMaskCovariance.masked_conditional_expectation
+#print axioms TracialEventUnion.masked_union3
+#print axioms TracialWeakBoundAssembly.weak_bound_from_angles
+#print axioms TracialInvariantSignCorrection.iterate_invariant_sign
+#print axioms TracialCenterMarginEvent.margin_cost_tracial
+#print axioms TracialCenterPlaneMargin.margin_event_mass_le

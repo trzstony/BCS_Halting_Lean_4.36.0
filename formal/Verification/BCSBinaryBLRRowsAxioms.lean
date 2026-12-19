@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.BinaryBLRRows
+import Papers.LowTotalDegree.BCSHalting.BinarySpanCovariance
+import Papers.LowTotalDegree.BCSHalting.BinaryPointwiseSpanFixer
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms BinarySpanCovariance.spanStabilizer_covariance
+#print axioms BinaryPointwiseSpanFixer.pointwise_mem_spanStabilizer
+#print axioms BinaryBLRRows.inf_planes_eq_line
+#print axioms BinaryBLRRows.line_inf_plane_eq_bot
+#print axioms BinaryBLRRows.shifted_line_inf_plane_eq_bot
+#print axioms BinaryBLRRows.weak_independent_pairs
+#print axioms BinaryBLRRows.alternate_pred_pair
+#print axioms BinaryBLRRows.exists_outside_plane

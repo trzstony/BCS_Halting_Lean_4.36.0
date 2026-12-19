@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionActualComponentSigns
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionActualComponentSigns.ambient_tests
+#print axioms PrecisionActualComponentSigns.act_of_value
+#print axioms PrecisionActualComponentSigns.exists_component_with_actual_signs

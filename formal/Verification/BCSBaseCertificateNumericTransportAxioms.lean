@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.BaseCertificateNumericTransport
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms BaseCertificateNumericTransport.codeRaw_encode
+#print axioms BaseCertificateNumericTransport.interpret_codeRaw
+#print axioms BaseCertificateNumericTransport.certificateAt_codeRaw

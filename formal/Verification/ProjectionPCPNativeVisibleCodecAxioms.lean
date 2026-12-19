@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.ProjectionPCPShortNativeVisibleCodec
+import Papers.LowTotalDegree.ProjectionPCPVisiblePacket
+import Papers.LowTotalDegree.ProjectionPCPShortNativeBranch
+import Papers.LowTotalDegree.ProjectionPCPFieldBitNativeLines
+
+open Papers.LowTotalDegree
+#print axioms ProjectionPCPShortNativeVisibleCodec.rowWire_injOn
+#print axioms ProjectionPCPShortNativeVisibleCodec.validAliceEncoding
+#print axioms ProjectionPCPShortNativeVisibleCodec.validBobEncoding
+#print axioms ProjectionPCPVisiblePacket.wrongColumn_not_in_key_range
+#print axioms ProjectionPCPFieldBitNativeLines.nativeLines_polytime
+#print axioms ProjectionPCPFieldBitNativeLines.nativeLines_mem
+#print axioms ProjectionPCPFieldBitNativeLines.nativeLines_nodup
+#print axioms ProjectionPCPFieldBitNativeLines.nativeLines_length

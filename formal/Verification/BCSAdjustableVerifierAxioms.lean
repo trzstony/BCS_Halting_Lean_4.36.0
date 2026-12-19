@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRepetition
+import Papers.LowTotalDegree.BCSHalting.AdjustableVerifierSerialization
+
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierSoundness.winProbability_lt
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierSoundness.exists_perfect
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRepetition.exists_uniform_count_lt_cap
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRepetition.exists_uniform_adjustable_output_sound
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRepetition.output_perfect
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierSerialization.renamed_game_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierSerialization.serialize

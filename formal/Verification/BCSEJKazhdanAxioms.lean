@@ -1,0 +1,95 @@
+import Papers.LowTotalDegree.BCSHalting.EJDiagonalKazhdan
+import Papers.LowTotalDegree.BCSHalting.EJKassabovFullRectangle
+import Papers.LowTotalDegree.BCSHalting.EJKassabovConcreteCylinders
+import Papers.LowTotalDegree.BCSHalting.EJKassabovRelativeBridge
+import Papers.LowTotalDegree.BCSHalting.EJKassabovRankShears
+import Papers.LowTotalDegree.BCSHalting.EJKassabovValuationCells
+import Papers.LowTotalDegree.BCSHalting.EJKassabovFullSlotShears
+import Papers.LowTotalDegree.BCSHalting.EJComplexDiagonal
+import Papers.LowTotalDegree.BCSHalting.EJKassabovMassTransfer
+import Papers.LowTotalDegree.BCSHalting.EJKassabovScalars
+import Papers.LowTotalDegree.BCSHalting.EJVertexMovement
+import Papers.LowTotalDegree.BCSHalting.EJSigmaGeneration
+import Papers.LowTotalDegree.BCSHalting.EJGraphCompression
+import Papers.LowTotalDegree.BCSHalting.EJProjectionReciprocity
+import Papers.LowTotalDegree.BCSHalting.EJDiagonalAssembly
+import Papers.LowTotalDegree.BCSHalting.EJGraphTriangle
+import Papers.LowTotalDegree.BCSHalting.EJKassabovDualOrder
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms EJClassTwoAngle.norm_proj_sq_of_commutator_neg
+#print axioms EJClassTwoAngle.norm_proj_sq_of_central_commutators
+#print axioms EJElementaryBlocks.blocks_generate
+#print axioms EJElementaryBlocks.vertex_projection_bound
+#print axioms EJElementaryVertex.vertex_factors
+#print axioms EJElementaryVertex.four_edge_bound
+#print axioms EJElementaryVertex.two_edge_bound
+#print axioms EJGraphTriangle.triangle_energy_bound
+#print axioms EJKazhdanScalars.codistance_bound
+#print axioms EJKazhdanScalars.diagonalConstant_rank_bound
+#print axioms EJKassabovDualOrder.chosen_shear_images_disjoint
+#print axioms EJDiagonalAssembly.finite_generators_movement
+#print axioms EJGraphSix.energy_triangle_count
+#print axioms EJGraphSix.energy_zero_mean
+#print axioms EJGraphCompression.compressed_surjective
+#print axioms EJGraphCompression.energy_of_preimage_le
+#print axioms EJProjectionReciprocity.lower_projection_complement
+#print axioms EJSigmaGeneration.sigma_generates
+#print axioms EJConcreteGraph.adj_iff
+#print axioms EJConcreteGraph.shortA_endpoints
+#print axioms EJConcreteGraph.shortB_endpoints
+#print axioms EJFixedFields.fixed_diff
+#print axioms EJConcreteEnergy.triangle_total
+#print axioms EJConcreteEnergy.residual_total
+#print axioms EJCompressedFixedFields.orthogonal_codistance
+#print axioms EJProjectionReciprocity.lower_projection_complement_in
+#print axioms EJOrbitMovement.vertex_from_distance
+#print axioms EJVertexMovement.vertex_moves
+#print axioms EJVertexMovement.exact_diagonal_movement_of_relative
+#print axioms EJComplexDiagonal.diagonal_complex_of_relative
+#print axioms EJComplexDiagonal.all_elements_complex_of_relative
+#print axioms EJKassabovMassTransfer.transport_mass
+#print axioms EJKassabovScalars.two_coordinate_mass
+#print axioms EJKassabovScalars.first_rank_transfer
+#print axioms EJKassabovScalars.rank_sum_le
+#print axioms EJKassabovCylinder.sum_components_norm_sq
+#print axioms EJKassabovCylinderEvents.event_projection
+#print axioms EJKassabovCylinderEvents.mem_event_of_incompatible_labels
+#print axioms EJKassabovMonomials.polynomial_translation_fixed
+#print axioms EJKassabovCutoffLimit.cutoff_projection_tendsto
+#print axioms EJKassabovCutoffLimit.all_translation_move_le
+#print axioms EJKassabovRelativeBridge.rectangular_of_cutoff
+#print axioms EJKassabovRelativeBridge.relative_of_rectangular
+#print axioms EJKassabovCylinderShears.row_character_shear
+#print axioms EJKassabovCylinderShears.column_character_shear
+#print axioms EJKassabovConcreteCylinders.fixed_cutoff_iff_zero_label
+#print axioms EJKassabovValuationCells.cells_cover
+#print axioms EJKassabovValuationCells.chosen_shear_AB_to_CD
+#print axioms EJKassabovRankLift.rank_lift
+#print axioms EJKassabovRankShears.shear_transports_rank
+#print axioms EJKassabovFullSlotShears.row_shear_wholeRow
+#print axioms EJKassabovFullSlotShears.col_shear_wholeCol
+#print axioms EJKassabovScalars.rectangular_budget
+#print axioms EJKassabovEventMass.constant_cell_mass_le
+#print axioms EJKassabovCellPartition.nonzero_cells_cover
+#print axioms EJKassabovBaseCells.unit_A_to_B
+#print axioms EJKassabovBaseCells.unit_C_to_B
+#print axioms EJKassabovBaseVariableCells.source_map_le_target
+#print axioms EJKassabovBaseMass.variable_mass_transfer
+#print axioms EJKassabovTwoSlots.vertical_cutoff
+#print axioms EJKassabovTwoSlots.vertical
+#print axioms EJKassabovMatrixRankLifts.rectangular_move_of_two_slots
+#print axioms EJKassabovRootEmbedding.embedElem_root
+#print axioms EJKassabovRectangle.rectangle_of_two_rows
+#print axioms EJKassabovWordReversal.reverseWord_monomial
+#print axioms EJKassabovTransposeEquiv.flip_root
+#print axioms EJKassabovFlipFixed.fixed_flip
+#print axioms EJKassabovFullRectangle.horizontal
+#print axioms EJKassabovFullRectangle.full_rectangle
+#print axioms EJDiagonalKazhdan.relative_movement
+#print axioms EJDiagonalKazhdan.diagonal_real
+#print axioms EJDiagonalKazhdan.diagonal_complex
+#print axioms EJDiagonalKazhdan.fixed_distance_complex
+#print axioms EJDiagonalKazhdan.all_elements_complex
+#print axioms EJDiagonalKazhdan.complementary_movement

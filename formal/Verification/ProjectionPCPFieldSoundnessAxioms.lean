@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.ProjectionPCPFieldSoundness
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPFirstLineDecode.decode_first_line
+#print axioms Papers.LowTotalDegree.ProjectionPCPFirstCurveBound.curve_polynomial_bound
+#print axioms Papers.LowTotalDegree.ProjectionPCPSecondLineDecode.decode_second_line
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldRecovery.outer_recovery_of_first
+#print axioms Papers.LowTotalDegree.ProjectionPCPClauseBudget.clause_failure_39
+#print axioms Papers.LowTotalDegree.ProjectionPCPOuterClauseChain.clause_outer_point_budget
+#print axioms Papers.LowTotalDegree.ProjectionPCPGlobalClauseBudget.globalClauseBudget
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldSoundness.field_loss_from_clause_lower
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldSoundness.formula_field_soundness

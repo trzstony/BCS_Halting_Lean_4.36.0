@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.ALTOrthogonalCoverage
+import Papers.LowTotalDegree.BCSHalting.ALTFullCoarea
+import Papers.LowTotalDegree.BCSHalting.ALTDilationFunctional
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ALTOrthogonalCoverage.normalized_cutoff_loss
+#print axioms ALTFullCoarea.exists_full_hermitian_threshold
+#print axioms ALTDilationFunctional.cfc_blockDiag
+#print axioms ALTDilationFunctional.signed_dilation
+#print axioms ALTDilationFunctional.rectCut_source

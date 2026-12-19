@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.ProjectionPCPShortChosenGap
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPShortFiniteAdapter.extendFinite
+#print axioms ProjectionPCPShortFiniteAdapter.accepted_plus_error
+#print axioms ProjectionPCPShortFiniteAdapter.finite_score_eq
+#print axioms ProjectionPCPShortExplicitValue.extended
+#print axioms ProjectionPCPShortExplicitValue.exact_visible_loss
+#print axioms ProjectionPCPShortExplicitEndpoint.finite_gap
+#print axioms ProjectionPCPShortChosenGame.chosen_perfect
+#print axioms ProjectionPCPShortChosenGap.chosen_gap
+#print axioms ProjectionPCPShortChosenGap.chosen_gap_of_lower_bound

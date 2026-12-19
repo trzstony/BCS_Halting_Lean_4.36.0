@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.HaltingFiniteCompleteness
+import Papers.LowTotalDegree.BCSHalting.BaseRestrictionGap
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms HaltingLinearCompiler.permVal_conjugacies
+#print axioms HaltingLinearCompiler.finiteWitness_linearSolution
+#print axioms HaltingLinearCompiler.finiteWitness_exists_perfect
+#print axioms BaseRestrictionGap.certificate_min_bound
+#print axioms BaseRestrictionGap.word_survives_of_marker

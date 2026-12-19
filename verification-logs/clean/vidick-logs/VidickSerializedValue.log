@@ -1,0 +1,30 @@
+[replay output]/vidick-src/VidickSerializedValue.lean:139:0: warning: automatically included section variable(s) unused in theorem `Papers.LowTotalDegree.BCSHalting.VidickSerializedValue.source_mem`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+[replay output]/vidick-src/VidickSerializedValue.lean:146:0: warning: automatically included section variable(s) unused in theorem `Papers.LowTotalDegree.BCSHalting.VidickSerializedValue.source_normalized`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+[replay output]/vidick-src/VidickSerializedValue.lean:179:0: warning: automatically included section variable(s) unused in theorem `Papers.LowTotalDegree.BCSHalting.VidickSerializedValue.key_encodeRow`:
+  [Fintype V]
+  [Encodable J]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Encodable J] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+[replay output]/vidick-src/VidickSerializedValue.lean:186:0: warning: automatically included section variable(s) unused in theorem `Papers.LowTotalDegree.BCSHalting.VidickSerializedValue.var_of_source`:
+  [Fintype V]
+  [Encodable J]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Encodable J] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

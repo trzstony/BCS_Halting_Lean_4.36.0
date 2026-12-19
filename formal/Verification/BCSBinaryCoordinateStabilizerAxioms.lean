@@ -1,0 +1,4 @@
+import Papers.LowTotalDegree.BCSHalting.BinaryCoordinateStabilizer
+open Papers.LowTotalDegree.BCSHalting
+#print axioms BinaryCoordinateStabilizer.line_coordinate
+#print axioms BinaryCoordinateStabilizer.line_fixColumn

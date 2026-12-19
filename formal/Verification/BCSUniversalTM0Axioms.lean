@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.UniversalFiniteTM0
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms FiniteTM0Support.restrict_dom
+#print axioms UniversalTM0Pipeline.evaluateIndex_part
+#print axioms UniversalTM0Pipeline.raw_supports
+#print axioms UniversalTM0Pipeline.raw_universal
+#print axioms UniversalTM0TapeComputability.bits_prim
+#print axioms UniversalTM0TapeComputability.trNat_prim
+#print axioms UniversalTM0TapeComputability.programTape_computable
+#print axioms UniversalFiniteTM0.machine_dom
+#print axioms UniversalFiniteTM0.exact_halting_encoder

@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.NonhyperlinearWireGroup
+import Papers.LowTotalDegree.BCSHalting.NonhyperlinearCompilerEndpoint
+import Papers.LowTotalDegree.BCSHalting.NonhyperlinearIncidenceModel
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms NonhyperlinearDiagonal.kills_re
+#print axioms NonhyperlinearDiagonal.exists_nonhalting_mark_survives
+#print axioms NonhyperlinearWireGroup.exists_compiler_no_marked
+#print axioms NonhyperlinearRowModel.mark_survives
+#print axioms NonhyperlinearIncidence.incidence_row
+#print axioms NonhyperlinearIncidenceModel.model_of_incidence
+#print axioms NonhyperlinearIncidenceModel.mark_survives_of_incidence
+#print axioms NonhyperlinearHonestWire.serialize_hasRows
+#print axioms NonhyperlinearCompilerEndpoint.halts_mark_survives
+#print axioms NonhyperlinearCompilerEndpoint.pinned_self_code

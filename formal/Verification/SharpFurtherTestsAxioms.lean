@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.SharpFurtherTests
+
+#print axioms Papers.LowTotalDegree.AffineSpaces.flat_sharp_with_R
+#print axioms Papers.LowTotalDegree.AffineSpaces.flat_sharp_absolute
+#print axioms Papers.LowTotalDegree.DiagonalSampling.diagonal_bounds_of_predictors_improved
+#print axioms Papers.LowTotalDegree.DiagonalSampling.diagonal_bounds_of_predictors_const
+#print axioms Papers.LowTotalDegree.DiagonalSampling.diagonal_mixed_upper_const
+#print axioms Papers.LowTotalDegree.DiagonalSampling.diagonal_sharp_with_R
+#print axioms Papers.LowTotalDegree.DiagonalSampling.diagonal_sharp_absolute
+
+#print axioms Papers.LowTotalDegree.DiagonalSampling.diagonal_improved_absolute

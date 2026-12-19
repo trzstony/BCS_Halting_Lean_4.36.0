@@ -1,0 +1,21 @@
+'Papers.LowTotalDegree.BCSHalting.CenterRankClassComplex.center_iff_complex_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.CenterRankClassCoordinateAlgebra.center_iff_internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.CenterRankClassFixedComplex.box_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.CenterRankClassFixedComplex.fixed_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.CenterRankClassFixedComplex.scalar_of_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.TracialSelectedBinaryEquivariance.binaryWord_eq_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.TracialSelectedBinaryEquivariance.binaryWord_covariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionAdjustableVerifier
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionTupleObstruction.tracialNo_iff_tuple
+#print axioms PrecisionTupleObstruction.base_value_le
+#print axioms PrecisionFixedVerifier.exists_compiled_fixed
+#print axioms PrecisionAdjustableVerifier.threshold_lt_one
+#print axioms PrecisionAdjustableVerifier.exists_compiled_adjustable

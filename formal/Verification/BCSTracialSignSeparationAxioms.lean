@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.TracialSignSeparation
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms BinarySpanStabilizers.outside_empty
+#print axioms BinarySpanStabilizers.spanStabilizer_bot
+#print axioms BinarySpanStabilizers.spanStabilizer_anti
+#print axioms TracialSignIndicators.negative_isEvent
+#print axioms TracialSignIndicators.mass_eq_norm_sq
+#print axioms TracialSignIndicators.variance_eq
+#print axioms TracialSignIndicators.negative_joint
+#print axioms TracialSignSeparation.event_covariance_le
+#print axioms TracialSignSeparation.exact_sign_separation
+#print axioms TracialSignSeparation.tracial_codeword_separation

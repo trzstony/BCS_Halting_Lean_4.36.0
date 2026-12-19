@@ -1,0 +1,4 @@
+import Papers.LowTotalDegree.BCSHalting.RepetitionTheorem
+
+#print axioms QuantumParallelRepetition.distributionUniformExponential
+#print axioms Papers.LowTotalDegree.BCSHalting.RepetitionIntegration.exists_uniform_count_sound

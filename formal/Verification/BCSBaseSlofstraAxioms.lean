@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.BaseSlofstraAttainment
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms BaseSlofstraForward.nice_reverse
+#print axioms BaseSlofstraForward.sixRow_valid
+#print axioms BaseSlofstraCompiler.niceRelations
+#print axioms BaseSlofstraCompiler.compiledSolution_old
+#print axioms BaseSlofstraCompiler.flattenFour_star
+#print axioms BaseSlofstraCompiler.compile_exists_perfect

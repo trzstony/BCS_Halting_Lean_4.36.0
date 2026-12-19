@@ -1,0 +1,19 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualIdempotentDefect
+import Papers.LowTotalDegree.BCSHalting.ALTActualDiagonalDefect
+import Papers.LowTotalDegree.BCSHalting.ALTReconstructRank
+import Papers.LowTotalDegree.BCSHalting.ALTReconstructMatching
+import Papers.LowTotalDegree.BCSHalting.ALTActualSymmetricPower
+import Papers.LowTotalDegree.BCSHalting.ALTReconstructClipping
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTActualSchwarz.power_schwarz
+#print axioms ALTActualSchwarz.power_preserves_contraction
+#print axioms ALTActualIdempotentDefect.actual_defect_of_reblocked_powers
+#print axioms ALTActualDiagonalDefect.scalar_operator_decay
+#print axioms ALTActualDiagonalDefect.scalar_decay_rate_tendsto
+#print axioms ALTReconstructRank.trace_sq_le_rank_norm_sq
+#print axioms ALTReconstructRank.rectangular_rank_ratio
+#print axioms ALTReconstructMatching.maximal_bad_matching
+#print axioms ALTReconstructMatching.covered_weight_le
+#print axioms ALTActualSymmetricPower.smoothing_trace_symmetric
+#print axioms ALTReconstructClipping.exists_ambient_clip
+#print axioms ALTReconstructClipping.exists_rectangle_clip

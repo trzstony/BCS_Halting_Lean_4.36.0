@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.CenterRankExpectationActual
+import Papers.LowTotalDegree.BCSHalting.CenterRankExpectationUniform
+import Papers.LowTotalDegree.BCSHalting.CenterRankExpectationLocalize
+import Papers.LowTotalDegree.BCSHalting.PrecisionSelectedReplay
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterRankExpectation.E_schwarz
+#print axioms CenterRankExpectation.E_contraction
+#print axioms CenterRankExpectation.ambient_orthogonal
+#print axioms CenterRankExpectation.ambient_contraction
+#print axioms CenterRankExpectationLimit.exists_bounded_projection
+#print axioms CenterRankExpectationLimit.projection_of_internal
+#print axioms CenterRankExpectationUniform.exists_uniform
+#print axioms CenterRankExpectationLocalize.localize_after_edit
+#print axioms PrecisionSelectedReplay.impossible_of_selected_center_and_signs
+#print axioms CenterRankExpectationActual.exists_ambient_controls
+#print axioms CenterRankExpectationActual.exists_local_controls

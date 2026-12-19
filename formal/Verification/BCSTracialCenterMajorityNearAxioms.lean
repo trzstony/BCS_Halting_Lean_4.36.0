@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.TracialCenterMajorityNear
+import Papers.LowTotalDegree.BCSHalting.TracialCenterPredictionAngle
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialCenterMajorityNear.canonical_objective
+#print axioms TracialCenterMajorityNear.majority_distance_near
+#print axioms TracialCenterSignClosed.exists_sign_limit
+#print axioms TracialCenterHammingMetric.hamming_eq_sq
+#print axioms TracialCenterHammingMetric.complete_hamming
+#print axioms TracialCenterPredictionAngle.prediction_angle

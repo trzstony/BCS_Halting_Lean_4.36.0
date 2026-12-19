@@ -1,0 +1,12 @@
+'Papers.LowTotalDegree.BCSHalting.ALTActualPinchTwirl.pinch_twirl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualMASA.diagonal_commutes_generators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualMASA.diagonal_of_commuting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTLazyMatrixDecay.transition_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,21 @@
+import Papers.LowTotalDegree.TupleIndividualVerifier
+
+namespace Papers.LowTotalDegree.Tuple
+
+#print axioms axisSplitEquiv_hidden
+#print axioms axisPolynomial_eval
+#print axioms hidden_axis_prediction_bound
+#print axioms actual_axis_root
+#print axioms actual_bad_axis_mass
+#print axioms actual_axis_bad_mass_lower
+#print axioms grouped_axis_projected_energy
+#print axioms axis_first_energy
+#print axioms axis_offending_mixed_upper
+#print axioms individual_degree_relabel
+#print axioms individual_degree_axis_correction
+#print axioms individual_axis_point_budgets
+#print axioms simultaneous_individual_degree_of_observed_branches
+#print axioms individualDiagonal_labeled_loss
+#print axioms simultaneous_individual_degree
+
+end Papers.LowTotalDegree.Tuple

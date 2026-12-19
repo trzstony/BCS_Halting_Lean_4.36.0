@@ -1,0 +1,21 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionComponentSigns
+import Papers.LowTotalDegree.BCSHalting.PrecisionAmbientSignCovariance
+import Papers.LowTotalDegree.BCSHalting.PrecisionActualSignCovariance
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionSelectedDetector.detect_cap
+#print axioms PrecisionSelectedDetector.detect_measured
+#print axioms PrecisionSelectedDetector.detecting_mean
+#print axioms CornerSelectedCovariance.restricted_mul
+#print axioms CornerSelectedCovariance.restricted_one
+#print axioms CornerSelectedCovariance.covariance_selected
+#print axioms PrecisionAmbientSignCovariance.topRoot_covariance
+#print axioms PrecisionAmbientSignCovariance.topRoot_column_invariant
+#print axioms PrecisionAmbientSignCovariance.detecting_covariance
+#print axioms PrecisionComponentSigns.exists_component_and_signs
+#print axioms PrecisionActualSignCovariance.token_image
+#print axioms PrecisionActualSignCovariance.letter_image
+#print axioms PrecisionActualSignCovariance.binary_covariance
+#print axioms PrecisionActualSignCovariance.column_invariant
+#print axioms PrecisionActualSignCovariance.marked_covariance

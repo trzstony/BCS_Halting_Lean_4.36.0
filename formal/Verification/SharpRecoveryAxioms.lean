@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.RecoverySharpConstant
+
+open Papers.LowTotalDegree.BCSHalting.RecoverySharpConstant
+
+#print axioms wordLocal_of_lineLoss
+#print axioms wordLocal_from_punctured
+#print axioms projective_recovery
+#print axioms projective_recovery_serialized
+#print axioms recover_serialized_repetition

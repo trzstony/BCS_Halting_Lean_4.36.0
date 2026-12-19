@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.NonhyperlinearCommutingEndpoint
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms NonhyperlinearRegular.state_norm
+#print axioms NonhyperlinearRegular.left_right_commute
+#print axioms NonhyperlinearPresentedRows.rowValue_prod
+#print axioms NonhyperlinearMeasurements.winsPerfect
+#print axioms NonhyperlinearJoint.illegal_row_zero
+#print axioms NonhyperlinearCommutingWire.perfect_of_wire_law
+#print axioms NonhyperlinearCommutingEndpoint.pinned_commuting_separation

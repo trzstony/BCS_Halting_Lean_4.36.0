@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.ALTResolventIncrementEnergy
+import Papers.LowTotalDegree.BCSHalting.ALTSpectralCutOrder
+import Papers.LowTotalDegree.BCSHalting.ALTResolventOverlap
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ALTResolventBoundary.boundary
+#print axioms ALTResolventFactor.factor_gram
+#print axioms ALTResolventFactor.factor_comm_bound
+#print axioms ALTResolventIncrementEnergy.increment_family_energy
+#print axioms ALTResolventOverlap.overlap_trace_bound
+#print axioms ALTSpectralCutOrder.spectralCut_rank_le
+#print axioms ALTSpectralCutOrder.spectralCut_le_scaled

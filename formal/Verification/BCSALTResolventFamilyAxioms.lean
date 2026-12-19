@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.ALTTheorem33
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ALTTraceCoverage.deficit_le_majorant
+#print axioms ALTSpectralRankTrace.le_cut_add_loss
+#print axioms ALTResolventCoverage.coverage_deficit
+#print axioms ALTResolventCoverage.resolvent_low_trace
+#print axioms ALTResolventFamily.normalizedEnergy_increment_family
+#print axioms ALTResolventFamily.threshold_overlap
+#print axioms ALTTheorem33.resolvent_family_improvement

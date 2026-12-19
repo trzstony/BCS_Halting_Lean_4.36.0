@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.MatrixRationalSOSCandidate
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms RationalSOSWordSearch.find_spec
+#print axioms RationalSOSWordSearch.computable_findIndex
+#print axioms MatrixRationalSOSSearch.eqWord_spec
+#print axioms MatrixRationalSOSSearch.search_spec
+#print axioms MatrixRationalSOSCandidate.interpret_rawCandidate
+#print axioms MatrixRationalSOSCandidate.certificate_spec

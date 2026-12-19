@@ -1,0 +1,22 @@
+import Papers.LowTotalDegree.BCSHalting.TracialConcreteListSpec
+import Papers.LowTotalDegree.BCSHalting.TracialBLRProjectedCode
+import Papers.LowTotalDegree.BCSHalting.TracialFiniteCodeDefect
+import Papers.LowTotalDegree.BCSHalting.TracialFiniteCodeLists
+import Papers.LowTotalDegree.BCSHalting.TracialRoundedGateOperator
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialBLRCodeSeparation.separated_codewords
+#print axioms TracialFiniteSignLimit.finiteDist_limit
+#print axioms TracialBLRModule.orbit_signAt_add
+#print axioms TracialBLRModule.signAt_codeOfSign
+#print axioms TracialBLRModule.signAt_op
+#print axioms TracialBLRProjectedCode.projected_correction
+#print axioms TracialRoundedSignAction.point_roundAction
+#print axioms TracialRoundedGateOperator.roundedGate_limit
+#print axioms TracialFiniteCodeDefect.coordinateDefect_limit
+#print axioms TracialFiniteCodeLists.Spec.point_representative
+#print axioms TracialFiniteCodeLists.Spec.gate_fallback_absent
+#print axioms TracialFiniteCodeLists.Spec.eventually_periodic
+
+#print axioms TracialConcreteListSpec.listSpec

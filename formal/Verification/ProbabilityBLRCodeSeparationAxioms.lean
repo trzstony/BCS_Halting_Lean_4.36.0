@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.ProbabilityBLRCodeSeparation
+
+open Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAngle
+open Papers.LowTotalDegree.BCSHalting.ProbabilityBLRCodeSeparation
+
+#print axioms koopman_apply_ae
+#print axioms probability_projection_angle
+#print axioms event_covariance
+#print axioms two_sided_separation_events
+#print axioms ofReference_base
+#print axioms codewords_separated
+#print axioms reference_codewords_separated

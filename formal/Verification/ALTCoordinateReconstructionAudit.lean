@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.ALTCoordinateQuotient
+import Papers.LowTotalDegree.BCSHalting.ALTScalarPinchEstimate
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTCoordinateExpansion.select_damping
+#print axioms ALTCoordinateExpansion.actual_eventual_expansion
+#print axioms ALTAllCoordinates.identity_fallback
+#print axioms ALTAllCoordinates.actual_all_coordinates
+#print axioms ALTCoordinateQuotient.coordinate_unitary_class
+#print axioms ALTCoordinateQuotient.actual_coordinate_lifts
+#print axioms ALTScalarPinchEstimate.finite_scalar_pinch

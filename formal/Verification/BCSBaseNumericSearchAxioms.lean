@@ -1,0 +1,47 @@
+import Papers.LowTotalDegree.BCSHalting.BaseCertificateNumericMinSearch
+import Papers.LowTotalDegree.BCSHalting.BaseMachineNumericTargets
+import Papers.LowTotalDegree.BCSHalting.BaseGapRationalCode
+import Papers.LowTotalDegree.BCSHalting.BaseLayoutIncidenceArithmetic
+import Papers.LowTotalDegree.BCSHalting.BaseLayoutCountArithmetic
+import Papers.LowTotalDegree.BCSHalting.BaseMachineTargetList
+import Papers.LowTotalDegree.BCSHalting.BaseDynamicChecks
+import Papers.LowTotalDegree.BCSHalting.BaseMachineGapNumeric
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms BaseCertificateNumericRecognition.checked_computable
+#print axioms BaseCertificateNumericRecognition.checked_exact
+#print axioms BaseCertificateNumericMinSearch.lengthOfFirst_computable
+#print axioms BaseCertificateNumericMinSearch.lengthOfFirst_eq
+#print axioms BaseMachineNumericTargets.liftWord_exact
+#print axioms BaseMachineNumericTargets.markerTarget_exact
+#print axioms BaseMachineNumericTargets.flipTarget_exact
+#print axioms BaseGapRationalCode.encodeGap_rec
+#print axioms BaseGapRationalCode.encodeGap_value
+#print axioms BaseLayoutIncidenceArithmetic.incidenceMin_eq
+
+#print axioms BaseLayoutCountArithmetic.card_var
+#print axioms BaseLayoutCountArithmetic.card_conj
+#print axioms BaseLayoutCountArithmetic.card_finalVars
+#print axioms BaseLayoutCountArithmetic.card_finalRows
+#print axioms BaseLayoutCountArithmetic.card_check_eq
+#print axioms BaseMachineTargetList.allTargets_computable
+#print axioms BaseMachineTargetList.targets_sound
+#print axioms BaseDynamicChecks.checkValid_computable
+#print axioms BaseDynamicChecks.checkValid_spec
+#print axioms BaseMachineCertificateValidation.genValidator_computable
+#print axioms BaseMachineCertificateValidation.relValidator_computable
+#print axioms BaseMachineCertificateValidation.genValidator_exact
+#print axioms BaseMachineCertificateValidation.relValidator_exact
+#print axioms BaseMachineCheckedCandidate.accepted_computable
+#print axioms BaseMachineCheckedCandidate.accepted_exact
+#print axioms BaseMachineCertificateDepth.hasValid
+#print axioms BaseMachineCertificateDepth.lengthAt_computable
+#print axioms BaseMachineCertificateDepth.lengthAt_exact
+#print axioms BaseMachineCertificateDepth.traceDepth_computable
+#print axioms BaseMachineDepthExact.traceDepth_exact
+#print axioms BaseMachineGapNumeric.numericGap_computable
+#print axioms BaseMachineGapNumeric.signed_metadata
+#print axioms BaseMachineGapNumeric.value_from_list
+#print axioms BaseMachineGapNumeric.numericGap_exact
+#print axioms BaseMachineGapNumeric.numericGap_pos

@@ -1,0 +1,30 @@
+import Papers.LowTotalDegree.TupleNativeWireFrontEnd
+import Papers.LowTotalDegree.TupleNativeWireQuestions
+import Papers.LowTotalDegree.TupleNativeWireLineRow
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms nativeParseRows_polytime
+#print axioms nativeListRows_coefficientPacket
+#print axioms nativeParseRows_compatible
+#print axioms nativeParseAliceReply_polytime
+#print axioms nativeParseAliceReply_compatible
+#print axioms nativeParseBobReply_polytime
+#print axioms nativeParseBobReply_compatible
+#print axioms nativeSourceTapeBit_exact
+#print axioms nativeSourceTapeBit_polytime
+#print axioms nativeSourceTapePrefix_polytime
+#print axioms nativeSourceTapePrefix_exact
+#print axioms nativeSourceTapeBit_address
+#print axioms nativeParseBobQuestion_polytime
+#print axioms nativeParseBobQuestion_compatible
+#print axioms nativeSplitPrediction_polytime
+#print axioms nativeSplitPrediction_encode
+#print axioms nativeWireHorner_polytime
+#print axioms nativeWireHorner_counted
+#print axioms nativeLineRowHorner_polytime
+#print axioms nativeLineRowHorner_counted
+#print axioms nativeParseLineRowHorner_counted
+#print axioms nativeDecodeReplies_polytime
+#print axioms nativePacketDecision_polytime
+#print axioms nativePacketDecision_compatible

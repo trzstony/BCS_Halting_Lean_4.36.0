@@ -1,0 +1,122 @@
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:89:8: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:89:28: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:118:6: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:206:79: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:207:84: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:207:88: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:207:88: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:206:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:346:50: warning: This simp argument is unused:
+  List.singleton_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [packFields, List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:403:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:464:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:472:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:480:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:485:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:490:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:495:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:517:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:462:48: warning: This simp argument is unused:
+  Nat.reduceMod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, hp, Nat.zero_mod, Nat.reducePow, Nat.reduceEqDiff, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:462:78: warning: This simp argument is unused:
+  Nat.reduceEqDiff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, hp, Nat.zero_mod, Nat.reduceMod, Nat.reducePow, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:470:34: warning: This simp argument is unused:
+  Nat.zero_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, hp, Nat.reduceMod, Nat.reducePow, Nat.reduceEqDiff, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:478:34: warning: This simp argument is unused:
+  Nat.zero_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, hq, Nat.reduceMod, Nat.reducePow, Nat.reduceEqDiff, ↓reduceIte, qOfCode_qCode]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:484:30: warning: This simp argument is unused:
+  Nat.zero_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, Nat.reduceMod, Nat.reducePow, Nat.reduceEqDiff, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:489:30: warning: This simp argument is unused:
+  Nat.zero_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, Nat.reduceMod, Nat.reducePow, Nat.reduceEqDiff, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:494:30: warning: This simp argument is unused:
+  Nat.zero_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, Nat.reduceMod, Nat.reducePow, Nat.reduceEqDiff, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/CookLevin/Layout.lean:510:39: warning: This simp argument is unused:
+  Nat.zero_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [decodeVar, ht, hg, hjs, Nat.reduceMod, Nat.reducePow, Nat.reduceEqDiff, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.TracialArbitrarySignRounding
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialArbitrarySignRounding.round_projection

@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.ProjectionPCPFieldBitNativeLayout
+import Papers.LowTotalDegree.ProjectionPCPFieldBitEvalNativeBridge
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPFieldBitNativeLayout.fieldSize_polytime
+#print axioms ProjectionPCPFieldBitNativeColumns.fieldMatrix_exact
+#print axioms ProjectionPCPFieldBitNativePowers.nativeEvalColumns_polytime
+#print axioms ProjectionPCPFieldBitNativePowers.nativeEvalColumns_exact
+#print axioms ProjectionPCPFieldBitNativeCodec.coefficientBasis_decode
+#print axioms ProjectionPCPFieldBitEvalNativeBridge.nativeEval_exact_matrix
+#print axioms ProjectionPCPFieldBitEvalNativeBridge.auxiliary_column_zero

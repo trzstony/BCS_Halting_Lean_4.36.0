@@ -1,0 +1,62 @@
+import Papers.LowTotalDegree.BCSHalting.CVYFullLabelLaw
+import Papers.LowTotalDegree.BCSHalting.CVYFullTerminalSupport
+import Papers.LowTotalDegree.BCSHalting.CVYFullWordWalkExpectation
+import Papers.LowTotalDegree.BCSHalting.CVYFullRetainedScore
+import Papers.LowTotalDegree.BCSHalting.CVYFullRepresentationJoin
+import Papers.LowTotalDegree.BCSHalting.CVYFullWalkToSpectral
+import Papers.LowTotalDegree.BCSHalting.CVYFullCutScoreAverage
+import Papers.LowTotalDegree.BCSHalting.CVYFullFiniteAttainment
+import Papers.LowTotalDegree.BCSHalting.CVYFullTerminalDefect
+import Papers.LowTotalDegree.BCSHalting.CVYFullBinaryBridge
+import Papers.LowTotalDegree.BCSHalting.CVYFullResourceGrowth
+import Papers.LowTotalDegree.BCSHalting.CVYFullScoreRecurrence
+import Papers.LowTotalDegree.BCSHalting.CVYFullCoefficientOne
+
+import Papers.LowTotalDegree.BCSHalting.CVYFullAugmentation
+import Papers.LowTotalDegree.BCSHalting.CVYFullAugmentationGroup
+
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms CVYFullLabelLaw.generator_law
+#print axioms CVYFullLabelLaw.labelList_card
+#print axioms CVYFullLabelLaw.labelList_dominates
+#print axioms CVYFullTerminalSupport.base_word_in_pairs
+#print axioms CVYFullTerminalSupport.support_sum_push
+#print axioms CVYFullTerminalSupport.wordMass_probability
+#print axioms CVYFullTerminalSupport.wordMass_pos
+#print axioms CVYFullTerminalSupport.old_relator_in_support
+#print axioms CVYFullTerminalSupport.support_card
+#print axioms CVYFullTerminalSupport.support_length
+#print axioms CVYFullTerminalSupport.support_trivial
+#print axioms CVYFullWordWalkExpectation.meanSample_eq_iterate
+#print axioms CVYFullWordWalkExpectation.sample_pair_moment
+#print axioms CVYFullPolarScore.compression_score_gap
+#print axioms CVYFullPolarScore.score_leakage_gap
+#print axioms CVYFullPolarScore.representation_reflection
+#print axioms CVYFullRetainedScore.baseBound_of_normalized
+#print axioms CVYFullRetainedScore.lift_evaluated_word
+#print axioms CVYFullRetainedScore.retained_score
+#print axioms CVYFullRepresentationJoin.join_apply
+#print axioms CVYFullRepresentationJoin.score_join
+#print axioms CVYFullRepresentationJoin.score_distance
+#print axioms CVYFullWalkToSpectral.variance_eq_mass
+#print axioms CVYFullWalkToSpectral.spectral_energy
+#print axioms CVYFullCutScoreAverage.cut_score_average
+
+#print axioms CVYFullFiniteAttainment.finite_domination
+#print axioms CVYFullFiniteAttainment.terminal_of_prefix
+#print axioms CVYFullTerminalDefect.pairTag_mean
+#print axioms CVYFullTerminalDefect.terminal_defect_ge
+#print axioms CVYFullBinaryBridge.fieldCoordinates
+#print axioms CVYFullBinaryBridge.baseBound_transport
+#print axioms CVYFullResourceGrowth.logarithmic_length
+#print axioms CVYFullResourceGrowth.polynomial_size
+#print axioms CVYFullScoreRecurrence.pointwise_score
+#print axioms CVYFullScoreRecurrence.common_score_recurrence
+#print axioms CVYFullCoefficientOne.coefficient_one_of_walk
+
+#print axioms CVYFullAugmentation.enlarge
+#print axioms CVYFullAugmentation.enlarge_binary
+#print axioms CVYFullAugmentationGroup.same_normal_closure
+#print axioms CVYFullAugmentationGroup.presentedEquiv_generator

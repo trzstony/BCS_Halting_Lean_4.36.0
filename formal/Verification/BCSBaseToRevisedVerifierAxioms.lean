@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.BaseToRevisedVerifier
+
+#print axioms Papers.LowTotalDegree.BCSHalting.BaseAffineData.decode_legal
+#print axioms Papers.LowTotalDegree.BCSHalting.BaseAffineData.entangledValue_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.BaseAffineData.affineProjectors
+#print axioms Papers.LowTotalDegree.BCSHalting.BaseToRevisedVerifier.output_perfect
+#print axioms Papers.LowTotalDegree.BCSHalting.BaseToRevisedVerifier.exists_uniform_output_sound

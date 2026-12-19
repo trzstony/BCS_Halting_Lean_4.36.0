@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.TracialHilbertCore
+import Papers.LowTotalDegree.BCSHalting.TracialActionGeometry
+import Papers.LowTotalDegree.BCSHalting.HilbertCompletionAction
+import Papers.LowTotalDegree.BCSHalting.TracialBoundedClosure
+import Papers.LowTotalDegree.BCSHalting.HilbertOrbitExpectation
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialHilbertCore.core
+#print axioms TracialActionGeometry.commute_iff_vanishing
+#print axioms TracialActionGeometry.exactAction_star
+#print axioms TracialActionGeometry.trace_unit_conjugation
+#print axioms HilbertCompletionAction.completionHom
+#print axioms HilbertFixedProjection.expectation_inner
+#print axioms HilbertFixedProjection.expectation_absorbs
+#print axioms HilbertOrbitExpectation.expectation_mem_orbitHull
+#print axioms TracialBoundedClosure.carrier_closed

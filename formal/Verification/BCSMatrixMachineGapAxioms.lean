@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.MatrixMachineGap
+import Papers.LowTotalDegree.BCSHalting.BaseAllActive
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms HaltingCompiledGapOrdered.asFree
+#print axioms HaltingCompiledGapOrdered.compiledCertificates
+#print axioms HaltingCompiledGapOrdered.value_le_one_sub_computedGap
+#print axioms BaseSlofstraCompiler.compiled_all_active
+#print axioms BaseSolutionRepresentation.representation_J
+#print axioms MatrixMachineGap.machineGap
+#print axioms MatrixMachineGap.machineGap_pos
+#print axioms MatrixMachineGap.machineGap_le_one
+#print axioms MatrixMachineGap.base_value_le_one_sub_machine_gap
+#print axioms MatrixMachineGap.halts_solution_representation

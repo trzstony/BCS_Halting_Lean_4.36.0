@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonRowParityMoments
+open Papers.LowTotalDegree.BCSHalting.ComparisonOperatorCauchy
+#print axioms expect_sampledQ
+#print axioms abs_conditional_state_pair_le
+#print axioms kronecker_reflection_square
+#print axioms kronecker_hermitian
+#print axioms symProduct_hermitian
+#print axioms three_parity_factors
+#print axioms phase_square_bounds

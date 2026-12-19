@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.TupleNativeBinaryFieldMul
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms nativeConvolutionTerms_polytime
+#print axioms nativeBinaryConvolution_polytime
+#print axioms nativeConvolutionBit_exact
+#print axioms nativeBinaryConvolution_counted
+#print axioms nativeBinaryCancel_polytime
+#print axioms nativeBinaryCancel_exact
+#print axioms nativeBinaryReductionStep_length_le
+#print axioms nativeBinaryReduction_polytime
+#print axioms nativeBinaryReduction_counted
+#print axioms nativeBinaryFieldMul_polytime
+#print axioms nativeBinaryFieldMul_counted
+#print axioms nativeBinaryFieldMul_exact
+#print axioms nativeBinaryFieldMul_countedExpr

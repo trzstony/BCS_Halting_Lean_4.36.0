@@ -1,0 +1,12 @@
+'Papers.LowTotalDegree.BCSHalting.VidickUniversalEndpoint.raw_verdicts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickUniversalEndpoint.exact_description' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickUniversalEndpoint.exists_exact_semidecider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickUniversalEndpoint.exists_pinned_semidecider_of_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.ProjectionPCPShortPerfect
+import Papers.LowTotalDegree.ProjectionPCPShortConstraintTransfer
+import Papers.LowTotalDegree.ProjectionPCPShortLaw
+import Papers.LowTotalDegree.ProjectionPCPShortDetection
+import Papers.LowTotalDegree.ProjectionPCPShortGap
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortPerfect.honest_projection
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortConstraintTransfer.occurrence_chain
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortConstraintTransfer.same_name_constraint
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortLaw.occurrenceName_le
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortDetection.traceWord_inj
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortDetection.punctured_detection
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortGap.composed_gap

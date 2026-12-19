@@ -1,0 +1,60 @@
+Scope: 2018 compiled modules, 0 missing or stale, under Papers/LowTotalDegree (checkpoint/draft paths excluded).
+Full project artifact audit (not a manuscript correspondence claim).
+Disjoint audit stratum main-and-backport: 2004 owned modules.
+Disjoint audit stratum newer-cslib: 14 owned modules.
+Loading private artifacts for 2004 selected modules...
+Imported artifacts; finding project-owned declarations...
+Following dependency graph from 42185 project declarations...
+  followed 10000 declarations; pending 43042
+  followed 20000 declarations; pending 43839
+  followed 30000 declarations; pending 44359
+  followed 40000 declarations; pending 44996
+  followed 50000 declarations; pending 42768
+  followed 60000 declarations; pending 49223
+  followed 70000 declarations; pending 48770
+  followed 80000 declarations; pending 42203
+  followed 90000 declarations; pending 33658
+  followed 100000 declarations; pending 31412
+  followed 110000 declarations; pending 34657
+  followed 120000 declarations; pending 26354
+  followed 130000 declarations; pending 3677
+Manifest modules: 2004; modules owning declarations: 2004
+Project declarations audited: 42185; private names: 11059
+Kinds: 27790 theorems; 13719 definitions; 3 opaque declarations; 0 locally declared axioms; 673 other kernel declarations
+  BCSHalting: 26784 project declarations
+  RevisedTensor: 1175 project declarations
+  root: 14226 project declarations
+Reachable declarations followed: 137815; retained bodies inspected: 132566
+Transitive axiom union: #[propext, Classical.choice, Quot.sound]
+Direct sorryAx occurrences (declaration names): #[]
+Locally declared axioms: #[]
+Unresolved references: #[]
+Disallowed reachable axioms: #[]
+STRATUM PASS
+Loading private artifacts for 14 selected modules...
+Imported artifacts; finding project-owned declarations...
+Following dependency graph from 239 project declarations...
+  followed 10000 declarations; pending 905
+  followed 20000 declarations; pending 3318
+  followed 30000 declarations; pending 5755
+  followed 40000 declarations; pending 2504
+  followed 50000 declarations; pending 7802
+  followed 60000 declarations; pending 4725
+  followed 70000 declarations; pending 964
+Manifest modules: 14; modules owning declarations: 14
+Project declarations audited: 239; private names: 175
+Kinds: 171 theorems; 65 definitions; 3 opaque declarations; 0 locally declared axioms; 0 other kernel declarations
+  CslibPolishchukSpielman: 179 project declarations
+  root: 60 project declarations
+Reachable declarations followed: 73834; retained bodies inspected: 69907
+Transitive axiom union: #[propext, Classical.choice, Quot.sound]
+Direct sorryAx occurrences (declaration names): #[]
+Locally declared axioms: #[]
+Unresolved references: #[]
+Disallowed reachable axioms: #[]
+STRATUM PASS
+Aggregate: 2018 selected modules; 2018 with owned declarations; 42424 project declarations; 11234 private names.
+Aggregate kinds: 27961 theorems; 13784 definitions; 6 opaques; 0 project axioms; 673 other kernel declarations.
+Aggregate transitive axiom union: ['Classical.choice', 'Quot.sound', 'propext']
+Artifact/source snapshot unchanged throughout the audit.
+FULL PROJECT AXIOM AUDIT PASS

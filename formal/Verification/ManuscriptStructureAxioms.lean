@@ -1,0 +1,26 @@
+import Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirectAction
+import Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicWords
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms EJDiagonalKazhdan.diagonal_complex
+#print axioms EJSigmaGeneration.sigma_generates
+#print axioms PrimitiveMatrixWord.eqWord_rec
+#print axioms ManuscriptStructureSemidirect.full_eq_sup
+#print axioms ManuscriptStructureSemidirect.hp_disjoint
+#print axioms ManuscriptStructureSemidirect.full_factor_unique
+#print axioms ManuscriptStructureSemidirect.full_words_surjective
+#print axioms ManuscriptStructureSemidirect.full_word_problem
+#print axioms ManuscriptStructureSemidirect.full_uniform
+#print axioms ManuscriptStructureSemidirectAction.top_conjugates_blocks
+#print axioms ManuscriptStructureSemidirectAction.factorsToFull_bijective
+#print axioms ManuscriptStructureSemidirectAction.factorsToFull_mul
+#print axioms ManuscriptStructurePropertyT.inverseNat_pos
+#print axioms ManuscriptStructurePropertyT.h_kazhdan
+#print axioms ManuscriptStructurePropertyT.full_kazhdan
+#print axioms ManuscriptStructureParabolicGeometry.outside_alphabet_generates
+#print axioms ManuscriptStructureParabolicGeometry.splitToOutside_surjective
+#print axioms ManuscriptStructureParabolicKazhdan.outside_uniform
+#print axioms ManuscriptStructureParabolicKazhdan.transported_kazhdan
+#print axioms ManuscriptStructureParabolicWords.coordinateList_rec
+#print axioms ManuscriptStructureParabolicWords.transported_word_problem
+#print axioms ManuscriptStructureParabolicWords.arbitrary_span_structure

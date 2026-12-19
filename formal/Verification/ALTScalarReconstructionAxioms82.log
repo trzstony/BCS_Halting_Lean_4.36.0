@@ -1,0 +1,27 @@
+'Papers.LowTotalDegree.BCSHalting.ALTTracialScalarApprox.commuting_energy_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTTracialScalarApprox.scalar_approximation_of_finite_lifts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTBoundedScalarPinch.scalar_coefficient_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTBoundedScalarPinch.scalarPinch_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCompletedReblock.group_class_of_ring_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCompletedReblock.reblocked_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCompletedReblock.reblocked_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCompletedReblock.reblocked_coordinate_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTBlockSmoothingProperties.exact_rectangle_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

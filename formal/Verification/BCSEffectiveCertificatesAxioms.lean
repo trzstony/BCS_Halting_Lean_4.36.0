@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.FiniteMatrixSpecialization
+import Papers.LowTotalDegree.BCSHalting.UniformWordConvergence
+import Papers.LowTotalDegree.BCSHalting.PolarCornerError
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms FiniteMatrixSpecialization.specialize_word
+#print axioms EffectiveMatrixSOS.matrix_certificate
+#print axioms UniformWordMatrix.worst_matrix_word
+#print axioms PrecisionListBudget.sqrt_slack_budget
+#print axioms UniformWordConvergence.vanishes
+#print axioms PolarCornerError.polar_error_of_effect

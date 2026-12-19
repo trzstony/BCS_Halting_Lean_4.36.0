@@ -1,0 +1,27 @@
+'Papers.LowTotalDegree.BCSHalting.ALTGlobalCornerUnits.assembled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGlobalCornerUnits.global_corners_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGlobalCornerEdit.corner_trace_leak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGlobalCornerEdit.retained_row_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGlobalCornerEdit.assembled_edit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGlobalCornerEdit.filled_edit_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTRankOneRefinement.exists_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTRankOneRefinement.rank_one_corner_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTFiniteExpandingPartition.actual_finite_expanding_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

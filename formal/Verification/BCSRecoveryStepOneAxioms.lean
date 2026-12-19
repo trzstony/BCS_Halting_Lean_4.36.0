@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.RecoveryTraceCodeSemantics
+import Papers.LowTotalDegree.BCSHalting.RecoveryStepOneExact
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms RecoveryTraceDual.exists_unique_trace_pair
+#print axioms RecoveryTraceCodeSemantics.traceCode_iff_linear
+#print axioms RecoveryStepOneGeometry.indexSplit
+#print axioms RecoveryStepOneGeometry.public_triple_distinct
+#print axioms RecoveryStepOneGeometry.expect_index_split
+#print axioms RecoveryStepOneGeometry.condition_nonzero_exact
+#print axioms RecoveryStepOneExact.conditioned_prediction

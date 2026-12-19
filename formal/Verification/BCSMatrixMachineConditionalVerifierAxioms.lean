@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.MatrixMachineConditionalVerifier
+import Papers.LowTotalDegree.BCSHalting.TracialIndexReindex
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms MatrixMachineConditionalVerifier.machineRows
+#print axioms MatrixMachineConditionalVerifier.exists_uniform_fixed
+#print axioms TracialIndexReindex.hsDistance_reindex
+#print axioms TracialIndexReindex.fin_obstruction_transfers

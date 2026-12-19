@@ -1,0 +1,34 @@
+'MIPRE.ValueApprox.rePred_lt_quantumValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickGameValueBridge.value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.TaggedVerifierValue.tagged_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.TaggedVerifierValue.padded_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.TaggedRawVerifierWeights.normalized_weight_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedData.questionWeight_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedData.encoded_pair_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedData.mem_acc_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedData.tagged_game_predicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedData.encoded_slot_predicate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedData.allow_eq_verifier_accept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedData.promise_semidecider_of_exact_description' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

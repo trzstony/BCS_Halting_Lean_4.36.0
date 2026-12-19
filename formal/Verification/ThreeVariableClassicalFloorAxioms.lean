@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.ThreeVariableClassicalFloor
+
+#print axioms Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.repaired_accept
+#print axioms Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.parity_success_sum
+#print axioms Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.repairScore_sum
+#print axioms Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.exists_repairScore_ge_five_sixths

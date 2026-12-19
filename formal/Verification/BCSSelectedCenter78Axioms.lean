@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionRankClassSelection
+import Papers.LowTotalDegree.BCSHalting.CenterCornerSigns
+import Papers.LowTotalDegree.BCSHalting.TracialCornerCenterErgodicity
+import Papers.LowTotalDegree.BCSHalting.CenterRankClassNormalizer
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms PrecisionRankClassSelection.exists_ambient_data
+#print axioms PrecisionRankClassSigns.exists_actual_sign_family
+#print axioms CenterCornerSigns.compressed_sign_mem
+#print axioms TracialCornerCenterErgodicity.of_expanding_walk
+#print axioms CenterRankClassNormalizer.preserves_signs

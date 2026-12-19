@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.ProjectionPCPShortXORInputs
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPShortDeterministicSupport.local_score
+#print axioms ProjectionPCPShortDeterministicSupport.predicate_of_perfect
+#print axioms ProjectionPCPShortXORInputs.exists_fixed_xor_parameters

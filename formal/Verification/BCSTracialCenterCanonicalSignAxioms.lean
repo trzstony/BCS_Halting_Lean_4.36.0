@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.TracialCenterCanonicalSign
+import Papers.LowTotalDegree.BCSHalting.TracialCenterHamming
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterSpectralContraction.overlap_difference_sq
+#print axioms CenterSoftSign.soft_lipschitz
+#print axioms CenterSoftSign.soft_defect_le_double
+#print axioms CenterSoftConvergence.cauchy_of_monotone_trace_gap
+#print axioms TracialCenterSpectralCovariance.transform_covariant
+#print axioms TracialCenterSoftEnergy.soft_energy
+#print axioms TracialCenterSoftEnergy.soft_defect
+#print axioms TracialCenterSoftLimit.exists_soft_sign
+#print axioms TracialCenterCanonicalSign.invariant_conditional_majority
+#print axioms TracialCenterHamming.hamming_triangle

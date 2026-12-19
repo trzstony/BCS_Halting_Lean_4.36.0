@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionCoordinateReconstruction
+
+open Papers.LowTotalDegree.BCSHalting.PrecisionCoordinateReconstruction
+
+#print axioms CoordinateReconstruction
+#print axioms internal_of_rank_data
+#print axioms ambient_of_coordinate_reconstruction
+#print axioms uniform_cutoff_of_coordinate_reconstruction

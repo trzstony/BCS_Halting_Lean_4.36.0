@@ -1,0 +1,20 @@
+import Papers.LowTotalDegree.BCSHalting.ALTMatrixSmoothing
+import Papers.LowTotalDegree.BCSHalting.ALTUniformSmoothing
+import Papers.LowTotalDegree.BCSHalting.TracialExpectationBimodule
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTProjectionThreshold.spectral_threshold_distance
+#print axioms ALTProjectionTrace.normalized_trace_diff_le
+#print axioms ALTProjectionImprove.improve_good_projection
+#print axioms ALTMaximalBadFamily.exists_maximal_family
+#print axioms ALTSignedMatrixFamily.contraction
+#print axioms ALTEnergyVectors.energyVec_norm_sq
+#print axioms ALTBadCornerBudgets.distance_bad_budget
+#print axioms ALTBadCornerBudgets.energy_bad_budget
+#print axioms ALTGoodCorner.exists_good_corner
+#print axioms ALTGoodCorner.coordinate_improvement
+#print axioms ALTMatrixSmoothing.smoothing_pos
+#print axioms ALTMatrixSmoothing.smoothing_normalized_trace
+#print axioms ALTUniformSmoothing.exists_uniform_controls
+#print axioms TracialExpectationBimodule.expectation_fixed
+#print axioms TracialExpectationBimodule.expectation_mul_left
+#print axioms TracialExpectationBimodule.expectation_mul_right

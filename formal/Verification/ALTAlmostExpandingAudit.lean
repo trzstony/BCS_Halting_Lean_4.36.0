@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.ALTAlmostExpanding
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTGreedyIntertwine.local_energy_le
+#print axioms ALTGreedyIntertwine.corrected_almost_expansion
+#print axioms ALTGreedyDefectSum.defect_sum
+#print axioms ALTGreedyDefectSum.corrected_defect_sum
+#print axioms ALTGreedyReducing.assemble_reducing_corner
+#print axioms ALTGreedyReducing.comm_complement_le
+#print axioms ALTGreedyReducing.corrected_reducing_tuple
+#print axioms ALTAlmostExpanding.actual_almost_expanding

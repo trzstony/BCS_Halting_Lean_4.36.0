@@ -1,0 +1,11 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionRankClassCenter
+import Papers.LowTotalDegree.BCSHalting.CenterRankClassSignLift
+import Papers.LowTotalDegree.BCSHalting.TracialErgodicFromCenterBox
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterRankClassInternal.form_central
+#print axioms CenterRankClassInternal.unit_mem_internal
+#print axioms CenterRankClassInternal.twirl_from_internal
+#print axioms PrecisionRankClassCenter.invariant_from_internal_model
+#print axioms CenterRankClassSignLift.sign_lift
+#print axioms TracialErgodicFromCenterBox.ergodic_of_box

@@ -1,0 +1,21 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualEventualDeletion
+import Papers.LowTotalDegree.BCSHalting.ALTActualHighEnergy
+import Papers.LowTotalDegree.BCSHalting.ALTReconstructHighConstants
+import Papers.LowTotalDegree.BCSHalting.ALTPolarSupport
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTMatchedRectangleTest.rectangle_sum_contracts
+#print axioms ALTMatchedRectangleTest.rectangle_sum_exact_error
+#print axioms ALTBadRectangleDefect.defect_from_eigen_clip
+#print axioms ALTBadEigenWitness.bad_eigen_witness
+#print axioms ALTActualBadEigen.actual_bad_eigen_witness
+#print axioms ALTActualAllBadEdges.actual_bad_eigen_both_orientations
+#print axioms ALTActualMatchingDeletion.delete_bad_edges
+#print axioms ALTActualBadBlockDeletion.actual_bad_block_deletion
+#print axioms ALTActualEventualDeletion.actual_eventual_deletion
+#print axioms ALTPowerConjugationAverage.transition_power_model
+#print axioms ALTConjugationEnergyProduct.raw_comm_mul_bound
+#print axioms ALTActualPowerProductEnergy.actual_power_product_residual
+#print axioms ALTActualHighEnergy.polar_high_energy
+#print axioms ALTReconstructHighConstants.high_dimension_moment
+#print axioms ALTReconstructHighConstants.subprojection_overlap
+#print axioms ALTPolarSupport.exists_polar_support

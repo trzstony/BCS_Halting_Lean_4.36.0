@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.BaseCertifiedObstruction
+import Papers.LowTotalDegree.BCSHalting.BaseSchmidtMismatch
+import Papers.LowTotalDegree.BCSHalting.BaseWeightedRelators
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms BaseNormalClosureCertificate.exists_of_presented_eq_one
+#print axioms BaseNormalClosureCertificate.Certificates.excludes_approximation
+#print axioms BaseStrategyRows.exists_legal_projective
+#print axioms BaseStrategyRows.aliceObs_row_relation
+#print axioms BaseStrategyRows.mismatch_incidence
+#print axioms BaseSchmidtMismatch.weighted_mismatch
+#print axioms BaseSchmidtCommutator.schmidt_commutator_le
+#print axioms BaseWeightedRelators.commutator_word_defect

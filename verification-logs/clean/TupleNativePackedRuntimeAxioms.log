@@ -1,0 +1,5 @@
+'Papers.LowTotalDegree.Tuple.nativeLegacyInputTape_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeLegacyInputTape_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativePackedMultiStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativePackedMultiRunFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.Tuple.nativeMIPREInterpreter_run' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRNormalMass.complete_hamming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientProjections.operator_starProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientProjections.projectionJoin_isLUB' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientCorrection.projection_hamming_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientCorrection.correction_and_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientSigns.existsUnique_projection_of_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientSigns.fromProj_symmDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientSigns.fromProj_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ProbabilityBLRAmbientSigns.sign_hamming_eq_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

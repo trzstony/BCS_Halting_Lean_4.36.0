@@ -1,0 +1,20 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionMachineChecks
+import Papers.LowTotalDegree.BCSHalting.PrecisionPOneGroup
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionGateLists.equation_mem_B
+#print axioms PrecisionLambda.lambdaWords_exact
+#print axioms PrecisionPOneWords.pOneWord_value
+#print axioms PrecisionPOneGroup.pOne_group
+#print axioms PrecisionFiniteCompiler.killBridge_true
+#print axioms PrecisionFiniteCompiler.canonicalKill_mem
+#print axioms PrecisionFiniteCompiler.output_checks_true
+#print axioms PrecisionFiniteCompiler.output_positive
+#print axioms PrecisionFiniteCompiler.output_le_run
+#print axioms PrecisionCompiledConsequences.p_bound
+#print axioms PrecisionCompiledConsequences.pOne_bound
+#print axioms PrecisionCompiledConsequences.h_bound
+#print axioms PrecisionMachineChecks.checks_true
+#print axioms PrecisionMachineChecks.tolerance_pos
+#print axioms PrecisionMachineChecks.halts_base_perfect

@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.TracialConditionalExpectation
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialConditionalExpectation.expectationLinear
+#print axioms TracialConditionalExpectation.expectation_invariant
+#print axioms TracialConditionalExpectation.expectation_pairing
+#print axioms TracialConditionalExpectation.expectation_trace

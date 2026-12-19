@@ -1,0 +1,20 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionTransvectionLists
+import Papers.LowTotalDegree.BCSHalting.PrecisionConjugationTests
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms MatrixSOSKazhdanInputs.displacement_of_projected
+#print axioms PrecisionGateLists.normalize_preserves
+#print axioms PrecisionGateLists.evaluate_exact
+#print axioms PrecisionGateLists.polynomialExpr_exact
+#print axioms PrecisionGateLists.depthClosure_values
+#print axioms PrecisionCanonicalWords.name_spec
+#print axioms PrecisionCanonicalWords.name_eq
+#print axioms PrecisionTransvectionLists.elementaryWord_value
+#print axioms PrecisionTransvectionLists.products_spec
+#print axioms PrecisionTransvectionLists.selected_products
+#print axioms PrecisionTransvectionLists.multiplicationTriples_spec
+#print axioms PrecisionTransvectionLists.multiplicationTests_true
+#print axioms PrecisionConjugationTests.p_conjugates_h
+#print axioms PrecisionConjugationTests.conjugateWord_exact
+#print axioms PrecisionConjugationTests.conjugationTests_true

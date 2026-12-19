@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.Theorem2Sharp
+
+#print axioms Papers.LowTotalDegree.BCSHalting.Theorem2Sharp.sharp_of_exact
+#print axioms Papers.LowTotalDegree.BCSHalting.Theorem2Sharp.sharp_paired_of_exact
+#print axioms Papers.LowTotalDegree.BCSHalting.Theorem2Sharp.exists_pinned_sharp_paired_output

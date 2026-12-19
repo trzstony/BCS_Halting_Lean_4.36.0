@@ -1,0 +1,21 @@
+import Papers.LowTotalDegree.BCSHalting.FilteredComponentChoice
+import Papers.LowTotalDegree.BCSHalting.LocalizeSuprema
+import Papers.LowTotalDegree.BCSHalting.CornerTraceScaling
+import Papers.LowTotalDegree.BCSHalting.CornerLocalConjugation
+import Papers.LowTotalDegree.BCSHalting.SmoothingResidual
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms DetectingComponent.weighted_detecting_mass
+#print axioms DetectingComponent.detecting_component
+#print axioms FilteredComponentChoice.choose_component
+#print axioms LocalizeSuprema.weighted_sup_le
+#print axioms LocalizeSuprema.simultaneous_slack
+#print axioms CornerTraceScaling.projection_corner_normalization
+#print axioms PolarCornerExistence.exists_polar_corner
+#print axioms PolarCornerBothSides.exists_both_errors
+#print axioms CornerWordTransport.word_right_error
+#print axioms CornerWordTransport.word_left_error
+#print axioms CornerLocalConjugation.normalize_conjugate
+#print axioms SmoothingResidual.projection_residual
+#print axioms SmoothingResidual.sqrt_energy_fixed

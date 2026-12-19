@@ -1,0 +1,33 @@
+'Papers.LowTotalDegree.BCSHalting.ALTPhaseFreeLineReplacement.line_difference_eq_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTLineReplacementResidual.line_replacement_from_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTLineReplacementResidual.approximate_operator_on_replaced_line' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTLineOverlapFormula.line_difference_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTSpectralResidualLine.bound_line_by_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualResidualLine.normalized_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualResidualLine.matrix_bound_by_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualResidualLine.actual_same_class_rectangle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualDiagonalTrim.projected_line_overlap_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualDiagonalTrim.matrix_trim_line_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualDiagonalTrim.actual_diagonal_trim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

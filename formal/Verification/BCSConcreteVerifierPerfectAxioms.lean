@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.ConcreteVerifierPerfect
+
+#print axioms Papers.LowTotalDegree.BCSHalting.VerifierPerfectIncidence.sampler_perfect
+#print axioms Papers.LowTotalDegree.BCSHalting.VerifierPerfectBits.local_parity
+#print axioms Papers.LowTotalDegree.BCSHalting.VerifierPerfectBits.comparison_parity
+#print axioms Papers.LowTotalDegree.BCSHalting.ConcreteVerifierPerfect.exists_perfect

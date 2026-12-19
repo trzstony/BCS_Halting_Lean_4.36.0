@@ -1,0 +1,19 @@
+import Papers.LowTotalDegree.BCSHalting.CenterMarkovNormalized
+import Papers.LowTotalDegree.BCSHalting.SmoothingGapPowers
+import Papers.LowTotalDegree.BCSHalting.LazyKazhdanGap
+import Papers.LowTotalDegree.BCSHalting.UniformSmoothingSlack
+import Papers.LowTotalDegree.BCSHalting.WeightedRestrictedBoundary
+import Papers.LowTotalDegree.BCSHalting.SmoothingPowers
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterMarkovWalk.lazy_weight_operator
+#print axioms CenterMarkovBoundary.lazy_cut_commutator
+#print axioms CenterMarkovNormalized.aggregate_commutator
+#print axioms CenterMarkovNormalized.μ_sum
+#print axioms WeightedMarkovEnergy.energy_eq
+#print axioms WeightedMarkovLazy.lazy_form_bounds
+#print axioms SmoothingGapPowers.smoothing_power_difference
+#print axioms LazyKazhdanGap.lazy_psd
+#print axioms LazyKazhdanGap.displacement_to_gap
+#print axioms UniformSmoothingSlack.exists_uniform
+#print axioms WeightedRestrictedBoundary.normalized_ge
+#print axioms SmoothingPowers.difference_bound

@@ -1,0 +1,22 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionStandaloneComponentExistence
+
+open Papers.LowTotalDegree.BCSHalting
+
+set_option linter.hashCommand false in
+#print axioms PrecisionSelectedComplexCenter.action_preserves_center
+set_option linter.hashCommand false in
+#print axioms PrecisionSelectedComplexCenter.full_center_column_transfer
+set_option linter.hashCommand false in
+#print axioms PrecisionSelectedComplexCenter.full_center_constant_ergodic
+set_option linter.hashCommand false in
+#print axioms PrecisionSelectedSignBundle.selected_sign_data
+set_option linter.hashCommand false in
+#print axioms PrecisionSelectedComponentRead.root_any_coefficients
+set_option linter.hashCommand false in
+#print axioms PrecisionSelectedComponentRead.equation_roots_trivial
+set_option linter.hashCommand false in
+#print axioms PrecisionStandaloneComponent.data_of_selected
+set_option linter.hashCommand false in
+#print axioms PrecisionStandaloneComponentExistence.exists_of_ambient_model
+set_option linter.hashCommand false in
+#print axioms PrecisionStandaloneComponentExistence.exists_component

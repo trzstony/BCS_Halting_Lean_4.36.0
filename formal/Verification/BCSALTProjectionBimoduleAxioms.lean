@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.ALTProjectionImprove
+import Papers.LowTotalDegree.BCSHalting.ALTMaximalBadFamily
+import Papers.LowTotalDegree.BCSHalting.TracialExpectationBimodule
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTProjectionImprove.improve_good_projection
+#print axioms ALTMaximalBadFamily.exists_maximal_family
+#print axioms TracialExpectationBimodule.expectation_mul_left
+#print axioms TracialExpectationBimodule.expectation_mul_right

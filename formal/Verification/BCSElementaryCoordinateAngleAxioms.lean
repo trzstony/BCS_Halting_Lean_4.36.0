@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.ElementaryCoordinateProjectionAngle
+import Papers.LowTotalDegree.BCSHalting.BinaryLinearElementary
+
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryPermutationRoots.permutation_conj_root
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryBlockColumns.outside_eq_sup
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryBlockColumns.columns_commute
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryBlockColumns.diagonal_le_normalizer_upper
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryBlockPermutations.perm_pointwise_mem_outside
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryBlockPermutations.outside_map_permutation
+#print axioms Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.expectation_covariance
+#print axioms Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.projected_orthogonal_of_normalizes
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryCoordinateAngle.coordinate_angle
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryCoordinateProjectionAngle.coordinate_projection_angle
+#print axioms Papers.LowTotalDegree.BCSHalting.BinaryLinearElementary.binarySL_injective
+#print axioms Papers.LowTotalDegree.BCSHalting.BinaryLinearElementary.binaryGL

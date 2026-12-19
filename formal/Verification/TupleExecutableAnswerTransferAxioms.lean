@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.TupleSearchedAnswerReduction
+import Papers.LowTotalDegree.TupleBinarySearchCost
+
+namespace Papers.LowTotalDegree.Tuple
+
+#print axioms searchedVerifierReject_eq
+#print axioms searched_answer_reduction_soundness
+#print axioms searched_answer_reduction_completeness
+#print axioms searched_answer_reduction_rank
+#print axioms searchBinaryModulusCounted_exact
+#print axioms searchBinaryModulusCounted_cost
+#print axioms countedRemainderLoop_exact
+#print axioms searchedModulus_coefficient_charge
+
+end Papers.LowTotalDegree.Tuple

@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonAffineBounds
+import Papers.LowTotalDegree.BCSHalting.ComparisonRowSampling
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ComparisonOperatorCauchy.three_affine_row_bounds
+#print axioms ComparisonRowSampling.sum_weight
+#print axioms ComparisonRowSampling.weight_normalized
+#print axioms ComparisonRowSampling.weight_nonneg

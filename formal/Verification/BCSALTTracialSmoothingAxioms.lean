@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.ALTContractionLift
+import Papers.LowTotalDegree.BCSHalting.ALTTracialTransition
+import Papers.LowTotalDegree.BCSHalting.ALTTracialEnergy
+import Papers.LowTotalDegree.BCSHalting.ALTDiagonalPowers
+import Papers.LowTotalDegree.BCSHalting.ALTSmoothingControl
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTContractionLift.boundedLift
+#print axioms ALTTracialTransition.fixed_power_norm_limit
+#print axioms ALTTracialEnergy.energy_norm_limit
+#print axioms ALTDiagonalPowers.exists_powers_depth
+#print axioms ALTSmoothingControl.power_controlError_le_two

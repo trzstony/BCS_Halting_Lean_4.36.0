@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.ConcreteComparisonSoundness
+
+#print axioms Papers.LowTotalDegree.BCSHalting.UniformMaskPrefix.uniform_restrict
+#print axioms Papers.LowTotalDegree.BCSHalting.ThreeVariableVerifierCore.exists_legal_projective
+#print axioms Papers.LowTotalDegree.BCSHalting.ConcreteComparisonVerifier.sampler_exact
+#print axioms Papers.LowTotalDegree.BCSHalting.ConcreteComparisonVerifier.onFiber_score
+#print axioms Papers.LowTotalDegree.BCSHalting.ConcreteComparisonVerifier.legal_comparison_bounds

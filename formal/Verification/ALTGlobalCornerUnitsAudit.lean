@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.ALTGlobalCornerUnits
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTGlobalCornerUnits.assembled
+#print axioms ALTGlobalCornerUnits.assembled_energy
+#print axioms ALTGlobalCornerUnits.global_corners_gap

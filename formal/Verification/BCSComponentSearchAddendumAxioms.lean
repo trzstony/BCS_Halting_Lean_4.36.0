@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.MatrixRationalSOSCandidate
+import Papers.LowTotalDegree.BCSHalting.MarkedSignSurvival
+import Papers.LowTotalDegree.BCSHalting.RationalSOSWordSearch
+open Papers.LowTotalDegree.BCSHalting
+#print axioms MarkedSignSurvival.squared_separation
+#print axioms RationalSOSWordSearch.find_spec
+#print axioms MatrixRationalSOSSearch.search_spec
+#print axioms MatrixRationalSOSCandidate.interpret_rawCandidate
+#print axioms MatrixRationalSOSCandidate.rawCandidate_has_certificate

@@ -1,0 +1,27 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionCountersequenceGaps
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionCountersequence.word_distance_reindex
+#print axioms PrecisionCountersequence.tuple_reindex
+#print axioms PrecisionCountersequence.counterexample_at
+#print axioms PrecisionCountersequence.countersequence
+#print axioms PrecisionCountersequence.countersequence_grows
+#print axioms PrecisionCountersequence.error_le_inv_sq
+#print axioms PrecisionCountersequence.countersequence_tendsto
+#print axioms PrecisionCountersequence.true_word_test
+#print axioms PrecisionCountersequence.true_word_tendsto
+#print axioms PrecisionCountersequence.kill_tendsto
+#print axioms PrecisionCountersequence.mark_survives
+#print axioms PrecisionCountersequenceAction.wordImage_eq
+#print axioms PrecisionCountersequenceAction.representation
+#print axioms PrecisionCountersequenceAction.representation_word
+#print axioms PrecisionCountersequenceAction.matrixRepresentation_mark_ne_one
+#print axioms PrecisionCountersequenceAction.conjugationAction
+#print axioms EJTracialGap.gapCoeff_pos
+#print axioms EJTracialGap.gapCoeff_le_one
+#print axioms EJTracialGap.actual_gap
+#print axioms PrecisionCountersequenceGaps.alphabetRepresentation_gen
+#print axioms PrecisionCountersequenceGaps.p_gap
+#print axioms PrecisionCountersequenceGaps.pOne_gap
+#print axioms PrecisionCountersequenceGaps.h_gap

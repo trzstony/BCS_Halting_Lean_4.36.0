@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.TupleFiberAverages
+import Papers.LowTotalDegree.TupleAncillaCompression
+
+#print axioms Papers.LowTotalDegree.Tuple.avg_seed_fibers
+#print axioms Papers.LowTotalDegree.Tuple.seed_pair_exchange
+#print axioms Papers.LowTotalDegree.Tuple.seed_pair_variance_fixed
+#print axioms Papers.LowTotalDegree.Tuple.seed_pair_variance_independent
+#print axioms Papers.LowTotalDegree.Tuple.private_ancilla_compression
+#print axioms Papers.LowTotalDegree.Tuple.private_ancilla_compression_average

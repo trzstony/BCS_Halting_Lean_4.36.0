@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.FiniteModuleContradiction
+
+open Papers.LowTotalDegree.BCSHalting.FiniteModuleExtraction
+open Papers.LowTotalDegree.BCSHalting.FiniteModuleContradiction
+
+#print axioms coordinate_periodic_core
+#print axioms coordinate_periodic
+#print axioms eventually_periodic_of_limit
+#print axioms LimitWitness.eventually_periodic
+#print axioms uniform_threshold_from_limit_extraction

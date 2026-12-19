@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.ProjectionPCPCompactBellScore
+import Papers.LowTotalDegree.ProjectionPCPCompactThresholds
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPCompactBorn.mass_one
+#print axioms ProjectionPCPCompactBorn.correlation_is_sign_product
+#print axioms ProjectionPCPCompactBorn.accept_eq_bias
+#print axioms ProjectionPCPCompactBellScore.success_eq
+#print axioms ProjectionPCPCompactBellScore.xorValue_le_one
+#print axioms ProjectionPCPCompactBellScore.xorValue_ge_half
+#print axioms ProjectionPCPCompactBellScore.trivial_factor_two
+#print axioms ProjectionPCPCompactThresholds.xor_additive
+#print axioms ProjectionPCPCompactThresholds.xor_one_sided
+#print axioms ProjectionPCPCompactThresholds.bell_additive
+#print axioms ProjectionPCPCompactThresholds.bell_two_sided
+#print axioms ProjectionPCPCompactThresholds.cutoff_on_compact

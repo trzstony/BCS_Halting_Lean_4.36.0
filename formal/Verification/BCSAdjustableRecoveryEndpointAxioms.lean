@@ -1,0 +1,3 @@
+import Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRecoveryEndpoint
+
+#print axioms Papers.LowTotalDegree.BCSHalting.AdjustableVerifierRecoveryEndpoint.projective_recovery

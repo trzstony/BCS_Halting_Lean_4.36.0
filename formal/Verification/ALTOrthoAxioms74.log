@@ -1,0 +1,20 @@
+'Papers.LowTotalDegree.BCSHalting.ALTStackedPartition.slot_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualStack.exists_actual_stack' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTIntertwiningCoarea.exists_rect_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTTheorem35.correct_at_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTTheorem35.correct_small_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTTheorem35.correct_positive_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTZeroCover.correct_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTTheorem36.correction' depends on axioms: [propext, Classical.choice, Quot.sound]

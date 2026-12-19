@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.BaseSchmidtPreparation
+import Papers.LowTotalDegree.BCSHalting.BaseRoundedWords
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms BaseSchmidtPreparation.strategy_diagonal_form
+#print axioms BaseSpectralLayer.exists_law
+#print axioms BaseSpectralLayer.Law.separation
+#print axioms BaseSpectralCutEstimate.average_right_cut_sq
+#print axioms BaseSpectralCutEstimate.average_commutator_le
+#print axioms BaseCutSelection.exists_common_cut
+#print axioms BaseCompressedSign.exists_compressed_sign
+#print axioms BaseCutIsometry.compressed_sign_cut
+#print axioms BaseRoundedWords.common_spectral_rounding
+#print axioms BaseRoundedWords.common_signed_spectral_rounding

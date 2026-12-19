@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.MarkedPromiseCompleteness
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms MarkedPermutationSearch.check_rec
+#print axioms MarkedPermutationSearch.re_checked_certificate
+#print axioms MarkedPermutationSearch.check_exists_iff
+#print axioms MarkedPromiseCompleteness.halt_reduction
+#print axioms MarkedPromiseCompleteness.marked_promise_re_complete

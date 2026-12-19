@@ -1,0 +1,15 @@
+import Papers.LowTotalDegree.BCSHalting.WeightedExpansionMasks
+import Papers.LowTotalDegree.BCSHalting.EJKassabovFlipFixed
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms EJKassabovWordReversal.reverseEquiv
+#print axioms EJKassabovTransposeEquiv.flip_root
+#print axioms EJKassabovFlipFixed.cutoff_map
+#print axioms EJKassabovFlipFixed.fixed_flip
+#print axioms WeightedAlmostErgodic.full_integral
+#print axioms WeightedAlmostErgodic.variance_small
+#print axioms HeldRestrictedKernel.heldWeight_rows
+#print axioms HeldRestrictedKernel.held_expansion
+#print axioms WeightedApproxFixed.energy_le_residual
+#print axioms WeightedApproxFixed.tendsto_variance_of_held_residual
+#print axioms WeightedExpansionMasks.variance_tendsto_of_expands

@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.ALTClassProjectionBasis
+import Papers.LowTotalDegree.BCSHalting.ALTRectangleAssemblyNorm
+import Papers.LowTotalDegree.BCSHalting.ALTSpectralLineApproximation
+import Papers.LowTotalDegree.BCSHalting.ALTClassProjectionFrame
+import Papers.LowTotalDegree.BCSHalting.ALTLocalToAmbientComparison
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTClassProjection.ambient_eq_of_trace
+#print axioms ALTClassProjectionBasis.eq_rect_single
+#print axioms ALTClassProjectionBasis.eq_rect_zero
+#print axioms ALTRectangleOrthogonality.trace_of_distinct_rectangles
+#print axioms ALTRectangleAssemblyNorm.compare_compression
+#print axioms ALTSpectralLineApproximation.bound_small
+#print axioms ALTSpectralLineApproximation.bound_replaced_line
+#print axioms ALTSpectralLineApproximation.normalize_difference
+#print axioms ALTClassProjectionFrame.actual_same_rectangle
+#print axioms ALTLocalToAmbientComparison.compare

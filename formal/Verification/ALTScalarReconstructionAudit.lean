@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.ALTTracialScalarApprox
+import Papers.LowTotalDegree.BCSHalting.ALTBoundedScalarPinch
+import Papers.LowTotalDegree.BCSHalting.ALTCompletedReblock
+import Papers.LowTotalDegree.BCSHalting.ALTBlockSmoothingProperties
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTTracialScalarApprox.commuting_energy_zero
+#print axioms ALTTracialScalarApprox.scalar_approximation_of_finite_lifts
+#print axioms ALTBoundedScalarPinch.scalar_coefficient_bound
+#print axioms ALTBoundedScalarPinch.scalarPinch_bounded
+#print axioms ALTCompletedReblock.group_class_of_ring_class
+#print axioms ALTCompletedReblock.reblocked_fixed
+#print axioms ALTCompletedReblock.reblocked_energy
+#print axioms ALTCompletedReblock.reblocked_coordinate_powers
+#print axioms ALTBlockSmoothingProperties.exact_rectangle_power

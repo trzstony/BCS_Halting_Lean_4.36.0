@@ -1,0 +1,7 @@
+[replay output]/upstream-src/MIPRE/Foundations/Cost/TreeBits.lean:119:37: warning: This simp argument is unused:
+  List.length_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Data.sumSize_nil] at hlen
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

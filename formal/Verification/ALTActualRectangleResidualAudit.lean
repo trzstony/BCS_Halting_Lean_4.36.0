@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualResidualLine
+import Papers.LowTotalDegree.BCSHalting.ALTActualDiagonalTrim
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTPhaseFreeLineReplacement.line_difference_eq_residual
+#print axioms ALTLineReplacementResidual.line_replacement_from_residual
+#print axioms ALTLineReplacementResidual.approximate_operator_on_replaced_line
+#print axioms ALTLineOverlapFormula.line_difference_overlap
+#print axioms ALTSpectralResidualLine.bound_line_by_residual
+#print axioms ALTActualResidualLine.normalized_residual
+#print axioms ALTActualResidualLine.matrix_bound_by_residual
+#print axioms ALTActualResidualLine.actual_same_class_rectangle
+#print axioms ALTActualDiagonalTrim.projected_line_overlap_sq
+#print axioms ALTActualDiagonalTrim.matrix_trim_line_distance
+#print axioms ALTActualDiagonalTrim.actual_diagonal_trim

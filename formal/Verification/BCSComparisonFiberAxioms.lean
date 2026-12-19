@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonFiberGame
+
+#print axioms Papers.LowTotalDegree.BCSHalting.SampledComparisonGame.sum_correlation_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.SampledComparisonGame.exists_legal_projective
+#print axioms Papers.LowTotalDegree.BCSHalting.ComparisonFiberGame.fiber_legal_comparison

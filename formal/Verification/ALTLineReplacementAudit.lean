@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.ALTApproxHighLine
+import Papers.LowTotalDegree.BCSHalting.ALTLineOverlapFormula
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTPhaseFreeLineReplacement.line_difference_eq_residual
+#print axioms ALTLineReplacementResidual.line_replacement_from_residual
+#print axioms ALTLineReplacementResidual.approximate_operator_on_replaced_line
+#print axioms ALTApproxHighLine.operator_close_to_high_line
+#print axioms ALTApproxHighLine.high_line_replace_by_residual
+#print axioms ALTLineOverlapFormula.line_difference_overlap

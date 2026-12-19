@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualMASA
+import Papers.LowTotalDegree.BCSHalting.ALTLazyMatrixDecay
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTActualPinchTwirl.pinch_twirl
+#print axioms ALTActualMASA.diagonal_commutes_generators
+#print axioms ALTActualMASA.diagonal_of_commuting
+#print axioms ALTLazyMatrixDecay.transition_decay

@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.TracialCenterMeanCoefficients
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms TracialCoordinateClosed.carrier_closed_local
+#print axioms CenterCoefficientBall.form_left_contraction
+#print axioms CenterCoefficientBall.form_right_contraction
+#print axioms TracialCenterMeanCoefficients.box_closed
+#print axioms TracialCenterMeanCoefficients.box_convex
+#print axioms TracialCenterMeanCoefficients.projected_sign_in_box
+#print axioms TracialCenterMeanCoefficients.projected_sign_coefficients

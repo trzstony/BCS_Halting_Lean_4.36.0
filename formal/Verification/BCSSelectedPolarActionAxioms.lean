@@ -1,0 +1,16 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionSelectedCenter
+import Papers.LowTotalDegree.BCSHalting.PrecisionSelectedCenterLocalError
+import Papers.LowTotalDegree.BCSHalting.CenterPolarWalkComparison
+import Papers.LowTotalDegree.BCSHalting.CornerWordFiltered
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CornerWordFiltered.exists_detecting_polar_words
+#print axioms PrecisionTableAction.tableTests
+#print axioms PrecisionPolarAction.exists_selected_action
+#print axioms PrecisionWorstWords.worst_top_bound
+#print axioms PrecisionActionBoundary.exists_worst_envelope_from_boundary
+#print axioms PrecisionSelectedCenter.exists_action_of_center_boundary
+#print axioms PrecisionSelectedCenterLocalError.exists_action_with_small_polar_error
+#print axioms HeldWalkError.holding_cost
+#print axioms CenterHeldAgreement.held_center_error
+#print axioms CenterPolarWalkComparison.held_vs_polar

@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.ALTClassAlgebra
+import Papers.LowTotalDegree.BCSHalting.ALTClassTransportFormula
+import Papers.LowTotalDegree.BCSHalting.ALTReconstructTrim
+import Papers.LowTotalDegree.BCSHalting.ALTAssemblyRankLoss
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTAssemblyFrames.assemble_gram
+#print axioms ALTFullFrameTransport.changeFrame
+#print axioms ALTClassFrames.frame_gram
+#print axioms ALTClassFrames.units_mul
+#print axioms ALTClassAlgebra.exists_frame_and_transport
+#print axioms ALTClassTransportFormula.physical_units_formula
+#print axioms ALTAssemblyRankLoss.rank_loss
+#print axioms ALTReconstructTrim.compare_on_original

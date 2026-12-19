@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.CenterWalkEnergy
+import Papers.LowTotalDegree.BCSHalting.CenterPolarFixed
+import Papers.LowTotalDegree.BCSHalting.CornerCoordinateMatrix
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterWalkEnergy.energy_lazy
+#print axioms CenterWalkEnergy.held_energy_le
+#print axioms CenterPolarFixed.comm_polar_bound
+#print axioms CenterPolarFixed.held_energy_of_comm_bound
+#print axioms CornerCoordinateMatrix.coords_mul
+#print axioms CornerCoordinateMatrix.coords_norm_sq
+#print axioms CornerCoordinateMatrix.coords_comm_norm

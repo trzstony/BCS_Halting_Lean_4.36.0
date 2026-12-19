@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.HaltingInvolutions
+import Papers.LowTotalDegree.BCSHalting.HaltingMarkerRepresentation
+import Papers.LowTotalDegree.BCSHalting.HaltingConjugacyWords
+import Papers.LowTotalDegree.BCSHalting.BaseGameMarginal
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms HaltingInvolutions.two_involutions
+#print axioms HaltingInvolutions.twist_conj
+#print axioms HaltingInvolutions.marked_commutator
+#print axioms HaltingMarkerRepresentation.marker_extension
+#print axioms HaltingConjugacyWords.force_relator
+#print axioms BaseGame.OperatorSolution.active_marginal

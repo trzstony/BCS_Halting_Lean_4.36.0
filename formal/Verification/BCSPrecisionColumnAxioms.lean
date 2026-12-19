@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionColumnSelected
+import Papers.LowTotalDegree.BCSHalting.PrecisionColumnGerm
+import Papers.LowTotalDegree.BCSHalting.PrecisionConstantGerm
+open Papers.LowTotalDegree.BCSHalting
+#print axioms PrecisionColumnLocal.exists_local_slack
+#print axioms PrecisionColumnLocal.rootToken_value
+#print axioms PrecisionColumnGerm.testCenter
+#print axioms PrecisionColumnGerm.local_root_displacement
+#print axioms PrecisionColumnGerm.fixed_germ_column
+#print axioms PrecisionConstantGerm.constantEL_injective
+#print axioms PrecisionConstantGerm.constantEL_columnGenerator
+#print axioms PrecisionColumnSelected.exists_component_with_column_slack

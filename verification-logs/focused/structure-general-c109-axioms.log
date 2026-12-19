@@ -1,0 +1,66 @@
+'Papers.LowTotalDegree.BCSHalting.EJDiagonalKazhdan.diagonal_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.EJSigmaGeneration.sigma_generates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrimitiveMatrixWord.eqWord_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirect.full_eq_sup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirect.hp_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirect.full_factor_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirect.full_words_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirect.full_word_problem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirect.full_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirectAction.top_conjugates_blocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirectAction.factorsToFull_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureSemidirectAction.factorsToFull_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructurePropertyT.inverseNat_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructurePropertyT.h_kazhdan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructurePropertyT.full_kazhdan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicGeometry.outside_alphabet_generates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicGeometry.splitToOutside_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicKazhdan.outside_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicKazhdan.transported_kazhdan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicWords.coordinateList_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicWords.transported_word_problem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ManuscriptStructureParabolicWords.arbitrary_span_structure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

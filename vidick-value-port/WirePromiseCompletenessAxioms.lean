@@ -1,0 +1,14 @@
+import VidickWirePromiseCompleteness
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms VidickWirePromise.value_eq
+#print axioms VidickWirePromise.accepts_re
+#print axioms VidickWirePromise.accepts_perfect
+#print axioms VidickWirePromise.rejects_no_case
+#print axioms VidickPerfectTransport.perfect_live
+#print axioms VidickPerfectTransport.perfect_pad
+#print axioms VidickPerfectTransport.serialized_perfect_iff
+#print axioms VidickWirePromiseCompleteness.halt_reduction
+#print axioms VidickWirePromiseCompleteness.re_pred_to_halt
+#print axioms VidickWirePromiseCompleteness.promise_complete_of_reconstruction

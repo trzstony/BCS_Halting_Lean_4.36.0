@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.ALTNormalizedCoarea
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTActiveWeight.mass_bound
+#print axioms ALTCommonCoarea.exists_common_diagonal_threshold
+#print axioms ALTCommonCoarea.exists_common_hermitian_threshold
+#print axioms ALTNormalizedCoarea.exists_common_normalized_threshold

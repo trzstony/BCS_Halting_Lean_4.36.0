@@ -1,0 +1,29 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonMaskOperators
+import Papers.LowTotalDegree.BCSHalting.ComparisonFourthMoment
+import Papers.LowTotalDegree.BCSHalting.ComparisonParity
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms AffineGameReuse.paddedLinear_mulVec
+#print axioms AffineGameReuse.extendedGame_predicate_graph
+#print axioms TraceCharacter.fourier_graph_mass_le_value
+#print axioms ComparisonOperatorCauchy.expect_adjoint
+#print axioms ComparisonOperatorCauchy.trace_pair_sqrt
+#print axioms ComparisonOperatorCauchy.abs_weighted_pair_le
+#print axioms ComparisonOperatorCauchy.abs_weighted_kronecker_pair_le
+#print axioms ComparisonOperatorCauchy.fourier_energy_le_one
+#print axioms ComparisonOperatorCauchy.abs_graph_fourier_ordered_le
+#print axioms ComparisonOperatorCauchy.expect_swap_kronecker
+#print axioms ComparisonOperatorCauchy.abs_graph_fourier_swapped_le
+#print axioms ComparisonOperatorCauchy.first_mask_operator
+#print axioms ComparisonOperatorCauchy.second_mask_operator
+#print axioms ComparisonOperatorCauchy.third_mask_operator
+#print axioms ComparisonOperatorCauchy.three_real_row_bounds
+#print axioms ComparisonOperatorCauchy.spectral_fourth_moment
+#print axioms ComparisonOperatorCauchy.state_fourth_moment
+#print axioms ComparisonOperatorCauchy.weighted_fourth_moment
+#print axioms ComparisonOperatorCauchy.quadratic_halfPair
+#print axioms ComparisonOperatorCauchy.row_parity_factor
+#print axioms ComparisonOperatorCauchy.square_sum_three
+#print axioms ComparisonOperatorCauchy.reflection_bounds
+#print axioms ComparisonOperatorCauchy.halfPair_bounds

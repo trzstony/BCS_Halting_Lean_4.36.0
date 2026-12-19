@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualHighLineBoth
+import Papers.LowTotalDegree.BCSHalting.ALTActualHighBridge
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTRectangularOverlapEvidence.full_trace_cauchy
+#print axioms ALTRectangularOverlapEvidence.almost_orthogonal_trace
+#print axioms ALTRectangularOverlapEvidence.isometry_product_overlap
+#print axioms ALTRectangularPartialBridge.bridge_product_overlap
+#print axioms ALTTransitivityRankArithmetic.near_ranks_three
+#print axioms ALTActualHighLineUniqueness.rounded_high_line_contradiction
+#print axioms ALTActualHighLineMoment.high_rounded_witness
+#print axioms ALTActualHighLineBoth.high_unit_orthogonal_impossible
+#print axioms ALTActualHighBridge.high_bridge_of_eigenvector
+#print axioms ALTActualHighTransitivity.high_bridge_transitivity

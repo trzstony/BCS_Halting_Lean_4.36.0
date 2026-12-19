@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.BCSHalting.BaseMachineCheckComputability
+import Papers.LowTotalDegree.BCSHalting.BaseLayoutWidthArithmetic
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms BaseNumericGroupRelators.checkWord_rec
+#print axioms BaseNumericGroupRelators.checkWord_computable
+#print axioms BaseNumericGroupRelators.checkWord_exact
+#print axioms BaseMachineCheckComputability.machineCheck_computable
+#print axioms BaseMachineCheckComputability.machineCheck_exact
+#print axioms BaseLayoutWidthArithmetic.width_eq
+#print axioms BaseLayoutWidthArithmetic.maxLen_eq_four

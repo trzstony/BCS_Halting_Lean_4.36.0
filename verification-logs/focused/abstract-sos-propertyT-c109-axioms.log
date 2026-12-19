@@ -1,0 +1,45 @@
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSEffective.effective_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSCompiler.exists_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSCompiler.compile_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSCompiler.compile_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSCompiler.compile_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSComputable.eqOfWordProblem_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSComputable.compile_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.displacement_of_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.contraction_adjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.positive_code_of_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.effectiveCommutator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.orthogonalGap_of_kazhdan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.effectiveCommutator_of_kazhdan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.kazhdanGap_of_propertyT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.AbstractSOSKazhdan.effectiveCommutator_of_propertyT' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

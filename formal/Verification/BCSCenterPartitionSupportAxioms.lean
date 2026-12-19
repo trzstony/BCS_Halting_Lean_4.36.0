@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.CenterPartitionSupport
+import Papers.LowTotalDegree.BCSHalting.CenterPolarWalkComparison
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterPartitionSupport.partition
+#print axioms CenterPartitionSupport.restrictPartition
+#print axioms CenterPartitionSupport.sum_live
+#print axioms CenterPolarWalkComparison.weighted_held_coeff

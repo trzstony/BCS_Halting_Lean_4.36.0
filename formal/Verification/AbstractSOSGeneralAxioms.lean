@@ -1,0 +1,21 @@
+import Papers.LowTotalDegree.BCSHalting.AbstractSOSPropertyT
+
+set_option linter.hashCommand false
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms AbstractSOSEffective.effective_bound
+#print axioms AbstractSOSCompiler.exists_accepted
+#print axioms AbstractSOSCompiler.compile_true
+#print axioms AbstractSOSCompiler.compile_positive
+#print axioms AbstractSOSCompiler.compile_bound
+#print axioms AbstractSOSComputable.eqOfWordProblem_comp
+#print axioms AbstractSOSComputable.compile_computable
+#print axioms AbstractSOSKazhdan.displacement_of_gap
+#print axioms AbstractSOSKazhdan.contraction_adjoint
+#print axioms AbstractSOSKazhdan.positive_code_of_rat
+#print axioms AbstractSOSKazhdan.effectiveCommutator
+#print axioms AbstractSOSKazhdan.orthogonalGap_of_kazhdan
+#print axioms AbstractSOSKazhdan.effectiveCommutator_of_kazhdan
+#print axioms AbstractSOSKazhdan.kazhdanGap_of_propertyT
+#print axioms AbstractSOSKazhdan.effectiveCommutator_of_propertyT

@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionSelectedRankContradiction
+
+open Papers.LowTotalDegree.BCSHalting.PrecisionSelectedRankContradiction
+open Papers.LowTotalDegree.BCSHalting.PrecisionSelectedRankSigns
+
+#print axioms fixed_alphabet_action
+#print axioms cut_in_rank
+#print axioms selected_sign_mem
+#print axioms preserves_selected_signs
+#print axioms impossible_of_selected_rank_data

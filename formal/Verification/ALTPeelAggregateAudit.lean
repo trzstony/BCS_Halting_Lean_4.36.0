@@ -1,0 +1,19 @@
+import Papers.LowTotalDegree.BCSHalting.ALTPeelAggregate
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTLowTransport.transported_low_cut
+#print axioms ALTGreedyWitness.rank_minimal_chain
+#print axioms ALTGreedyCorrection.rank_minimal_corrected_cover
+#print axioms ALTGreedyClip.corrected_small_expansion
+#print axioms ALTGreedyClip.corrected_escape_sum
+#print axioms ALTGreedyIntertwine.corrected_almost_expansion
+#print axioms ALTGreedyDefectSum.defect_sum
+#print axioms ALTGreedyDefectSum.corrected_defect_sum
+#print axioms ALTGreedyReducing.assemble_reducing_corner
+#print axioms ALTGreedyReducing.comm_complement_le
+#print axioms ALTGreedyReducing.corrected_reducing_tuple
+#print axioms ALTAlmostExpanding.actual_almost_expanding
+#print axioms ALTLocalPeeling.peel_step
+#print axioms ALTPeelAggregate.no_first_crossing
+#print axioms ALTPeelAggregate.best_removal
+#print axioms ALTPeelAggregate.aggregate_retained_corners
+#print axioms ALTPeelAggregate.actual_retained_families

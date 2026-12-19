@@ -1,0 +1,42 @@
+import Papers.LowTotalDegree.BCSHalting.CVYFullLocalEnergy
+import Papers.LowTotalDegree.BCSHalting.CVYFullNormalLocalEnergy
+import Papers.LowTotalDegree.BCSHalting.CVYFullLazyWalkEnergy
+import Papers.LowTotalDegree.BCSHalting.CVYFullMatrixPoincare
+import Papers.LowTotalDegree.BCSHalting.CVYFullComplementScore
+import Papers.LowTotalDegree.BCSHalting.CVYFullSurplusAbsorption
+import Papers.LowTotalDegree.BCSHalting.CVYFullPhysicalComplement
+import Papers.LowTotalDegree.BCSHalting.CVYFullLabelEnergy
+import Papers.LowTotalDegree.BCSHalting.CVYFullMatrixWalkAverages
+import Papers.LowTotalDegree.BCSHalting.CVYFullComplementNormalizedScore
+import Papers.LowTotalDegree.BCSHalting.CVYFullMatrixWalkEnergy
+import Papers.LowTotalDegree.BCSHalting.CVYFullWordWalk
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CVYFullLocalEnergy.localMap_contraction
+#print axioms CVYFullLocalEnergy.localEnergy_bounds
+#print axioms CVYFullLocalEnergy.localEnergy_add_le
+#print axioms CVYFullNormalLocalEnergy.normal_local_energy
+#print axioms CVYFullNormalLocalEnergy.unitary_local_energy
+#print axioms CVYFullNormalLocalEnergy.relatorHalf_contracts
+#print axioms CVYFullNormalLocalEnergy.relator_local_energy
+#print axioms CVYFullLazyWalkEnergy.squared_norm_drop
+#print axioms CVYFullLazyWalkEnergy.mean_energy
+#print axioms CVYFullExpanderPoincare.expander_array_poincare
+#print axioms CVYFullMatrixPoincare.expander_matrix_poincare
+#print axioms CVYFullCharacterConditioning.conditionalMass_sign
+#print axioms CVYFullCharacterConditioning.exists_character_score
+#print axioms CVYFullComplementScore.exists_anchor_score
+#print axioms CVYFullComplementScore.exists_average_score
+#print axioms CVYFullSurplusAbsorption.recurrence_of_score
+#print axioms CVYFullHermitianDefects.square_defect_trace
+#print axioms CVYFullHermitianDefects.hermPart_complementary_leakage
+#print axioms CVYFullLabelEnergy.label_energy_bound
+#print axioms CVYFullMatrixWalkAverages.walk_eq_sum
+#print axioms CVYFullMatrixWalkAverages.walk_sq_contraction
+#print axioms CVYFullPhysicalComplement.physical_complement_score
+#print axioms CVYFullComplementNormalizedScore.complement_score_gamma
+#print axioms CVYFullMatrixWalkEnergy.walk_energy_le_drop
+#print axioms CVYFullMatrixWalkEnergy.walk_mean_energy
+#print axioms CVYFullWordWalk.samplePair_length
+#print axioms CVYFullWordWalk.samplePair_trivial
+#print axioms CVYFullWordWalk.sample_space_card

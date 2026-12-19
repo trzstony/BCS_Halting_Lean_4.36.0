@@ -1,0 +1,8 @@
+import VidickUniversalEndpoint
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms VidickUniversalEndpoint.raw_verdicts
+#print axioms VidickUniversalEndpoint.exact_description
+#print axioms VidickUniversalEndpoint.exists_exact_semidecider
+#print axioms VidickUniversalEndpoint.exists_pinned_semidecider_of_reconstruction

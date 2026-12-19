@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.WeightedSmoothingSequence
+import Papers.LowTotalDegree.BCSHalting.WeightedPartitionFixed
+
+#print axioms Papers.LowTotalDegree.BCSHalting.WeightedSmoothingSequence.partition_sequence
+#print axioms Papers.LowTotalDegree.BCSHalting.WeightedPartitionFixed.approximate_by_union
+#print axioms Papers.LowTotalDegree.BCSHalting.WeightedPartitionFixed.blockConstant_energy
+#print axioms Papers.LowTotalDegree.BCSHalting.WeightedPartitionFixed.tendsto_union_of_small_boundary
+#print axioms Papers.LowTotalDegree.BCSHalting.WeightedPartitionFixed.tendsto_blockConstant_energy
+#print axioms Papers.LowTotalDegree.BCSHalting.WeightedPartitionFixed.tendsto_held_variance

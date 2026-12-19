@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.TracialCompletionAction
+import Papers.LowTotalDegree.BCSHalting.TracialBoundedAlgebra
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialDenseAction.inner_eq_trace
+#print axioms TracialDenseAction.actionOnDense
+#print axioms TracialCompletionAction.action
+#print axioms TracialBoundedAlgebra.carrier_convex
+#print axioms TracialBoundedAlgebra.bound_conjugated

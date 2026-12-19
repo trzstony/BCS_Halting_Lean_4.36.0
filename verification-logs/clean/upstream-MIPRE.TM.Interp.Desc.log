@@ -1,0 +1,76 @@
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:176:25: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:331:15: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:355:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:365:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false, not_or] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:525:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:537:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false, not_or] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:558:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:571:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false, not_or] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:588:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:596:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false, not_or] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:622:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/Desc.lean:639:30: warning: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false, not_or] at ht'
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.ProbabilityBLRErgodicity
+
+open Papers.LowTotalDegree.BCSHalting.ProbabilityBLRErgodicity
+
+#print axioms fixed_eq_constants
+#print axioms event_ergodic_codewords_separated

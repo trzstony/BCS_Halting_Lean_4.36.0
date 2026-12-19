@@ -1,0 +1,28 @@
+[replay output]/upstream-src/MIPRE/Foundations/Cost/Binary.lean:108:26: warning: This simp argument is unused:
+  esize_true_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [incBits]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/Foundations/Cost/Binary.lean:196:20: warning: This simp argument is unused:
+  Data.size_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [esize, Data.size_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/Foundations/Cost/Binary.lean:196:36: warning: This simp argument is unused:
+  Data.size_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [esize, Data.size_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/Foundations/Cost/Binary.lean:246:21: warning: This simp argument is unused:
+  esize_true_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [incTail]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

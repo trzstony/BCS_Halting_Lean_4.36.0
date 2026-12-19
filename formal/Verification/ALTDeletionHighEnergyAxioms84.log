@@ -1,0 +1,48 @@
+'Papers.LowTotalDegree.BCSHalting.ALTMatchedRectangleTest.rectangle_sum_contracts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTMatchedRectangleTest.rectangle_sum_exact_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTBadRectangleDefect.defect_from_eigen_clip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTBadEigenWitness.bad_eigen_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualBadEigen.actual_bad_eigen_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualAllBadEdges.actual_bad_eigen_both_orientations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualMatchingDeletion.delete_bad_edges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualBadBlockDeletion.actual_bad_block_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualEventualDeletion.actual_eventual_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPowerConjugationAverage.transition_power_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTConjugationEnergyProduct.raw_comm_mul_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualPowerProductEnergy.actual_power_product_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualHighEnergy.polar_high_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructHighConstants.high_dimension_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructHighConstants.subprojection_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPolarSupport.exists_polar_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

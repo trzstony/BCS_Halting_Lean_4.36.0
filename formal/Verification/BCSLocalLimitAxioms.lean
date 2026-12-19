@@ -1,0 +1,23 @@
+import Papers.LowTotalDegree.BCSHalting.BlockDiagonalGap
+import Papers.LowTotalDegree.BCSHalting.NormalizedBlockGap
+import Papers.LowTotalDegree.BCSHalting.BlockPolarDefect
+import Papers.LowTotalDegree.BCSHalting.TracialLocalCommutant
+import Papers.LowTotalDegree.BCSHalting.LocalCenterNormalizer
+import Papers.LowTotalDegree.BCSHalting.AlgebraicGermUnits
+import Papers.LowTotalDegree.BCSHalting.AlgebraicGermMatrices
+import Papers.LowTotalDegree.BCSHalting.GrowingLocalAction
+open Papers.LowTotalDegree.BCSHalting
+#print axioms BlockDiagonalContractions.assembled_signed_contraction
+#print axioms BlockDiagonalEnergy.energy_sum
+#print axioms BlockDiagonalEnergy.arbitrary_corner_words
+#print axioms BlockDiagonalGap.localize_two
+#print axioms NormalizedBlockGap.localize_normalized
+#print axioms BlockPolarDefect.exists_polar_direct_sum
+#print axioms BlockPolarDefect.commutator_squared_perturbation
+#print axioms TracialLocalCommutant.commutant_iff_local_image
+#print axioms TracialLocalCommutant.localized_commute
+#print axioms LocalCenterNormalizer.normalizes_relative_center
+#print axioms AlgebraicGermUnits.equiv
+#print axioms AlgebraicGermMatrices.equiv
+#print axioms GrowingLocalAction.representation
+#print axioms GrowingLocalAction.representation_independent

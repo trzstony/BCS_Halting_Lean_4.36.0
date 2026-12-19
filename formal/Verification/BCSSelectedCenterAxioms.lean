@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionCanonicalCenterRoots
+import Papers.LowTotalDegree.BCSHalting.CenterPolarExit
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms CenterPolarFixed.held_energy_of_comm_bound
+#print axioms CenterPolarErgodic.polar_fixed_asymptotic_scalar
+#print axioms TracialPolarErgodic.scalar_limit
+#print axioms TracialPolarErgodic.fixed_center_scalar
+#print axioms CenterPolarExit.exists_polar_of_exit
+#print axioms PrecisionExpandedCenter.exists_expanding_action
+#print axioms PrecisionCanonicalGenerators.pValue_inj
+#print axioms PrecisionCanonicalGenerators.canonical_generator
+#print axioms PrecisionCanonicalCenterWalk.canonical_weight_eq
+#print axioms PrecisionCanonicalCenterWalk.selected_fixed_center_scalar
+#print axioms PrecisionCanonicalCenterRoots.constant_root_matches_table
+#print axioms PrecisionCanonicalCenterRoots.fixes_table_of_fixes_roots

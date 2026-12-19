@@ -1,0 +1,23 @@
+import Papers.LowTotalDegree.TupleNativeSuppliedVerifier
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms nativeFieldFold_polytime
+#print axioms nativeFieldFold_add_counted
+#print axioms nativeFieldFold_mul_counted
+#print axioms nativeGateSelector_polytime
+#print axioms nativeGateTerm_polytime
+#print axioms nativeGateIdentity_polytime
+#print axioms nativeGateIdentity_counted
+#print axioms nativeIdentityGateInput_typed
+#print axioms nativeIdentityGateProduct_counted
+#print axioms nativeIdentityLiteralProduct_counted
+#print axioms nativeIdentityLeft_counted
+#print axioms nativeIdentityRight_counted
+#print axioms nativeIdentityCheck_polytime
+#print axioms nativeIdentityCheck_counted
+#print axioms nativeGivenCore_polytime
+#print axioms nativeGivenCore_counted
+#print axioms nativeSuppliedVerifier_polytime
+#print axioms nativeSuppliedVerifier_counted
+#print axioms nativeSuppliedVerifier_actual

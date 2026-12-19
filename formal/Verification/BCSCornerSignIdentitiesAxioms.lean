@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.CornerSignIdentities
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CornerSignIdentities.restricted
+#print axioms CornerSignIdentities.covariance_local
+#print axioms CornerSignIdentities.covariance_cost_tendsto

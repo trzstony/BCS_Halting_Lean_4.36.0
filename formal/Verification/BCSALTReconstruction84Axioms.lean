@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualEventualDeletion
+import Papers.LowTotalDegree.BCSHalting.ALTActualCleanRectangle
+import Papers.LowTotalDegree.BCSHalting.ALTExpectationInternal
+import Papers.LowTotalDegree.BCSHalting.ALTClassProjectionFrame
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTActualEventualDeletion.actual_eventual_deletion_joint
+#print axioms ALTMatrixHilbert.exists_real_eigenbasis
+#print axioms ALTActualRectangleSpectrum.rectangle_low_of_no_high
+#print axioms ALTActualCleanRectangle.single_high_basis
+#print axioms ALTMatrixNormalLine.bound_polar_line
+#print axioms ALTClassProjectionFrame.actual_grouped_rectangle
+#print axioms ALTExpectationInternal.model_of_power_comparison

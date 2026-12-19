@@ -1,0 +1,24 @@
+import Papers.LowTotalDegree.BCSHalting.WeightedPartitionManuscriptFinal
+
+open Papers.LowTotalDegree.BCSHalting.WeightedInvariant
+open Papers.LowTotalDegree.BCSHalting.WeightedPartitionVarianceSum
+
+#print axioms approximate_by_means
+#print axioms approximate_complex_by_means
+#print axioms exists_block_representative
+#print axioms invariantAlgebra_eq_blockAlgebra
+#print axioms weighted_relative_boundary_eq
+#print axioms tendsto_weighted_relative_boundary
+#print axioms held_invariantAlgebra_eq_scalars
+#print axioms selectedMass_sum
+#print axioms selected_dirichlet_eq
+#print axioms selected_massSq_eq
+#print axioms selected_held_fixed_scalar
+#print axioms fixedProjection_isStarProjection
+#print axioms partition_of_actual_gap
+#print axioms completedWalk_fixes_energyNull
+#print axioms invariantHilbert_le_fixed
+#print axioms bounded_invariant_gap_extend
+#print axioms invariantProjection_eq_fixed_of_gap
+#print axioms partition_of_invariant_gap
+#print axioms weighted_expanding_partition

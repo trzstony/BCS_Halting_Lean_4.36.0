@@ -1,0 +1,36 @@
+'Papers.LowTotalDegree.BCSHalting.ALTActualSchwarz.power_schwarz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualSchwarz.power_preserves_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualIdempotentDefect.actual_defect_of_reblocked_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualDiagonalDefect.scalar_operator_decay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualDiagonalDefect.scalar_decay_rate_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructRank.trace_sq_le_rank_norm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructRank.rectangular_rank_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructMatching.maximal_bad_matching' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructMatching.covered_weight_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualSymmetricPower.smoothing_trace_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructClipping.exists_ambient_clip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTReconstructClipping.exists_rectangle_clip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

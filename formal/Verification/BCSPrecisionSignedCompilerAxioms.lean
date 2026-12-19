@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionSignedCompiler
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PrecisionSignedCompiler.expand_rec
+#print axioms PrecisionSignedCompiler.signed_computable
+#print axioms PrecisionSignedCompiler.signed_exact

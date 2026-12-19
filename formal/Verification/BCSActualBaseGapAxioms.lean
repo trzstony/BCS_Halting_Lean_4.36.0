@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.HaltingCompiledGap
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms BaseStrategyApproximation.approx_of_diagonal
+#print axioms BaseGameGap.value_le_one_sub_gap
+#print axioms BaseSolutionPresentation.base_gap_of_deductions
+#print axioms BaseSlofstraReverse.restrictCompiled_conjugacies
+#print axioms HaltingLinearReverse.relator_eq_one
+#print axioms HaltingLinearReverse.marker_flip
+#print axioms BaseSolutionPresentation.canonicalModel
+#print axioms HaltingCompiledGap.compiledDeductions
+#print axioms HaltingCompiledGap.value_gap

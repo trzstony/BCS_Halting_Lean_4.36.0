@@ -1,0 +1,8 @@
+import Papers.LowTotalDegree.BCSHalting.TracialPolarErgodic
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms CenterPolarFixed.held_energy_of_comm_bound
+#print axioms CenterPolarErgodic.polar_fixed_asymptotic_scalar
+#print axioms TracialPolarErgodic.scalar_limit
+#print axioms TracialPolarErgodic.fixed_center_scalar

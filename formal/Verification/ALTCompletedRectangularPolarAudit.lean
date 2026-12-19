@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.ALTCompletedRectangularPolar
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTPartialIsometryExtension.extend_partial_isometry
+#print axioms ALTPolarMomentError.positive_square_support_error
+#print axioms ALTPolarMomentError.polar_support_moment_error
+#print axioms ALTCompletedRectangularPolar.completed_rectangular_polar

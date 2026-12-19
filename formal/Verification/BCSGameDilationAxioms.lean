@@ -1,0 +1,18 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonBitReadout
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms VidickDilation.exists_unitary_extending
+#print axioms VidickDilation.exists_projective_dilation
+#print axioms GameDilation.liftDensity
+#print axioms GameDilation.trace_lift
+#print axioms GameDilation.exists_projective_strategy
+#print axioms GameDilation.exists_projective_win
+#print axioms ProjectiveLegalRows.pushed_idempotent
+#print axioms ProjectiveLegalRows.pushed_illegal_zero
+#print axioms ProjectiveLegalRows.observe_hermitian
+#print axioms ProjectiveLegalRows.observe_square
+#print axioms ProjectiveLegalRows.observe_commute
+#print axioms ProjectiveLegalRows.observe_parity
+#print axioms ProjectiveLegalRows.exists_legal_projective_win_ge
+#print axioms ProjectiveLegalRows.expect_sign_eq_one_sub_twice_mismatch

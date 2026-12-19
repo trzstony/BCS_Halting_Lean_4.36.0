@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.TupleNativeRawAnswerSoundness
+
+#print axioms Papers.LowTotalDegree.Tuple.nativeAnswerRawTape_accept_exact
+#print axioms Papers.LowTotalDegree.Tuple.nativeRawAccepted_readout
+#print axioms Papers.LowTotalDegree.Tuple.nativeRawAnswerRejection_readout_le
+#print axioms Papers.LowTotalDegree.Tuple.native_raw_answer_reduction_soundness
+#print axioms Papers.LowTotalDegree.Tuple.native_raw_answer_reduction_rank

@@ -1,0 +1,88 @@
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:254:19: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:262:19: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:280:29: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:300:29: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:254:19: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Act.mw_out, Act.ww_out, Act.base_out, Option.toList_none, Act.mw_next, Act.ww_next, Act.base_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:254:29: warning: This simp argument is unused:
+  Act.mw_out
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.ww_out, Act.base_out, Option.toList_none, Act.mw_next, Act.ww_next, Act.base_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:254:41: warning: This simp argument is unused:
+  Act.ww_out
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.mw_out, Act.base_out, Option.toList_none, Act.mw_next, Act.ww_next, Act.base_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:254:53: warning: This simp argument is unused:
+  Act.base_out
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.mw_out, Act.ww_out, Option.toList_none, Act.mw_next, Act.ww_next, Act.base_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:254:67: warning: This simp argument is unused:
+  Option.toList_none
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.mw_out, Act.ww_out, Act.base_out, Act.mw_next, Act.ww_next, Act.base_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:255:10: warning: This simp argument is unused:
+  Act.mw_next
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.mw_out, Act.ww_out, Act.base_out, Option.toList_none, Act.ww_next, Act.base_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:255:23: warning: This simp argument is unused:
+  Act.ww_next
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.mw_out, Act.ww_out, Act.base_out, Option.toList_none, Act.mw_next, Act.base_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:255:36: warning: This simp argument is unused:
+  Act.base_next
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.mw_out, Act.ww_out, Act.base_out, Option.toList_none, Act.mw_next, Act.ww_next,
+    resolve_stay] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[replay output]/upstream-src/MIPRE/TM/Interp/InputRoutines.lean:255:51: warning: This simp argument is unused:
+  resolve_stay
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_false, Act.mw_out, Act.ww_out, Act.base_out, Option.toList_none, Act.mw_next, Act.ww_next,
+    Act.base_next] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

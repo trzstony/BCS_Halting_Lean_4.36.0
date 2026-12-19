@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionUniformFromRankModel
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterSharedLocalControls.exists_controls
+#print axioms PrecisionAmbientSharedH.exists_budget
+#print axioms PrecisionSelectedRelativeModel.mem_commutant_iff_supported
+#print axioms PrecisionSelectedRankContradiction.impossible_of_selected_rank_data
+#print axioms PrecisionRankModelNoCountersequence.impossible_of_ambient_model
+#print axioms PrecisionUniformFromRankModel.uniform_cutoff

@@ -1,0 +1,217 @@
+import Papers.LowTotalDegree.GridAxisActualBudget
+import Papers.LowTotalDegree.GridOriginalTables
+import Papers.LowTotalDegree.GridActualOptimizer
+import Papers.LowTotalDegree.GridFreshCombine
+import Papers.LowTotalDegree.GridFreshHiddenMass
+import Papers.LowTotalDegree.GridFreshPairStep
+import Papers.LowTotalDegree.GridActualJoint
+import Papers.LowTotalDegree.GridJointFineNorm
+import Papers.LowTotalDegree.GridOrderedDeviation
+import Papers.LowTotalDegree.GridOrderedJoint
+import Papers.LowTotalDegree.GridRankOneVariation
+import Papers.LowTotalDegree.GridHiddenAverages
+import Papers.LowTotalDegree.GridFineSlotLaw
+import Papers.LowTotalDegree.GridSingleSlotMass
+import Papers.LowTotalDegree.GridHiddenSlotBudget
+import Papers.LowTotalDegree.GridRankOneDefect
+import Papers.LowTotalDegree.GridPointProbability
+import Papers.LowTotalDegree.GridFreshLost
+import Papers.LowTotalDegree.GridJointAveraging
+import Papers.LowTotalDegree.GridSlotRootBudget
+import Papers.LowTotalDegree.GridFreshCost
+import Papers.LowTotalDegree.GridCompletedTables
+import Papers.LowTotalDegree.GridOptimalResidual
+import Papers.LowTotalDegree.GridFreshReplacement
+import Papers.LowTotalDegree.GridJointSlotError
+import Papers.LowTotalDegree.GridSamplerM3
+import Papers.LowTotalDegree.GridSupportVariation
+import Papers.LowTotalDegree.GridOrderedM3
+import Papers.LowTotalDegree.GridSlotSupport
+import Papers.LowTotalDegree.GridResidual
+import Papers.LowTotalDegree.GridM3Minimax
+import Papers.LowTotalDegree.GridOuterM3
+import Papers.LowTotalDegree.GridChallengers
+import Papers.LowTotalDegree.GridCenteredScore
+import Papers.LowTotalDegree.GridCenteredMass
+import Papers.LowTotalDegree.GridCheckOperator
+import Papers.LowTotalDegree.GridRankOne
+import Papers.LowTotalDegree.GridCompressionError
+import Papers.LowTotalDegree.GridStateCheck
+import Papers.LowTotalDegree.GridIterationConstants
+import Papers.LowTotalDegree.GridAxisFinalization
+import Papers.LowTotalDegree.GridLiftVariation
+import Papers.LowTotalDegree.GridPairError
+import Papers.LowTotalDegree.GridAxisMaskBound
+import Papers.LowTotalDegree.GridAxisError
+import Papers.LowTotalDegree.GridDecode
+import Papers.LowTotalDegree.GridMaskMass
+import Papers.LowTotalDegree.GridVariation
+
+open Papers.LowTotalDegree.Grid
+#print axioms expect_axis_position
+#print axioms expect_axis_positions
+#print axioms expect_pair_slot
+#print axioms distance_tensor_ge
+#print axioms separation_half
+#print axioms axis_block_variation
+#print axioms axis_hs_block_variation
+#print axioms sampled_axis_hs_variation
+#print axioms disagreeMask_eq_remove_diagonal
+#print axioms disagreeMask_square_eq_sum
+#print axioms variation_square_eq_both
+#print axioms grid_hs_variation_le_axis
+#print axioms grid_variation_assembly
+#print axioms projected_row_cap
+#print axioms point_effect_row_cap
+#print axioms same_symbol_replacement
+#print axioms residual_mask_replacement
+#print axioms effect_dilation_error_exact
+#print axioms effect_dilation_error_le_defect
+#print axioms axisCodeDistance_le_error
+#print axioms axis_decoded_error_robust
+#print axioms variation_error
+#print axioms rank_one_exclusive_error
+#print axioms one_slot_error
+#print axioms boosting_error
+#print axioms optimal_cost_bound
+#print axioms optimum_error
+#print axioms residual_and_table_error
+#print axioms axis_disagree_mask_bound
+#print axioms effect_difference_sq_le_loss
+#print axioms pair_effect_replacement_averaged
+#print axioms defect_le_twice_axis_error
+#print axioms axis_second_expect
+#print axioms residual_mask_mean_le
+#print axioms grid_lift_variation
+#print axioms compressed_m3_budget
+#print axioms normalized_m3_budget
+#print axioms original_space_finalize
+#print axioms whole_axis_le_doubled
+#print axioms grid_original_space_finalize
+#print axioms ordered_lift_budget
+#print axioms checked_list_m3
+#print axioms grouped_pair_square_eq_mask
+#print axioms ideal_pair_norm_le_variation
+#print axioms compression_leakage_gram
+#print axioms effect_to_root_gram
+#print axioms compressed_local_cost
+#print axioms residual_state_error_le
+#print axioms compressed_costs_le_defect
+#print axioms grid_stateCheck_small_change
+#print axioms grid_stateCheck_defect_recurrence
+#print axioms grid_stateCheck_probe_contraction
+#print axioms grid_homogeneous_no_prediction
+#print axioms grid_stateCheck_mass_recurrence
+#print axioms grid_check_defect_iteration
+#print axioms grid_check_mass_iteration
+#print axioms grid_probe_contraction_160
+#print axioms grid_outer_telescope_constant
+#print axioms grid_four_copy_contradiction
+#print axioms grid_stateCheck_oneSided
+#print axioms grid_stateCheck_defect
+#print axioms grid_checkAlong_telescope
+#print axioms rank_one_exclusive_mass
+
+#print axioms full_sandwich_mass
+#print axioms full_list_mass_loss
+#print axioms stateCheck_gram_trace_cost
+#print axioms checkEnvelope_reversed_trace
+#print axioms restricted_replacement_right_cap
+#print axioms off_diagonal_check_change
+#print axioms grid_stateCheck_mass
+#print axioms grid_weighted_stateCheck_probe
+#print axioms grid_checkedListPower_probe
+#print axioms grid_checkPower_recurrences
+#print axioms grid_checkedPower_160
+#print axioms grid_checkedChallenger_160
+#print axioms grid_checkedChallenger_feasible
+#print axioms grid_checked_mixedTest_feasible
+#print axioms grid_challenger_centered_lower
+#print axioms centered_score_change
+#print axioms centered_history_score_transport
+#print axioms appended_mass_eq_trace
+#print axioms checked_covarianceGram_eq_mass
+#print axioms centered_entries_eq_trace
+#print axioms grid_prefix_sqrt_sum
+#print axioms grid_checkedPath_160_telescope
+#print axioms grid_centered_outer_removal
+#print axioms grid_weighted_one_vector_in_basis
+#print axioms grid_weighted_one_vector_faithful
+#print axioms grid_support_defect
+#print axioms checkedListDefect_real_smul
+#print axioms grid_scale_caps
+#print axioms grid_residual_mass_of_no_prediction
+#print axioms grid_residual_mass_on_support
+#print axioms grid_uniform_expect_sum
+#print axioms grid_povm_cap
+#print axioms grid_povm_effect_minus_square
+#print axioms grid_uniform_slot_support
+#print axioms grid_support_direction_mask
+#print axioms grid_ordered_pair_residual_m3
+#print axioms grid_lift_support_caps
+#print axioms grid_variation_restrict_to_support
+#print axioms grid_sampler_m3
+#print axioms grid_pair_error_event_subset
+#print axioms grid_pair_remainder_pointwise
+#print axioms grid_fresh_two_leg
+#print axioms grid_fresh_pair_constant
+#print axioms grid_fresh_pair_constant_sum
+#print axioms grid_fresh_retained_error_mass
+#print axioms ordered_lift_budget_sum
+#print axioms grid_hidden_slot_rms
+#print axioms grid_optimal_residual_data
+#print axioms grid_optimal_residual_mass
+#print axioms grid_complete_abstaining_tables
+#print axioms grid_complete_optimized_tables
+#print axioms grid_fresh_independent_cost
+#print axioms grid_fresh_returned_cost
+#print axioms grid_slot_sqrt_costs
+#print axioms grid_nonmode_mass
+#print axioms grid_weighted_product_abs
+#print axioms grid_weighted_deviation_error
+#print axioms grid_weighted_two_error_replace
+#print axioms grid_average_joint_remainder
+#print axioms grid_base_error_product
+#print axioms grid_hidden_slot_fresh_norm
+#print axioms grid_fresh_discarded_norm
+#print axioms grid_rectAdjoint_contract
+#print axioms grid_slot_probability_deviation
+#print axioms liftedRankOne_eq_smul
+#print axioms grid_unit_outer_idempotent
+#print axioms grid_rank_one_marginals
+#print axioms grid_rank_one_isometric_lift
+#print axioms grid_rank_one_collision_trace
+#print axioms grid_rank_one_defect_le_twice_error
+#print axioms grid_hidden_slot_meanHS
+#print axioms grid_hidden_pair_effect_budget
+#print axioms grid_slot_masked_mass_stability
+#print axioms grid_slot_projected_column_probability
+#print axioms grid_slot_baseline_column_probability
+#print axioms grid_slot_probability_error_stability
+#print axioms grid_fine_distribution
+#print axioms grid_fine_symbol_probability
+#print axioms grid_fine_symbol_error
+#print axioms grid_fine_exclusive_probability
+#print axioms grid_fine_error_difference
+#print axioms grid_fine_masked_column_probability
+#print axioms grid_hidden_flip_average
+#print axioms grid_hidden_point_average
+#print axioms grid_hidden_base_product
+#print axioms grid_rank_one_exclusive_bound
+#print axioms grid_fineError_bounds
+#print axioms grid_fineError_complement
+#print axioms grid_ordered_joint_remainder
+#print axioms grid_uniform_hidden_weights
+#print axioms grid_ordered_probability_deviation
+#print axioms grid_ordered_error_mass_stability
+#print axioms grid_joint_fine_norm
+#print axioms grid_actual_pair_remainder
+#print axioms grid_fresh_pair_oriented_cost
+#print axioms grid_hidden_fresh_mass_eq
+#print axioms grid_pair_average_swap
+#print axioms grid_meanHS_pair_swap
+#print axioms grid_fresh_pair_cost
+#print axioms grid_actual_optimized_tables
+#print axioms grid_realize_table_cost
+#print axioms grid_extend_table_rectangular
+#print axioms grid_axis_conditional_budget

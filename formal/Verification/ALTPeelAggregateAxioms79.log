@@ -1,0 +1,49 @@
+'Papers.LowTotalDegree.BCSHalting.ALTLowTransport.transported_low_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyWitness.rank_minimal_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyCorrection.rank_minimal_corrected_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyClip.corrected_small_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyClip.corrected_escape_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyIntertwine.corrected_almost_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyDefectSum.defect_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyDefectSum.corrected_defect_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyReducing.assemble_reducing_corner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyReducing.comm_complement_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyReducing.corrected_reducing_tuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTAlmostExpanding.actual_almost_expanding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTLocalPeeling.peel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPeelAggregate.no_first_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPeelAggregate.best_removal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPeelAggregate.aggregate_retained_corners' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPeelAggregate.actual_retained_families' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

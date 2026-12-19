@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.NonhyperlinearCorollary
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms NonhyperlinearSVGerms.rejected_is_null
+#print axioms NonhyperlinearSVWire.near_perfect_on_wire
+#print axioms NonhyperlinearSVWire.value_one_if_separates
+#print axioms NonhyperlinearSVEndpoint.killsMarked_of_exact_gap
+#print axioms NonhyperlinearSVEndpoint.pinned_nonhyperlinear_separation
+#print axioms NonhyperlinearCommutingValue.commutingValue_eq_one_of_perfect
+#print axioms NonhyperlinearSoficBridge.hs_perm_sq
+#print axioms NonhyperlinearSoficBridge.exists_injective_unitary_hom
+#print axioms NonhyperlinearCorollary.kills_mark_not_sofic
+#print axioms NonhyperlinearCorollary.pinned_nonhyperlinear_nonsofic

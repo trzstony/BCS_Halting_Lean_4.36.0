@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.WeightedCutGreedy
+import Papers.LowTotalDegree.BCSHalting.WeightedCutBoundary
+open Papers.LowTotalDegree.BCSHalting
+#print axioms WeightedCutBoundary.symmetricCut_eq
+#print axioms WeightedCutBoundary.sum_boundaries_eq
+#print axioms WeightedCutBoundary.partition_boundary_le
+#print axioms WeightedCutBoundary.greedy_budget
+#print axioms WeightedCutBoundary.threshold_error
+#print axioms WeightedCutGreedy.exists_expanding_step

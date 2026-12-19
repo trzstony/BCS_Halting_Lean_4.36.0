@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.GridSamplerM3
+import Papers.LowTotalDegree.GridJointSlotError
+
+open Papers.LowTotalDegree.Grid
+#print axioms grid_ordered_pair_residual_m3
+#print axioms grid_lift_support_caps
+#print axioms grid_variation_restrict_to_support
+#print axioms grid_sampler_m3
+#print axioms grid_pair_error_event_subset
+#print axioms grid_pair_remainder_pointwise

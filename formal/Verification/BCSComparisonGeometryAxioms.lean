@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.ComparisonRowMoments
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms FiniteConditionalProjection.embed_inner
+#print axioms FiniteConditionalProjection.embed_norm_sq
+#print axioms FiniteConditionalProjection.comparison_projection_estimates
+#print axioms FiniteConditionalProjection.comparison_from_row_moments
+#print axioms FiniteConditionalProjection.matrixMean_bounds
+#print axioms FiniteConditionalProjection.adjoint_mul_le_one_of_interval
+#print axioms FiniteConditionalProjection.matrixMean_contraction
+#print axioms ComparisonOperatorCauchy.stateVector_inner
+#print axioms ComparisonOperatorCauchy.matrixMean_map
+#print axioms ComparisonOperatorCauchy.stateVector_mean_left
+#print axioms ComparisonOperatorCauchy.weighted_state_jensen
+#print axioms ComparisonOperatorCauchy.three_reflection_second_moment
+#print axioms ComparisonOperatorCauchy.symProduct_square_bounds

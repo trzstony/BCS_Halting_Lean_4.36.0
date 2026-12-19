@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.ALTTheorem24
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTContractionLift.boundedLift
+#print axioms ALTTracialTransition.fixed_power_norm_limit
+#print axioms ALTTracialEnergy.energy_norm_limit
+#print axioms ALTDiagonalPowers.exists_powers_depth
+#print axioms ALTSmoothingControl.power_controlError_le_two
+#print axioms ALTProjectedSmoothing.dense_variablePower_eq_projection
+#print axioms ALTProjectedSmoothing.exists_coordinate_controls
+#print axioms ALTLazyOperatorBridge.completedTransition_eq_lazy
+#print axioms ALTLazyOperatorBridge.completedEnergy_eq_form
+#print axioms ALTActualGapSmoothing.exists_controls_of_gap
+#print axioms ALTTheorem24.projection_improvement

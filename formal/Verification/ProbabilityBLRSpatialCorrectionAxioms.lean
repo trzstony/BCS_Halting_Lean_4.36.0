@@ -1,0 +1,22 @@
+import Papers.LowTotalDegree.BCSHalting.ProbabilityBLRManuscript
+
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRInvariantSigma.fixed_eq_lpMeas
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRInvariantSigma.mean_eq_expectation_ae
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRConditionalEvents.majority_near
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRConditionalEvents.three_failure_cover_null
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRMaskedSigns.masked_projection_sq_le
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRWeakMass.weak_mass_from_intersections
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRReferenceOrbit.row_parity
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRSignCompleteness.complete_events
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRMarginMass.margin_mass_from_angle
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRInvariantStep.invariant_step
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRInvariantIteration.invariant_correction
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRRealColumnProjection.fixed_column_real
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRRound.round_column
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRCorrection.sharp_correction
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRCorrection.correction
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRCorrection.correction_and_separation
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRManuscript.extension_reference
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRManuscript.rhoUsing_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRManuscript.rhoUsing_lipschitz
+#print axioms Papers.LowTotalDegree.BCSHalting.ProbabilityBLRManuscript.correction_and_separation

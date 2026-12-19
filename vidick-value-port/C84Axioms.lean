@@ -1,0 +1,14 @@
+import VidickTaggedComputability
+import VidickSerializedValue
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms LiveVerifierQuestionValue.win_live
+#print axioms LiveVerifierQuestionValue.reindex_win
+#print axioms LiveVerifierQuestionValue.value_eq
+#print axioms VidickTaggedComputability.data_rec
+#print axioms VidickTaggedComputability.data_computable
+#print axioms VidickTaggedComputability.data_from_wire_computable
+#print axioms VidickSerializedValue.raw_value_small
+#print axioms VidickSerializedValue.pair_of_source
+#print axioms VidickSerializedValue.value_eq

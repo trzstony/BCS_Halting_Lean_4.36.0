@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.GridCMSConditional
+import Papers.LowTotalDegree.GridRobustReindex
+import Papers.LowTotalDegree.GridFreeDirectionLaw
+
+open Papers.LowTotalDegree.Grid
+#print axioms cms_interpolate_dense_pair
+#print axioms grid_cms_hyperplane
+#print axioms grid_cms_nearest_hyperplane
+#print axioms expect_freeDirections
+#print axioms uniform_robustness_reindex

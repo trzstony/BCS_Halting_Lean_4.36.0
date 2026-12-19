@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.BCSHalting.ALTActualMASAEndpoint
+import Papers.LowTotalDegree.BCSHalting.ALTDiagonalPowerDecay
+import Papers.LowTotalDegree.BCSHalting.ALTReconstructMoment
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTActualMASAEndpoint.diagonal_commutes
+#print axioms ALTActualMASAEndpoint.diagonal_exact_iff
+#print axioms ALTDiagonalPowerDecay.decay_trace_zero
+#print axioms ALTDiagonalPowerDecay.scalar_diagonal_power
+#print axioms ALTReconstructMoment.fourth_moment_bound
+#print axioms ALTReconstructMoment.rectangular_fourth_moment

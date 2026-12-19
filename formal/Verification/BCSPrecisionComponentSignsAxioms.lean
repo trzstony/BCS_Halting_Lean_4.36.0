@@ -1,0 +1,16 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionComponentSigns
+import Papers.LowTotalDegree.BCSHalting.PrecisionAmbientSignLift
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms CornerSignIdentities.restrict
+#print axioms CornerSignIdentities.covariance_local
+#print axioms CornerSignIdentities.covarianceResidual_sq_tendsto
+#print axioms CornerSignIdentities.covariance_cost_tendsto
+#print axioms CornerSelectedCovariance.covariance_selected
+#print axioms PrecisionSelectedDetector.detect_cap
+#print axioms PrecisionSelectedDetector.detect_average
+#print axioms PrecisionSelectedDetector.detect_measured
+#print axioms PrecisionSelectedDetector.detecting_mean
+#print axioms PrecisionComponentSigns.exists_component_and_signs
+#print axioms PrecisionAmbientSignLift.lift_marked_sign

@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.TracialCenterCodeSeparation
+
+open Papers.LowTotalDegree.BCSHalting.TracialCenterCodeSeparation
+#print axioms negative_sign_event
+#print axioms negative_fixed
+#print axioms negative_mass_eq_of_conj
+#print axioms sign_group_separation

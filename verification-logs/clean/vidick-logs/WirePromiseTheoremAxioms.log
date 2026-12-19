@@ -1,0 +1,18 @@
+'Papers.LowTotalDegree.BCSHalting.ALTFiniteReconstruction.coordinate_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.PrecisionCoordinateReconstruction.ambient_of_coordinate_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickWirePromiseTheorem.pinned_ambient_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickWirePromiseTheorem.wire_promise_re_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickWirePromiseTheorem.halt_wire_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickWirePromiseTheorem.universal_game_gap_semidecider' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionHExactNormalization
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialContractionCoordinates.exists_scaled_gram
+#print axioms CornerCoefficientTestLift.of_contraction
+#print axioms CornerCoefficientTestLift.of_contraction_coords
+#print axioms PrecisionHCoordinateLift.of_rank_contractions
+#print axioms PrecisionHCoordinateLift.of_bounded_scaling
+#print axioms PrecisionHExactNormalization.bounded_scaling
+#print axioms PrecisionHExactNormalization.test_representatives
+#print axioms PrecisionHExactNormalization.local_estimate_of_given_polars
+#print axioms PrecisionHExactNormalization.action_normalizes
+#print axioms PrecisionHExactNormalization.preserves_rank_signs

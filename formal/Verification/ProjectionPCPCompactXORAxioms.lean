@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.ProjectionPCPCompactXORRational
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPCompactGraph.wireRational_cast
+#print axioms ProjectionPCPCompactGraph.repeated_graph
+#print axioms ProjectionPCPCompactXOR.norm_one
+#print axioms ProjectionPCPCompactXOR.good_of_policy
+#print axioms ProjectionPCPCompactXOR.good_of_gap
+#print axioms ProjectionPCPCompactXOR.folded_compact_promise
+#print axioms ProjectionPCPCompactXORRational.rationalRaw_cast
+#print axioms ProjectionPCPCompactXORRational.rationalCoefficient_cast
+#print axioms ProjectionPCPCompactXORRational.actual_rationality

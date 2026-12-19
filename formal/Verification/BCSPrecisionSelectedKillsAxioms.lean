@@ -1,0 +1,14 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionKilledComponent
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms CornerProjectedBudget.weighted_cost
+#print axioms CornerProjectedBudget.projected_norm_tendsto
+#print axioms CornerProjectedBudget.hsDistance_corners
+#print axioms PrecisionSelectedKills.killBridge_checked
+#print axioms PrecisionSelectedKills.measuredKill_bound
+#print axioms PrecisionSelectedKills.killResidual_average
+#print axioms PrecisionSelectedKills.killToken_actual
+#print axioms PrecisionSelectedKills.killCost_weighted_tendsto
+#print axioms PrecisionSelectedKills.equation_killed_in_selected
+#print axioms PrecisionKilledComponent.exists_component

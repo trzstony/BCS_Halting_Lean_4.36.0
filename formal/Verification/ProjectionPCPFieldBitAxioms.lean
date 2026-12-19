@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.ProjectionPCPFieldBitCorrectness
+import Papers.LowTotalDegree.ProjectionPCPFieldBitLawLinear
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitDual.eval_transpose
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitCoefficients.binaryEval_equal_iff
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitDraw.evalMap_matches
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitDraw.equalityConstraint
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitClauses.clause_equations_match
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitLaw.clausePair_position_name
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitLawLinear.constraintAverage_add
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitCorrectness.fieldBitBasis
+#print axioms Papers.LowTotalDegree.ProjectionPCPFieldBitCorrectness.clauseMask_evaluates

@@ -1,0 +1,4 @@
+import Papers.LowTotalDegree.TupleIndividualLabelLaw
+
+#print axioms Papers.LowTotalDegree.Tuple.rawIndividualVerifierReject_reindex
+#print axioms Papers.LowTotalDegree.Tuple.simultaneous_individual_degree_balanced_raw

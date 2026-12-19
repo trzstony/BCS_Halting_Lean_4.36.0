@@ -1,0 +1,27 @@
+'Papers.LowTotalDegree.BCSHalting.ALTStackEnergy.abs_comm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTStackEnergy.abs_dilation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTStackEnergy.sum_sqrt_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTLowThreshold.lowCut_neg_sqrt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTLowThreshold.exists_low_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTStoppedCoverage.trace_of_stopped_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTStoppedCoverage.stopped_covering_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyBudget.chain_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyBudget.terminal_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,12 @@
+'Papers.LowTotalDegree.BCSHalting.ALTPartialIsometryExtension.extend_partial_isometry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPolarMomentError.positive_square_support_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTPolarMomentError.polar_support_moment_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCompletedRectangularPolar.completed_rectangular_polar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

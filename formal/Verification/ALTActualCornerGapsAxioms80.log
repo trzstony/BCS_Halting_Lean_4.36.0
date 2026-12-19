@@ -1,0 +1,30 @@
+'Papers.LowTotalDegree.BCSHalting.ALTUnitarySplit.exists_unitary_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCornerUnitarySplit.fixes_right_of_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCornerUnitarySplit.exists_corner_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTDiagonalCheeger.nonnegative_diagonal_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTDiagonalCheeger.diagonal_mean_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTSpectralCheeger.hermitian_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTComplexCheeger.complex_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCornerGapFrame.compressed_le_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTCornerGapFrame.exact_corner_pair_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTActualCornerGaps.actual_corners_with_scalar_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

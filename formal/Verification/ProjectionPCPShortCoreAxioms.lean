@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.ProjectionPCPShortOccurrence
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortTables.evenTriple_complete
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortTables.andEquation_complete
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortTables.zeroProduct_complete
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortTables.clause_equations
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortVerifier.Kind.read_complete
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortVerifier.sampled_acceptance
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortOccurrence.shift_average
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortOccurrence.partner_average_le
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortOccurrence.shifted_partner_average_le
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortOccurrence.repair_target

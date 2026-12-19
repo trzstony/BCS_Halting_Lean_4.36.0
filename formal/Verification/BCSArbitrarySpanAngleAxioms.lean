@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.BinarySpanAngle
+
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryDiagonalBlock.elementaryInclusion_range
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryAngleKazhdanBridge.local_Kazhdan_supplies_movement
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryUpperBlock.unitsHom_mem_upper_image
+#print axioms Papers.LowTotalDegree.BCSHalting.ElementaryParabolicNormalizer.binary_preserves_span_normalizes
+#print axioms Papers.LowTotalDegree.BCSHalting.JointCoordinateBasis.jointBasis
+#print axioms Papers.LowTotalDegree.BCSHalting.BinaryAdaptedCoordinates.image_common
+#print axioms Papers.LowTotalDegree.BCSHalting.BinaryAdaptedCoordinates.image_left
+#print axioms Papers.LowTotalDegree.BCSHalting.BinaryAdaptedCoordinates.image_right
+#print axioms Papers.LowTotalDegree.BCSHalting.BinarySpanTransport.transported_outside_independent
+#print axioms Papers.LowTotalDegree.BCSHalting.BinarySpanAngle.spanStabilizer_eq_of_transport
+#print axioms Papers.LowTotalDegree.BCSHalting.BinarySpanAngle.arbitrary_projection_angle

@@ -1,0 +1,24 @@
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyPotential.potential_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyPotential.relative_inverse_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyPotential.increment_quarter_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyPotential.resolvent_sq_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyPotential.potential_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyPotential.step_fuel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyMatrixChain.terminal_matrix_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.ALTGreedyOverlap.trace_half_of_two_distances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

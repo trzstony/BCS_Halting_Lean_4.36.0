@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.GridReedSolomonVerifier
+import Papers.LowTotalDegree.GridSubcubeExact
+
+open Papers.LowTotalDegree.Grid
+#print axioms mean_two_group_slice_axes
+#print axioms four_group_robustness
+#print axioms dyadic_uniform_robustness
+#print axioms grid_rs_robust_uniform
+#print axioms jnvwyFullRejection_split
+#print axioms jnvwySubcubeMean_conditional_product
+#print axioms grid_verifier_transfer_roles
+#print axioms reed_solomon_tensor_test

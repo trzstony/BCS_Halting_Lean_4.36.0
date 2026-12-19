@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.ALTGreedyMatrixChain
+import Papers.LowTotalDegree.BCSHalting.ALTGreedyOverlap
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms ALTGreedyPotential.potential_box
+#print axioms ALTGreedyPotential.relative_inverse_lower
+#print axioms ALTGreedyPotential.increment_quarter_lower
+#print axioms ALTGreedyPotential.resolvent_sq_low
+#print axioms ALTGreedyPotential.potential_step
+#print axioms ALTGreedyPotential.step_fuel
+#print axioms ALTGreedyMatrixChain.terminal_matrix_chain
+#print axioms ALTGreedyOverlap.trace_half_of_two_distances

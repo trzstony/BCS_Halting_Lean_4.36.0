@@ -1,0 +1,12 @@
+import Papers.LowTotalDegree.ProjectionPCPShortOccurrenceBudget
+import Papers.LowTotalDegree.ProjectionPCPShortParityTransfer
+import Papers.LowTotalDegree.ProjectionPCPShortStrategy
+import Papers.LowTotalDegree.ProjectionPCPShortFieldConditioning
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortRepairAverage.occurrence_estimate
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortOccurrenceBudget.occurrence_450
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortParityTransfer.designated_chain
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortParityTransfer.vector_detection
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortStrategy.constraintLoss_actual
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldConditioning.designatedEquality_le
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortFieldConditioning.clauseSum_le

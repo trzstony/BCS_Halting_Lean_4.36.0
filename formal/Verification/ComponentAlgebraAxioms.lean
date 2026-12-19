@@ -1,0 +1,19 @@
+import Papers.LowTotalDegree.BCSHalting.CenterRankClassFixedComplex
+import Papers.LowTotalDegree.BCSHalting.CenterRankClassCoordinateAlgebra
+import Papers.LowTotalDegree.BCSHalting.TracialSelectedBinaryEquivariance
+
+set_option linter.hashCommand false in
+#print axioms Papers.LowTotalDegree.BCSHalting.CenterRankClassComplex.center_iff_complex_coordinate
+set_option linter.hashCommand false in
+#print axioms Papers.LowTotalDegree.BCSHalting.CenterRankClassCoordinateAlgebra.center_iff_internal
+set_option linter.hashCommand false in
+#print axioms Papers.LowTotalDegree.BCSHalting.CenterRankClassFixedComplex.box_scale
+set_option linter.hashCommand false in
+#print axioms Papers.LowTotalDegree.BCSHalting.CenterRankClassFixedComplex.fixed_transfer
+set_option linter.hashCommand false in
+#print axioms Papers.LowTotalDegree.BCSHalting.CenterRankClassFixedComplex.scalar_of_fixed
+set_option linter.hashCommand false in
+#print axioms Papers.LowTotalDegree.BCSHalting.TracialSelectedBinaryEquivariance.binaryWord_eq_prod
+set_option linter.hashCommand false in
+#print axioms
+  Papers.LowTotalDegree.BCSHalting.TracialSelectedBinaryEquivariance.binaryWord_covariant

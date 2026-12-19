@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.ProjectionPCPShortRepairChain
+import Papers.LowTotalDegree.ProjectionPCPShortWordReadout
+import Papers.LowTotalDegree.ProjectionPCPShortUniformDecode
+import Papers.LowTotalDegree.ProjectionPCPShortSlots
+
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortRepairChain.forward_chain
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortRepairChain.back_chain
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortRepairChain.supported_target
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortWordReadout.trace_read
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortWordReadout.read_mask
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortUniformDecode.loss_exact
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortUniformDecode.decode_uniform
+#print axioms Papers.LowTotalDegree.ProjectionPCPShortSlots.occurrenceLaw

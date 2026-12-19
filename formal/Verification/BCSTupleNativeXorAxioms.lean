@@ -1,0 +1,10 @@
+import Papers.LowTotalDegree.TupleNativeBinaryAddition
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms xorResidueTransducer_run
+#print axioms nativeResidueAddition_machine
+#print axioms nativeResidueAddition_step_bound
+#print axioms nativeResidueAddition_exact
+#print axioms nativeResidueAddition_counted
+#print axioms nativeResidueSubtraction_counted

@@ -1,0 +1,6 @@
+import Papers.LowTotalDegree.BCSHalting.AffineProjectorTensor
+
+#print axioms Papers.LowTotalDegree.BCSHalting.RepeatedAffineData.questionWeight_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.RepeatedAffineData.signed_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.RepeatedAffineData.entangledValue_eq
+#print axioms Papers.LowTotalDegree.BCSHalting.AffineProjectorTensor.repeatProjectors

@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.ProjectionPCPCompactNativeGrid
+import Papers.LowTotalDegree.ProjectionPCPFieldBitNativeAmbientSupport
+import Papers.LowTotalDegree.ProjectionPCPShortNativeRead
+
+open Papers.LowTotalDegree
+
+#print axioms ProjectionPCPCompactNativeRank.varRank_polytime
+#print axioms ProjectionPCPCompactNativeRank.slot_injective
+#print axioms ProjectionPCPCompactNativeRank.slot_compress
+#print axioms ProjectionPCPCompactNativeGrid.nativeVariableGrid_polytime
+#print axioms ProjectionPCPCompactNativeGrid.nativeVariableGrid_exact
+#print axioms ProjectionPCPFieldBitNativeAmbient.ambientPoints_polytime
+#print axioms ProjectionPCPFieldBitNativeAmbientSupport.ambient_mem
+#print axioms ProjectionPCPFieldBitNativeAmbientSupport.ambient_repr
+#print axioms ProjectionPCPFieldBitNativeAmbientSupport.ambient_nodup
+#print axioms ProjectionPCPShortNativeRead.column_polytime
+#print axioms ProjectionPCPShortNativeRead.column_exact

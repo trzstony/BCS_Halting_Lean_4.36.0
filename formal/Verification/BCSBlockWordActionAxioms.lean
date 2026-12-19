@@ -1,0 +1,17 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionLocalTests
+import Papers.LowTotalDegree.BCSHalting.CoordinateCornerUnitary
+import Papers.LowTotalDegree.BCSHalting.PrecisionCircuitAction
+import Papers.LowTotalDegree.BCSHalting.TracialMajorityWeakMass
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms PrecisionCompilerGermAction.exists_compiled_action
+#print axioms PrecisionLocalTests.selectedName_eq
+#print axioms PrecisionLocalTests.relator_mem
+#print axioms PrecisionLocalTests.localTests
+#print axioms CoordinateCornerUnitary.reduced_mul
+#print axioms CoordinateCornerUnitary.resize_mul
+#print axioms CoordinateCornerUnitary.mass_mul_distance
+#print axioms PrecisionGermGates.marked_mem
+#print axioms PrecisionGermGates.relation_mem
+#print axioms PrecisionGermGates.constant_mem
+#print axioms TracialMajorityWeakMass.weak_mass_tracial

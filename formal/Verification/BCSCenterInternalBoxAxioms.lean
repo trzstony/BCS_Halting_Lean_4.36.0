@@ -1,0 +1,2 @@
+import Papers.LowTotalDegree.BCSHalting.CenterInternalBox
+#print axioms Papers.LowTotalDegree.BCSHalting.CenterInternalBox.center_box_of_internal

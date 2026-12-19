@@ -1,0 +1,7 @@
+import Papers.LowTotalDegree.BCSHalting.PerfectIncidence
+open Papers.LowTotalDegree.BCSHalting
+#print axioms PerfectIncidence.epr_mulVec_eq
+#print axioms PerfectIncidence.exists_perfect_of_incidence_products
+#print axioms PerfectIncidence.transposePOVM
+#print axioms PerfectIncidence.exists_perfect_of_transposed_rows
+#print axioms PerfectIncidence.mul_eq_zero_of_eigenvalue_ne

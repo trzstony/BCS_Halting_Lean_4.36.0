@@ -1,0 +1,21 @@
+import Papers.LowTotalDegree.BCSHalting.ElementaryGermAction
+import Papers.LowTotalDegree.BCSHalting.GermGateSubring
+import Papers.LowTotalDegree.BCSHalting.PrecisionCircuitAction
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms GermGateSubring.gateSubring_le
+#print axioms GermGateSubring.gate_representatives
+#print axioms GermWordCoverage.simultaneous_supported
+#print axioms GermWordAction.tested_representatives
+#print axioms GermWordAction.representation_apply_tested
+#print axioms ElementaryMatrixGerms.unitGerm_transvection
+#print axioms ElementaryMatrixGerms.simultaneous_coordinate_words
+#print axioms ElementaryGermAction.mem_generated
+#print axioms ElementaryGermAction.representation_root
+#print axioms PrecisionGermGates.available_representatives
+#print axioms PrecisionGermGates.marked_mem
+#print axioms PrecisionGermGates.relation_mem
+#print axioms PrecisionGermGates.constant_mem
+#print axioms PrecisionGermProducts.selected_word
+#print axioms PrecisionCircuitAction.eligible
+#print axioms PrecisionCircuitAction.exists_representation

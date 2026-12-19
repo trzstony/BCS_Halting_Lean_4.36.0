@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.CenterSharedPolars
+import Papers.LowTotalDegree.BCSHalting.PrecisionAmbientHModel
+import Papers.LowTotalDegree.BCSHalting.NumericVerifierMass
+import Papers.LowTotalDegree.BCSHalting.NumericComparisonParity
+
+open Papers.LowTotalDegree.BCSHalting
+#print axioms CenterSharedPolars.exists_shared
+#print axioms PrecisionHGeneratorReindex.measured_eq
+#print axioms PrecisionAmbientHModel.gap_indexed
+#print axioms PrecisionAmbientHModel.mem_iff_fixed_generators
+#print axioms NumericVerifierMass.tapeMass_exact
+#print axioms NumericComparisonParity.cmpParity_exact
+#print axioms NumericComparisonParity.cmpParity_computable

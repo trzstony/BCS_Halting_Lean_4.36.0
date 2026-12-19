@@ -1,0 +1,16 @@
+import Papers.LowTotalDegree.BCSHalting.TracialFixedColumnProjection
+import Papers.LowTotalDegree.BCSHalting.TracialConcreteGateTransfer
+import Papers.LowTotalDegree.BCSHalting.PrecisionFiniteCircuitGerms
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms TracialConcreteGateTransfer.concreteGates
+#print axioms TracialConcreteGateTransfer.root_identity_kills
+#print axioms TracialConcreteGateTransfer.changed_sign_detects
+#print axioms TracialConcreteGateTransfer.eventually_periodic_of_rounded_gates
+#print axioms PrecisionFiniteCircuitGerms.gate_mem_layer
+#print axioms PrecisionFiniteCircuitGerms.layer_mem_gate
+#print axioms PrecisionFiniteCircuitGerms.gateSubring_eq
+#print axioms PrecisionFiniteCircuitGerms.gateRingEmbedding_val
+#print axioms TracialFixedColumnProjection.projected_sign_eq_of_internal_transfer
+#print axioms TracialFixedColumnProjection.projected_sign_sq_bound_of_POne

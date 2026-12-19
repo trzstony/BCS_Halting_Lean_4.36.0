@@ -1,0 +1,9 @@
+import Papers.LowTotalDegree.BCSHalting.ALTRectangularOverlapEvidence
+import Papers.LowTotalDegree.BCSHalting.ALTRectangularPartialBridge
+import Papers.LowTotalDegree.BCSHalting.ALTTransitivityRankArithmetic
+open Papers.LowTotalDegree.BCSHalting
+#print axioms ALTRectangularOverlapEvidence.full_trace_cauchy
+#print axioms ALTRectangularOverlapEvidence.almost_orthogonal_trace
+#print axioms ALTRectangularOverlapEvidence.isometry_product_overlap
+#print axioms ALTRectangularPartialBridge.bridge_product_overlap
+#print axioms ALTTransitivityRankArithmetic.near_ranks_three

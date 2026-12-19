@@ -1,0 +1,13 @@
+import Papers.LowTotalDegree.BCSHalting.PrecisionVerifierEndpoint
+
+open Papers.LowTotalDegree.BCSHalting
+
+#print axioms PositiveVerifierWire.normalized
+#print axioms PositiveVerifierWire.wireWeight_eq
+#print axioms SerializedProjectiveRecovery.projective_recovery
+#print axioms BaseRepeatedProjectiveRecovery.to_repeated_base
+#print axioms BaseRepeatedProjectiveRecovery.recover_serialized_repetition
+#print axioms PrecisionVerifierEndpoint.exact_verifier
+#print axioms PrecisionVerifierEndpoint.exists_exact_verifier_of_cutoff
+#print axioms PrecisionVerifierEndpoint.exists_exact_verifier_of_reconstruction
+#print axioms PrecisionVerifierEndpoint.exists_pinned_output_of_reconstruction

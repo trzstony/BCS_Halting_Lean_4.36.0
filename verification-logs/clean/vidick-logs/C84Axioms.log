@@ -1,0 +1,27 @@
+'Papers.LowTotalDegree.BCSHalting.LiveVerifierQuestionValue.win_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.LiveVerifierQuestionValue.reindex_win' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.LiveVerifierQuestionValue.value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedComputability.data_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedComputability.data_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickTaggedComputability.data_from_wire_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickSerializedValue.raw_value_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickSerializedValue.pair_of_source' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.LowTotalDegree.BCSHalting.VidickSerializedValue.value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

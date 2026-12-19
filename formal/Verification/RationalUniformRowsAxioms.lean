@@ -1,0 +1,5 @@
+import Papers.LowTotalDegree.BCSHalting.RationalUniformRows
+
+#print axioms Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.multiplicity_cast
+#print axioms Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.ticket_card
+#print axioms Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.uniformSampler_game

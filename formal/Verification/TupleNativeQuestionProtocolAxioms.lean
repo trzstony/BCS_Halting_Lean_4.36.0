@@ -1,0 +1,36 @@
+import Papers.LowTotalDegree.TupleNativeFairCoinQuestions
+import Papers.LowTotalDegree.TupleNativeAnswerCompleteness
+import Papers.LowTotalDegree.TupleNativeAnswerRank
+
+open Papers.LowTotalDegree.Tuple
+
+#print axioms nativeLineRepresentative_polytime
+#print axioms nativeLineRepresentative_counted
+#print axioms nativeFlattenCoefficientRows
+#print axioms nativeAddressSlice_typed
+#print axioms nativeBobQuestionPayload_typed
+#print axioms nativeAliceQuestion_polytime
+#print axioms nativeAliceQuestion_counted
+#print axioms nativeSeededQuestions_polytime
+#print axioms nativeSeededQuestions_actual
+#print axioms nativeAnswerProtocol_polytime
+#print axioms nativeAnswerProtocol_actual
+#print axioms nativeSeededQuestions_uniform
+#print axioms nativeAnswerProtocol_uniform
+#print axioms nativeBoolPacket_fromBool
+#print axioms nativeOriginalQuestionWords_bob_blind
+#print axioms nativeProtocolLineShift
+#print axioms nativeQuestionCoinCount_polytime
+#print axioms nativeQuestionCoinCount_bound
+#print axioms nativePrivateQuestionTape_ppt
+#print axioms nativeRandomQuestions_ppt
+#print axioms nativeRandomQuestions_public_projection
+#print axioms nativeUniformList_eq_seed
+#print axioms nativeRandomQuestionState_exact
+#print axioms nativeRandomQuestions_exact
+#print axioms nativeFairCoinProtocol_exact
+#print axioms nativeAnswerRejection_exact
+#print axioms native_answer_reduction_soundness
+#print axioms nativeBoolPacket_toBinary
+#print axioms native_answer_reduction_completeness
+#print axioms native_answer_reduction_rank
