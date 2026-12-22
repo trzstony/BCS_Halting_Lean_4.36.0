@@ -1,0 +1,5 @@
+'HaltingLCS.NativeFreshRegister.localOldPath_eq_dep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.refined_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.instrumentWinAbove_to_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

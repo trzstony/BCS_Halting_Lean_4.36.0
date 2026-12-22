@@ -1,0 +1,6 @@
+'HaltingLCS.NativeStandaloneCodeWireStability.defect_expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeWireStability.stability_on_wire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

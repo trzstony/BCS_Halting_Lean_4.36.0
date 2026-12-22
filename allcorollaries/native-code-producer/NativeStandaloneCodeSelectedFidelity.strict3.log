@@ -1,0 +1,24 @@
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_designated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.emitted_expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_mass_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.additive_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

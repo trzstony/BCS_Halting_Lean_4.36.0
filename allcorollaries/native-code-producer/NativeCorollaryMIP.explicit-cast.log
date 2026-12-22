@@ -1,0 +1,6 @@
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lower_gap_protocol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRoundConstantGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

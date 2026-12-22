@@ -1,0 +1,3 @@
+'HaltingLCS.NativeGridFeasibility.LiteralWire.listed_wire_re_complete_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

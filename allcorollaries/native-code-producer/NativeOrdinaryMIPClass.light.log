@@ -1,0 +1,3 @@
+'HaltingLCS.NativeAdaptiveTranscript.ordinaryMIPStar_subset_RE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

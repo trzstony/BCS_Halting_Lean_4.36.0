@@ -1,0 +1,13 @@
+import NativeStandaloneCVYRecovery
+import NativeStandaloneCVYPerfect
+import NativeStandaloneCVYResources
+import NativeStandaloneCVYCounts
+
+#print axioms HaltingLCS.NativeStandaloneCVY.compile_polytime
+#print axioms HaltingLCS.NativeStandaloneCVY.designated_get
+#print axioms HaltingLCS.NativeStandaloneCVY.emitted_recovery
+#print axioms HaltingLCS.NativeStandaloneCVY.emitted_perfect
+#print axioms HaltingLCS.NativeStandaloneCVY.numericBit_at
+#print axioms HaltingLCS.NativeStandaloneCVY.tests_polynomial
+#print axioms HaltingLCS.NativeStandaloneCVY.catalogue_lengths
+#print axioms HaltingLCS.NativeStandaloneCVY.dimensions_logarithmic

@@ -1,0 +1,2 @@
+'HaltingLCS.NativeAdaptiveTranscript.mipStar_eq_RE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_mipStar_eq_RE' depends on axioms: [propext, Classical.choice, Quot.sound]

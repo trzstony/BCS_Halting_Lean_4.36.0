@@ -1,0 +1,4 @@
+CVY resources: widths
+'HaltingLCS.NativeStandaloneCVY.logs_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.catalogue_lengths' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.dimensions_logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]

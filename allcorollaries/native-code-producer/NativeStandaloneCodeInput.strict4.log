@@ -1,0 +1,2 @@
+'HaltingLCS.NativeStandaloneCodeInput.selectedModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeInput.stability_for_original' depends on axioms: [propext, Classical.choice, Quot.sound]

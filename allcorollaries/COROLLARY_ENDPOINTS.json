@@ -1,0 +1,450 @@
+{
+  "lake_manifest_sha256": "b0df67ee404977ed75c3d7b36f666f28bc39b79cbbf1ce22cea16c07ce2f690c",
+  "claims": {
+    "theorem": {
+      "module": "NativeHaltingLCSVerified",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.theorem_1_1"
+    },
+    "weighted": {
+      "module": "NativeHaltingLCSVerified",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_verified"
+    },
+    "unamplified": {
+      "module": "NativeCorollaryAlgorithm",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm"
+    },
+    "re_complete": {
+      "module": "NativeBitWireREComplete",
+      "theorem": "HaltingLCS.NativeGridFeasibility.LiteralWire.binary_wire_re_complete_poly"
+    },
+    "mip_re": {
+      "module": "NativeMIPProofRouteAudit",
+      "theorem": "HaltingLCS.NativeAdaptiveTranscript.mipStar_eq_RE"
+    },
+    "shared_state": {
+      "module": "NativeGridSharedStateCorollary",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.verified_shared_state_size_corollary"
+    },
+    "group_presentation": {
+      "module": "NativeGroupPromiseBits",
+      "theorem": "HaltingLCS.NativeGroupPromiseCode.marked_group_re_complete_bits"
+    },
+    "nonhyperlinear": {
+      "module": "NativeHaltingLCSNonhyperlinear",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.nonhyperlinear_corollary"
+    },
+    "machine_encoding": {
+      "module": "NativeExplicitTableHalting",
+      "theorem": "HaltingLCS.NativeExplicitTableHalting.theorem_for_explicit_tables"
+    },
+    "weighted_machine_encoding": {
+      "module": "NativeExplicitTablePresentation",
+      "theorem": "HaltingLCS.NativeExplicitTablePresentation.weighted_presentation_for_explicit_tables"
+    },
+    "explicit_group_machine_encoding": {
+      "module": "NativeGroupPromiseTables",
+      "theorem": "HaltingLCS.NativeGroupPromiseCode.marked_group_for_explicit_tables"
+    },
+    "nonhyperlinear_no_embedding": {
+      "module": "NativeHaltingLCSNonhyperlinear",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.not_hyperlinear_of_mark"
+    },
+    "runtime": {
+      "module": "NativeHaltingLCSVerified",
+      "theorem": "HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence"
+    },
+    "prop_binary": {
+      "module": "NativeBinaryComparisonProposition",
+      "theorem": "HaltingLCS.NativeBinaryComparison.binary_comparison"
+    },
+    "re_numerical_list": {
+      "module": "NativeListedRECompleteness",
+      "theorem": "HaltingLCS.NativeGridFeasibility.LiteralWire.listed_three_variable_promise_re_complete"
+    },
+    "prop_weighted_compile": {
+      "module": "NativeWeightedConversionVerified",
+      "theorem": "HaltingLCS.NativeWeightedConversion.weighted_conversion"
+    },
+    "short_protocol": {
+      "module": "NativeCorollaryShortProtocol",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.Packed.cor_mip_short_protocol"
+    },
+    "fixed_gap_repetition": {
+      "module": "NativeCorollaryFairRepetition",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_repeated_half"
+    },
+    "adaptive_physical_re": {
+      "module": "NativeAdaptivePhysicalRE",
+      "theorem": "HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_re"
+    },
+    "adaptive_instrument_simulator": {
+      "module": "NativeFreshRegisterAcceptedScore",
+      "theorem": "HaltingLCS.NativeFreshRegister.simulate_accepted_score"
+    },
+    "cvy_native_runtime": {
+      "module": "NativeStandaloneCVY",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.compile_polytime"
+    },
+    "cvy_bit_catalogue": {
+      "module": "NativeStandaloneCVY",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.designated_get"
+    },
+    "cvy_exact_law": {
+      "module": "NativeStandaloneCVY",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.exactLaw"
+    },
+    "cvy_recovery": {
+      "module": "NativeStandaloneCVYRecovery",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.emitted_recovery"
+    },
+    "cvy_perfect": {
+      "module": "NativeStandaloneCVYPerfect",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.emitted_perfect"
+    },
+    "cvy_test_count": {
+      "module": "NativeStandaloneCVYCounts",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.tests_polynomial"
+    },
+    "cvy_dimensions": {
+      "module": "NativeStandaloneCVYResources",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.dimensions_logarithmic"
+    },
+    "cvy_catalogue_lengths": {
+      "module": "NativeStandaloneCVYResources",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.catalogue_lengths"
+    },
+    "cvy_bits_bit_answer": {
+      "module": "NativeStandaloneCVYPerfect",
+      "theorem": "HaltingLCS.NativeStandaloneCVY.numericBit_at"
+    },
+    "instrument_heterogeneous": {
+      "module": "NativeFreshRegisterHeterogeneous",
+      "theorem": "HaltingLCS.NativeFreshRegister.instrumentWinAbove_to_physical"
+    },
+    "instrument_equivalence": {
+      "module": "NativeAdaptiveInstrumentEquivalence",
+      "theorem": "HaltingLCS.NativeFreshRegister.instrumentWinAbove_iff_physical"
+    },
+    "ordinary_mip_upper": {
+      "module": "NativeOrdinaryMIPClass",
+      "theorem": "HaltingLCS.NativeAdaptiveTranscript.ordinaryMIPStar_subset_RE"
+    },
+    "adaptive_verifier_poly": {
+      "module": "NativeMIPAdaptivePolynomial",
+      "theorem": "HaltingLCS.NativeAdaptiveTranscript.ofOneRound_polynomial"
+    },
+    "adaptive_paths": {
+      "module": "NativeMIPAdaptiveScore",
+      "theorem": "HaltingLCS.NativeAdaptiveTranscript.oneRound_path_sum"
+    },
+    "unamplified_explicit_tables": {
+      "module": "NativeCorollaryAlgorithmTables",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm_explicit_tables"
+    },
+    "short_verifier_poly": {
+      "module": "NativeCorollaryMIPLowerVerifier",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier_logarithmic"
+    },
+    "short_answer_accept_poly": {
+      "module": "NativeCorollaryVerifierAnswers",
+      "theorem": "HaltingLCS.NativeCorollaryVerifierCode.numericAccept_polytime"
+    },
+    "short_answer_exact": {
+      "module": "NativeCorollaryVerifierExact",
+      "theorem": "HaltingLCS.NativeCorollaryVerifierCode.accept_exact"
+    },
+    "alice_two_bits": {
+      "module": "NativeCorollaryAnswerEquiv",
+      "theorem": "HaltingLCS.NativeCorollaryVerifierCode.decodeAlice_encodeAlice"
+    },
+    "bob_one_bit": {
+      "module": "NativeCorollaryAnswerEquiv",
+      "theorem": "HaltingLCS.NativeCorollaryVerifierCode.decodeBob_encodeBob"
+    },
+    "code_polytime": {
+      "module": "NativeStandaloneCodeEmitter",
+      "theorem": "HaltingLCS.NativeStandaloneCodeEmitter.compile_polytime"
+    },
+    "code_group": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.additive_group"
+    },
+    "code_generator_injective": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator_injective"
+    },
+    "code_designated": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_designated"
+    },
+    "code_label": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_label"
+    },
+    "code_wire_mean": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.emitted_expectation"
+    },
+    "code_wire_mass": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_mass_normalized"
+    },
+    "code_wire_length": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_length"
+    },
+    "code_wire_positive": {
+      "module": "NativeStandaloneCodeSelectedFidelity",
+      "theorem": "HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_positive"
+    },
+    "code_original_weight": {
+      "module": "NativeStandaloneCodeInput",
+      "theorem": "HaltingLCS.NativeStandaloneCodeInput.stability_for_original"
+    },
+    "decision_legal_value": {
+      "module": "NativeNumericLegalGame",
+      "theorem": "HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_legal_value_eq"
+    },
+    "decision_legal_perfect": {
+      "module": "NativeNumericLegalGame",
+      "theorem": "HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_perfect_iff_legal"
+    },
+    "code_ambient_dimension": {
+      "module": "NativeStandaloneCodeInput",
+      "theorem": "HaltingLCS.NativeStandaloneCodeInput.ambient_exact"
+    },
+    "code_original_label": {
+      "module": "NativeStandaloneCodeInput",
+      "theorem": "HaltingLCS.NativeStandaloneCodeInput.label_exact"
+    },
+    "trace_decoder": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSTracialLine",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSTracialLine.polynomial_decoder"
+    },
+    "trace_vector": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector.predictable_vector_parameterized"
+    },
+    "extend_words": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.word_split_independence"
+    },
+    "extend_stage": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendStage",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendStage.promote"
+    },
+    "extend_commute": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendAlgebra",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.poly_commute"
+    },
+    "extend_product": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendAlgebra",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.poly_product"
+    },
+    "extend_first": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.agrees_first"
+    },
+    "extend_beta": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.agrees_beta"
+    },
+    "extend_equivariance": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.equivariant"
+    },
+    "extend_coordinates": {
+      "module": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.exists_coordinates"
+    },
+    "weighted_partition": {
+      "module": "Papers.LowTotalDegree.BCSHalting.WeightedPartitionManuscriptFinal",
+      "theorem": "Papers.LowTotalDegree.BCSHalting.WeightedInvariant.weighted_expanding_partition"
+    },
+    "uniform_corner": {
+      "module": "CornerDetectingComparison",
+      "theorem": "HaltingLCS.DetectingSupport.corner_uniformity"
+    },
+    "uniform_relator": {
+      "module": "CornerDetectingUnary",
+      "theorem": "HaltingLCS.DetectingSupport.relator_uniformity"
+    },
+    "uniform_relabel": {
+      "module": "CornerDetectingUnary",
+      "theorem": "HaltingLCS.DetectingSupport.relabel_uniformity"
+    },
+    "uniform_commutation": {
+      "module": "CornerDetectingComparison",
+      "theorem": "HaltingLCS.DetectingSupport.commutation_two_variables"
+    },
+    "uniform_compatible_multiplication": {
+      "module": "CornerDetectingAssembly",
+      "theorem": "HaltingLCS.DetectingSupport.compatible_and_multiplication"
+    },
+    "root_gap": {
+      "module": "RootUniformGap",
+      "theorem": "HaltingLCS.SpectralRoots.RootUniformGap.steinberg_uniform_gap_complex"
+    },
+    "root_angle": {
+      "module": "ComplexBinarySpanAngle",
+      "theorem": "HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.arbitrary_projection_angle_complex"
+    },
+    "section8_separation": {
+      "module": "Section8Correction",
+      "theorem": "HaltingLCS.SpectralRoots.Section8Correction.separated"
+    },
+    "section8_correction": {
+      "module": "Section8Correction",
+      "theorem": "HaltingLCS.SpectralRoots.Section8Correction.correct_to_code"
+    },
+    "code_bit_length": {
+      "module": "NativeStandaloneCodeResources",
+      "theorem": "HaltingLCS.NativeStandaloneCodeResources.bit_length_polynomial"
+    },
+    "code_count": {
+      "module": "NativeStandaloneCodeResources",
+      "theorem": "HaltingLCS.NativeStandaloneCodeResources.relator_count_polynomial"
+    },
+    "code_name_count": {
+      "module": "NativeStandaloneCodeResources",
+      "theorem": "HaltingLCS.NativeStandaloneCodeResources.original_name_count_polynomial"
+    },
+    "one_round_value_iff": {
+      "module": "NativeOneRoundAdaptiveValue",
+      "theorem": "HaltingLCS.NativeAdaptiveTranscript.oneRound_value_iff_physical"
+    },
+    "one_round_seed_score": {
+      "module": "NativeOneRoundFairSum",
+      "theorem": "HaltingLCS.NativeMIPFairGame.fair_score_sum"
+    },
+    "one_round_concrete_match": {
+      "module": "NativeCorollaryMIPRepeatedBaseMatch",
+      "theorem": "HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.concreteMatch"
+    },
+    "one_round_wire_match": {
+      "module": "NativeCorollaryMIPWireMatch",
+      "theorem": "HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.matchOfWire"
+    },
+    "code_pmf_exact": {
+      "module": "NativeStandaloneCodeOperational",
+      "theorem": "HaltingLCS.NativeStandaloneCodeOperational.wireLaw_exact"
+    },
+    "code_full_support": {
+      "module": "NativeStandaloneCodeOperational",
+      "theorem": "HaltingLCS.NativeStandaloneCodeOperational.wireLaw_full"
+    },
+    "code_rational_law": {
+      "module": "NativeStandaloneCodeOperational",
+      "theorem": "HaltingLCS.NativeStandaloneCodeOperational.wireLaw_rational"
+    },
+    "code_honest_homomorphism": {
+      "module": "NativeStandaloneCodeOperational",
+      "theorem": "HaltingLCS.NativeStandaloneCodeOperational.compiled_word_honest"
+    },
+    "one_round_mip_re": {
+      "module": "NativeHaltingLCSMIPComplete",
+      "theorem": "HaltingLCS.NativeAdaptiveTranscript.oneRound_mipStar_eq_RE"
+    },
+    "code_raw_wire_stability": {
+      "module": "NativeStandaloneCodeWireStability",
+      "theorem": "HaltingLCS.NativeStandaloneCodeWireStability.stability_on_wire"
+    },
+    "mip_fixed_gap_lower": {
+      "module": "NativeCorollaryMIPFixedGap",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRound"
+    },
+    "mip_unrepeated_constant_gap": {
+      "module": "NativeCorollaryMIP",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRoundConstantGap"
+    },
+    "mip_unrepeated_lower_protocol": {
+      "module": "NativeCorollaryMIP",
+      "theorem": "HaltingLCS.NativeHaltingLCSSpecification.Packed.lower_gap_protocol"
+    }
+  },
+  "extra_files": [
+    "native-code-producer/replay_nonhyperlinear.sh",
+    "native-code-producer/NONHYPERLINEAR_REPLAY.log",
+    "native-code-producer/NonhyperlinearContinuation.md",
+    "native-code-producer/prepare_nonhyperlinear_mathlib.py",
+    "native-code-producer/prepare_nonhyperlinear_cslib.py",
+    "native-code-producer/prepare_nonhyperlinear_papers.py",
+    "native-code-producer/AuditNativeGridNumeric.lean",
+    "native-code-producer/replay_grid_numeric.sh",
+    "native-code-producer/GRID_NUMERIC_REPLAY.log",
+    "native-code-producer/NativeGridNumericVerification.md",
+    "native-code-producer/audit_explicit_table_bridges.sh",
+    "native-code-producer/NativeTableBridgeAudit.log",
+    "native-code-producer/NativeExplicitTableHalting.latest.log",
+    "native-code-producer/NativeExplicitTablePresentation.latest.log",
+    "native-code-producer/NativeGridSharedStateCorollary.strict-final.log",
+    "native-code-producer/GROUP_PROMISE_CONTINUATION.md",
+    "native-code-producer/GROUP_PROMISE_SOURCE_SHA256SUMS",
+    "native-code-producer/NativeGroupPromiseBits.direct.log",
+    "native-code-producer/NativeGroupPromiseTables.direct.log",
+    "native-code-producer/build-decision-port-narrow.sh",
+    "native-code-producer/BINARY_COMPARISON_CONTINUATION.md",
+    "native-code-producer/replay_binary_comparison.sh",
+    "native-code-producer/NativeBinaryComparisonProposition.final.log",
+    "native-code-producer/NativeBitWireREComplete.strict2.log",
+    "native-code-producer/NativeListedRECompleteness2.log",
+    "native-code-producer/NativeWireREComplete.log",
+    "native-code-producer/NativeCorollaryShortProtocol.opaque.log",
+    "native-code-producer/NativeCorollaryFairRepetition.strict.log",
+    "native-code-producer/NativeAdaptivePhysicalRE.light3.log",
+    "native-code-producer/NativeFreshRegisterAcceptedScore.v7.log",
+    "native-code-producer/replay_weighted_conversion.sh",
+    "native-code-producer/NativeWeightedConversionVerified.v2.log",
+    "native-code-producer/STANDALONE_CVY_CONTINUATION.md",
+    "native-code-producer/replay_standalone_cvy.sh",
+    "native-code-producer/NativeStandaloneCVY.fourth.log",
+    "native-code-producer/NativeStandaloneCVYRecovery.third.log",
+    "native-code-producer/NativeStandaloneCVYPerfect.fifth.log",
+    "native-code-producer/NativeStandaloneCVYCounts.first.log",
+    "native-code-producer/NativeStandaloneCVYResources.final.log",
+    "native-code-producer/AuditNativeStandaloneCVY.lean",
+    "native-code-producer/STANDALONE_CVY_ENDPOINT_AUDIT.log",
+    "native-code-producer/NativeFreshRegisterHeterogeneous.v17.log",
+    "native-code-producer/NativeAdaptiveInstrumentEquivalence.light.log",
+    "native-code-producer/NativeOrdinaryMIPClass.light.log",
+    "native-code-producer/NativeMIPAdaptivePolynomial.light.log",
+    "native-code-producer/NativeMIPAdaptiveScore.light2.log",
+    "native-code-producer/NativeSequentialRankOne.light4.log",
+    "native-code-producer/NativeCorollaryAlgorithmTables.v4.log",
+    "native-code-producer/NativeOneRoundFairBorn.light.log",
+    "native-code-producer/NativeOneRoundFairValueCore.light.log",
+    "native-code-producer/NativeOneRoundPhysicalScore.direct6.log",
+    "native-code-producer/NativeOneRoundFairReverseBorn.direct.log",
+    "native-code-producer/NativeCorollaryMIPLowerVerifier.split.log",
+    "native-code-producer/NativeCorollaryAnswerEquiv.strict.log",
+    "native-code-producer/NativeCorollaryVerifierExact.zeta.log",
+    "native-code-producer/NativeStandaloneCodeEmitter.strict-wrapper.log",
+    "native-code-producer/NativeStandaloneCodeSelectedFidelity.strict3.log",
+    "native-code-producer/NativeStandaloneCodeInput.strict4.log",
+    "native-code-producer/NativeStandaloneCodeLaw.strict5.log",
+    "native-code-producer/NativeNumericLegalGame.log",
+    "native-code-producer/NativeStandaloneCodeResources.strict3.log",
+    "native-code-producer/NativeCorollaryMIPWireWeightBridge.v1.log",
+    "native-code-producer/NativeCorollaryMIPWireMatch.bridge.log",
+    "native-code-producer/NativeOneRoundFairThreshold.direct.log",
+    "MANUSCRIPT_LABEL_AUDIT.md",
+    "COROLLARY_CORRESPONDENCE.md",
+    "COROLLARY_REPLAY_PARALLEL.md",
+    "seed_corollary_checkpoints.py",
+    "audit_corollary_checkpoints_batched.py",
+    "native-code-producer/NativeOneRoundFairSum.final.direct.log",
+    "native-code-producer/NativeOneRoundFairValueForward.final.direct.log",
+    "native-code-producer/NativeOneRoundFairReverse.direct.log",
+    "native-code-producer/NativeOneRoundAdaptiveValue.direct.log",
+    "native-code-producer/NativeCorollaryMIPRepeatedBaseMatch.bridge.log",
+    "native-code-producer/MIP_FIXED_REPETITION_CONTINUATION.md",
+    "native-code-producer/NativeStandaloneCodeOperational.strict4.log",
+    "native-code-producer/NativeHaltingLCSMIPComplete.strict3.log",
+    "native-code-producer/NativeCorollaryMIPFixedGap.typed.log",
+    "native-code-producer/NativeStandaloneCodeWireStability.strict.log",
+    "audit_mip_proof_route.py",
+    "MIP_PROOF_ROUTE_SOURCE_AUDIT.log",
+    "native-code-producer/MIP_PROOF_ROUTE_KERNEL_AUDIT.log",
+    "native-code-producer/NativeCorollaryMIP.explicit-cast.log"
+  ]
+}

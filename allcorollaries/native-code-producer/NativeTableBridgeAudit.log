@@ -1,0 +1,5 @@
+'HaltingLCS.NativeExplicitTableHalting.rawTable_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeExplicitTableHalting.rawTable_halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeExplicitTableHalting.theorem_for_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,28 @@
+Replay NativeGridEnumeration
+Replay NativeGridProgram
+Replay NativeGridEffective
+'HaltingLCS.NativeGridFeasibility.fails_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.infeasible_iff_compiled_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replay NativeGridPostfix
+Replay NativeGridRightPostfix
+Replay NativeGridComplexPostfix
+Replay NativeGridNumericResidual
+Replay NativeGridNumericFactors
+Replay NativeGridNumericGameDefs
+Replay NativeGridBoardIndex
+Replay NativeGridNumericCorrespondence
+Replay NativeGridNumericGame
+Replay NativeGridLiteralProgram
+'HaltingLCS.NativeGridFeasibility.LiteralWire.emittedFails_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.numeric_residual_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.numericResidual_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.emittedProgram_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.emittedFails_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

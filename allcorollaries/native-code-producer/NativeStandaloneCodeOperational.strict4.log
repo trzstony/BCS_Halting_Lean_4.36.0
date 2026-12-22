@@ -1,0 +1,6 @@
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeOperational.compiled_word_honest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

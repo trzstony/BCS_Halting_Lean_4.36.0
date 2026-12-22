@@ -1,0 +1,1221 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+COROLLARY_INPUT_CONFIG_SHA256 0608b0931a9b26a6fd443c1a8aba9ab551d2eaa4cdd81af77c165eec69fb3a7d
+COROLLARY_SOURCE_CLOSURE_SHA256 b5a63c740520b6d618541ae9992d45b1ed09590e53e0a359c43b20e7cb50b818
+COROLLARY_LAKE_MANIFEST_SHA256 b0df67ee404977ed75c3d7b36f666f28bc39b79cbbf1ce22cea16c07ce2f690c
+Audit imports: Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits, Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendStage, Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendAlgebra
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.word_split_independence.{u_1, u_2, u_3} {G : Type u_1}
+  {I : Type u_2} [Group G] {S : Type u_3} (K : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Geometry I)
+  (T : I → I → List S → G) (u : List S) (hu : 3 ≤ u.length)
+  (H : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.LawsBelow K T u.length) {i j k l : I}
+  (hil : K.Allowed i l) {p q : ℕ} (hp : 0 < p) (hpn : p < u.length) (hq : 0 < q) (hqn : q < u.length) (hj : K.Via i l j)
+  (hk : K.Via i l k) :
+  Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.splitValue T i l u p j =
+    Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.splitValue T i l u q k
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.word_split_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendStage.promote.{u_1, u_2, u_3} {G : Type u_1} {I : Type u_2}
+  {S : Type u_3} [Group G] (K : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Geometry I)
+  (T : I → I → List S → G) (n : ℕ) (hn : 2 ≤ n)
+  (hprev : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.LawsBelow K T n)
+  (hpos : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendStage.Positive K T n) :
+  Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.LawsBelow K T (n + 1)
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendStage.promote' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.poly_commute.{u_1, u_2, u_3, u_4} {G : Type u_1}
+  {I : Type u_2} {E : Type u_3} {S : Type u_4} [Group G]
+  {K : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Geometry I}
+  (D : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base K E S G) {i j k l : I} (hij : K.Allowed i j)
+  (hkl : K.Allowed k l) (hc : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Compatible i j k l)
+  (u v : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.BinaryAlgebra S) :
+  Commute (Additive.toMul ((D.poly hij) u)) (Additive.toMul ((D.poly hkl) v))
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.poly_commute' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.poly_product.{u_1, u_2, u_3, u_4} {G : Type u_1}
+  {I : Type u_2} {E : Type u_3} {S : Type u_4} [Group G]
+  {K : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Geometry I}
+  (D : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base K E S G) {i j k : I} (hij : K.Allowed i j)
+  (hjk : K.Allowed j k) (hik : i ≠ k)
+  (u v : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.BinaryAlgebra S) :
+  ⁅Additive.toMul ((D.poly hij) u), Additive.toMul ((D.poly hjk) v)⁆ = Additive.toMul ((D.poly ⋯) (u * v))
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.poly_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput, Papers.LowTotalDegree.BCSHalting.HaltingLCSTracialLine, CornerDetectingComparison
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.agrees_first.{u_1, u_2, u_3, u_4} {I : Type u_1}
+  {S : Type u_2} {E : Type u_3} {G : Type u_4} [Group G] [AddCommGroup E] [Module (ZMod 2) E]
+  {K : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Geometry I}
+  (P : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input K S E G) {i j : I} (hij : K.Allowed i j)
+  (a : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Coordinates S) :
+  Additive.toMul ((P.toBase.poly hij) (Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.first a)) =
+    Additive.toMul ((P.X i j) (P.includeD a))
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.agrees_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.agrees_beta.{u_1, u_2, u_3, u_4} {I : Type u_1}
+  {S : Type u_2} {E : Type u_3} {G : Type u_4} [Group G] [AddCommGroup E] [Module (ZMod 2) E]
+  {K : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Geometry I}
+  (P : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input K S E G) {i k : I} (hik : K.Allowed i k)
+  (a b : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Coordinates S) :
+  Additive.toMul
+      ((P.toBase.poly hik)
+        (Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.first a *
+          Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.first b)) =
+    Additive.toMul ((P.X i k) (P.beta a b))
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.agrees_beta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.equivariant.{u_1, u_2, u_3, u_4} {I : Type u_1}
+  {S : Type u_2} {E : Type u_3} {G : Type u_4} [Group G] [AddCommGroup E] [Module (ZMod 2) E]
+  {K : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendSplits.Geometry I}
+  (P : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input K S E G) (phi : G →* G) (sigma : I → I)
+  (hsigma : ∀ (i j : I), K.Allowed i j → K.Allowed (sigma i) (sigma j))
+  (hinput :
+    ∀ (i j : I) (a : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Coordinates S),
+      K.Allowed i j →
+        phi (Additive.toMul ((P.X i j) (P.includeD a))) = Additive.toMul ((P.X (sigma i) (sigma j)) (P.includeD a)))
+  {i j : I} (hij : K.Allowed i j) (u : Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendWords.Base.BinaryAlgebra S) :
+  phi (Additive.toMul ((P.toBase.poly hij) u)) = Additive.toMul ((P.toBase.poly ⋯) u)
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.Input.equivariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.exists_coordinates.{u} {D : Type u} [AddCommGroup D]
+  [Module (ZMod 2) D] (unit : D) (hu : unit ≠ 0) :
+  ∃ S coords, coords (Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.basisDigit none) = unit
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSExtendInput.exists_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Papers.LowTotalDegree.BCSHalting.HaltingLCSTracialLine.polynomial_decoder {F D : Type} [Field F] [Fintype F]
+  [DecidableEq F] [Fintype D] [DecidableEq D] {m d : ℕ} {U : Type} [Fintype U] [Nonempty D] (hm : 0 < m)
+  (hq : 3200 * (d + 1) ≤ Fintype.card F ∨ 8 * (m + 1) * (d + 1) ^ 2 ≤ Fintype.card F)
+  (A : Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.Line F m → Cslib.Quantum.POVM U D)
+  (p : Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.Line F m → U → Polynomial F)
+  (B : (Fin m → F) → Cslib.Quantum.POVM F D)
+  (hp : ∀ (l : Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.Line F m) (u : U), (p l u).natDegree ≤ d) :
+  have K :=
+    6 *
+      Papers.LowTotalDegree.BCSHalting.sharpBlockConstant
+        ↑Papers.LowTotalDegree.BCSHalting.HaltingLCSTracialLine.exceptionalIncidences;
+  have δ :=
+    Papers.LowTotalDegree.BCSHalting.CVY.bitParamLineLoss (Papers.LowTotalDegree.BCSHalting.CVYBase.maxDensity D) A p B;
+  ∃ Q,
+    Papers.LowTotalDegree.EndToEnd.IsProjPOVM Q ∧
+      Papers.LowTotalDegree.EndToEnd.IsProjPOVM (Papers.LowTotalDegree.StrategyMatrix.transposePOVM Q) ∧
+        (∀ w ∉ Papers.LowTotalDegree.EndToEnd.code F m d, Q.effect w = 0) ∧
+          (∀ (w : (Fin m → F) → F), (Papers.LowTotalDegree.BCSHalting.CVY.cvyWordPolynomial d w).totalDegree ≤ d) ∧
+            (Papers.LowTotalDegree.MixedBlock.prob (Papers.LowTotalDegree.BCSHalting.CVYBase.maxDensity D)
+                  (Papers.LowTotalDegree.StrategyMatrix.transposePOVM Q) Q fun w w' =>
+                  Papers.LowTotalDegree.BCSHalting.CVY.cvyWordPolynomial d w ≠
+                    Papers.LowTotalDegree.BCSHalting.CVY.cvyWordPolynomial d w') =
+                0 ∧
+              (Finset.univ.expect fun x =>
+                    Papers.LowTotalDegree.MixedBlock.prob (Papers.LowTotalDegree.BCSHalting.CVYBase.maxDensity D)
+                      (Papers.LowTotalDegree.StrategyMatrix.transposePOVM Q) (B x) fun w a =>
+                      (MvPolynomial.eval x) (Papers.LowTotalDegree.BCSHalting.CVY.cvyWordPolynomial d w) ≠ a) ≤
+                  K * δ ∧
+                Papers.LowTotalDegree.BCSHalting.HaltingLCSTracialLine.paramPointError A p Q ≤ K * δ ∧
+                  (Finset.univ.expect fun l =>
+                      Papers.LowTotalDegree.MixedBlock.prob (Papers.LowTotalDegree.BCSHalting.CVYBase.maxDensity D)
+                        (A l) Q fun u w =>
+                        p l u ≠
+                          Papers.LowTotalDegree.restrictLine
+                            (Papers.LowTotalDegree.BCSHalting.CVY.cvyWordPolynomial d w)
+                            (Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.base l)
+                            (Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.direction l)) ≤
+                    K * δ
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSTracialLine.polynomial_decoder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.DetectingSupport.corner_uniformity.{u_1, u_2} {n : Type} {V : Type u_1} {Ω : Type u_2} [Fintype n]
+  [DecidableEq n] [Fintype V] [AddCommGroup V] [Module (ZMod 2) V] [Fintype Ω] [Nonempty Ω] {d : ℕ}
+  (basis : Module.Basis (Fin d) (ZMod 2) V) (s : Ω → V) (p : ℝ) (hp : 0 < p)
+  (hdet : HaltingLCS.DetectingSupport.Detecting p s) (e : Matrix n n ℂ) (he : e ≠ 0)
+  (S T : V → ↥(Papers.LowTotalDegree.BCSHalting.BaseRestrictionGap.U n)) (α β : ℝ)
+  (hB : ∀ (a : V), Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.boundary e ‖e‖ (T a) ≤ α)
+  (hS :
+    ∀ (x a : V),
+      Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(S (x + a)) - ↑(S x * S a)) ‖e‖ ≤ β)
+  (hT :
+    ∀ (x a : V),
+      Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(T (x + a)) - ↑(T x * T a)) ‖e‖ ≤ β)
+  (a : V) :
+  Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(S a) - ↑(T a)) ‖e‖ ^ 2 ≤
+    (p⁻¹ *
+        Finset.univ.expect fun z =>
+          Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(S (s z)) - ↑(T (s z))) ‖e‖ ^ 2) +
+      (1 + p⁻¹) * (4 * (2 * β + 10 * α))
+'HaltingLCS.DetectingSupport.corner_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.DetectingSupport.commutation_two_variables.{u_1, u_2} {n : Type} {V : Type u_1} {Ω : Type u_2} [Fintype n]
+  [DecidableEq n] [Fintype V] [AddCommGroup V] [Module (ZMod 2) V] [Fintype Ω] [Nonempty Ω] {d : ℕ}
+  (basis : Module.Basis (Fin d) (ZMod 2) V) (s : Ω → V) (p : ℝ) (hp : 0 < p)
+  (hdet : HaltingLCS.DetectingSupport.Detecting p s) (e : Matrix n n ℂ) (he : e ≠ 0)
+  (X Y : V → ↥(Papers.LowTotalDegree.BCSHalting.BaseRestrictionGap.U n)) (α β : ℝ)
+  (hX : ∀ (a : V), Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.boundary e ‖e‖ (X a) ≤ α)
+  (hY : ∀ (a : V), Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.boundary e ‖e‖ (Y a) ≤ α)
+  (hXm :
+    ∀ (x a : V),
+      Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(X (x + a)) - ↑(X x * X a)) ‖e‖ ≤ β)
+  (hYm :
+    ∀ (x a : V),
+      Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(Y (x + a)) - ↑(Y x * Y a)) ‖e‖ ≤ β)
+  (a b : V) :
+  Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(X a * Y b) - ↑(Y b * X a)) ‖e‖ ^ 2 ≤
+    (p⁻¹ ^ 2 *
+        Finset.univ.expect fun z =>
+          Finset.univ.expect fun w =>
+            Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e
+                (↑(X (s z) * Y (s w)) - ↑(Y (s w) * X (s z))) ‖e‖ ^
+              2) +
+      (1 + p⁻¹) ^ 2 * (8 * β + 64 * α)
+'HaltingLCS.DetectingSupport.commutation_two_variables' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: CornerDetectingUnary, CornerDetectingAssembly, RootUniformGap
+HaltingLCS.DetectingSupport.relator_uniformity.{u_1, u_2} {n : Type} {V : Type u_1} {Ω : Type u_2} [Fintype n]
+  [DecidableEq n] [Fintype V] [AddCommGroup V] [Module (ZMod 2) V] [Fintype Ω] [Nonempty Ω] {d : ℕ}
+  (basis : Module.Basis (Fin d) (ZMod 2) V) (s : Ω → V) (p : ℝ) (hp : 0 < p)
+  (hdet : HaltingLCS.DetectingSupport.Detecting p s) (e : Matrix n n ℂ) (he : e ≠ 0)
+  (X : V → ↥(Papers.LowTotalDegree.BCSHalting.BaseRestrictionGap.U n)) (hm : ∀ (x a : V), X (x + a) = X x * X a)
+  (a : V) :
+  Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(X a) - 1) ‖e‖ ^ 2 ≤
+    p⁻¹ *
+      Finset.univ.expect fun z =>
+        Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(X (s z)) - 1) ‖e‖ ^ 2
+'HaltingLCS.DetectingSupport.relator_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.DetectingSupport.relabel_uniformity.{u_1, u_2} {n : Type} {V : Type u_1} {Ω : Type u_2} [Fintype n]
+  [DecidableEq n] [Fintype V] [AddCommGroup V] [Module (ZMod 2) V] [Fintype Ω] [Nonempty Ω] {d : ℕ}
+  (basis : Module.Basis (Fin d) (ZMod 2) V) (s : Ω → V) (p : ℝ) (hp : 0 < p)
+  (hdet : HaltingLCS.DetectingSupport.Detecting p s) (e : Matrix n n ℂ) (he : e ≠ 0)
+  (C : ↥(Papers.LowTotalDegree.BCSHalting.BaseRestrictionGap.U n))
+  (X Y : V → ↥(Papers.LowTotalDegree.BCSHalting.BaseRestrictionGap.U n)) (α : ℝ)
+  (hX : ∀ (x a : V), X (x + a) = X x * X a) (hY : ∀ (x a : V), Y (x + a) = Y x * Y a)
+  (hB : ∀ (a : V), Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.boundary e ‖e‖ (Y a) ≤ α) (a : V) :
+  Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(C * X a * C⁻¹) - ↑(Y a)) ‖e‖ ^ 2 ≤
+    (p⁻¹ *
+        Finset.univ.expect fun z =>
+          Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.atCorner e (↑(C * X (s z) * C⁻¹) - ↑(Y (s z))) ‖e‖ ^
+            2) +
+      (1 + p⁻¹) * (40 * α)
+'HaltingLCS.DetectingSupport.relabel_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.DetectingSupport.compatible_and_multiplication.{u_1, u_2, u_3, u_4} {n : Type} [Fintype n] [DecidableEq n]
+  {D : Type u_1} {E : Type u_2} {Ω : Type u_3} {Ξ : Type u_4} [Fintype D] [AddCommGroup D] [Module (ZMod 2) D]
+  [Fintype E] [AddCommGroup E] [Module (ZMod 2) E] [Fintype Ω] [Nonempty Ω] [Fintype Ξ] [Nonempty Ξ] {d₁ d₂ : ℕ}
+  (b₁ : Module.Basis (Fin d₁) (ZMod 2) D) (b₂ : Module.Basis (Fin d₂) (ZMod 2) E) (s : Ω → D) (t : Ξ → E)
+  (hs : HaltingLCS.DetectingSupport.Detecting (1 / 4) s) (ht : HaltingLCS.DetectingSupport.Detecting (1 / 16) t)
+  (i : D →ₗ[ZMod 2] E) (m : D →ₗ[ZMod 2] D →ₗ[ZMod 2] E) (e : Matrix n n ℂ) (he : e ≠ 0)
+  (X Y Z : E → ↥(Papers.LowTotalDegree.BCSHalting.BaseRestrictionGap.U n)) (hX : ∀ (x a : E), X (x + a) = X x * X a)
+  (hY : ∀ (x a : E), Y (x + a) = Y x * Y a) (hZ : ∀ (x a : E), Z (x + a) = Z x * Z a) (α μC μM : ℝ) (hα : 0 ≤ α)
+  (hμC : 0 ≤ μC) (hXB : ∀ (x : E), Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.boundary e ‖e‖ (X x) ≤ α)
+  (hYB : ∀ (x : E), Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.boundary e ‖e‖ (Y x) ≤ α)
+  (hZB : ∀ (x : E), Papers.LowTotalDegree.BCSHalting.HaltingLCSCornerBoundary.boundary e ‖e‖ (Z x) ≤ α)
+  (hZX :
+    (Finset.univ.expect fun z =>
+        Finset.univ.expect fun w => HaltingLCS.DetectingSupport.cornerComm e (Z (t z)) (X (t w)) ^ 2) ≤
+      μC)
+  (hZY :
+    (Finset.univ.expect fun z =>
+        Finset.univ.expect fun w => HaltingLCS.DetectingSupport.cornerComm e (Z (t z)) (Y (t w)) ^ 2) ≤
+      μC)
+  (hM :
+    (Finset.univ.expect fun z =>
+        Finset.univ.expect fun w =>
+          HaltingLCS.DetectingSupport.cornerMult e (X (i (s z))) (Y (i (s w))) (Z ((m (s z)) (s w))) ^ 2) ≤
+      μM) :
+  (∀ (a b : E), HaltingLCS.DetectingSupport.cornerComm e (Z a) (X b) ^ 2 ≤ 256 * μC + 18496 * α) ∧
+    (∀ (a b : E), HaltingLCS.DetectingSupport.cornerComm e (Z a) (Y b) ^ 2 ≤ 256 * μC + 18496 * α) ∧
+      ∀ (a b : D),
+        HaltingLCS.DetectingSupport.cornerMult e (X (i a)) (Y (i b)) (Z ((m a) b)) ^ 2 ≤
+          16 * μM + 25 * (8 * √(256 * μC + 18496 * α) + 184 * α)
+'HaltingLCS.DetectingSupport.compatible_and_multiplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.SpectralRoots.RootUniformGap.steinberg_uniform_gap_complex.{u_2} {I A : Type} [Ring A] [CharP A 2]
+  [Algebra (ZMod 2) A] (D : Submodule (ZMod 2) A) [Fintype I] {K : Type u_2} [NormedAddCommGroup K]
+  [InnerProductSpace ℂ K] [CompleteSpace K] (hq : 3 ≤ Fintype.card I) (h₁ : 1 ∈ D)
+  (hGen : Algebra.adjoin (ZMod 2) ↑D = ⊤)
+  (π : HaltingLCS.SpectralRoots.SteinbergPresentation.Steinberg I A →* K ≃ₗᵢ[ℂ] K) (v : K) (ε : ℝ) (hε : 0 ≤ ε)
+  (hMove :
+    ∀ (x y : I) (hxy : x ≠ y),
+      ∀ a ∈ D, ‖(π (HaltingLCS.SpectralRoots.SteinbergPresentation.gen x y hxy a)) v - v‖ ≤ ε) :
+  (∀ (x y : I) (hxy : x ≠ y) (b : A),
+      ‖(π (HaltingLCS.SpectralRoots.SteinbergPresentation.gen x y hxy b)) v - v‖ ≤ 18 * ε) ∧
+    ‖(Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.fixed π ⊤)ᗮ.starProjection v‖ ≤
+      144 * ↑(Fintype.card I) * ε
+'HaltingLCS.SpectralRoots.RootUniformGap.steinberg_uniform_gap_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: Papers.LowTotalDegree.BCSHalting.WeightedPartitionManuscriptFinal, ComplexBinarySpanAngle, Section8Correction
+Papers.LowTotalDegree.BCSHalting.WeightedInvariant.weighted_expanding_partition {X : ℕ → Type} [(i : ℕ) → Fintype (X i)]
+  [(i : ℕ) → DecidableEq (X i)] (μ : (i : ℕ) → X i → ℝ) (w : (i : ℕ) → X i → X i → ℝ)
+  (hW : Papers.LowTotalDegree.BCSHalting.WeightedInvariant.Reversible μ w) (hPos : ∀ (i : ℕ) (x : X i), 0 < μ i x)
+  (hSum : ∀ (i : ℕ), ∑ x, μ i x = 1) (ω : Ultrafilter ℕ) (hω : Filter.Tendsto id (↑ω) Filter.atTop)
+  (hLazy : ∀ (i : ℕ) (x : X i), μ i x / 2 ≤ w i x x) (κ : ℝ) (hκ : 0 < κ) (hκ₁ : κ < 1)
+  (hGap :
+    ∀ (f : Papers.LowTotalDegree.BCSHalting.WeightedInvariant.BoundedSeq X),
+      have x := Papers.LowTotalDegree.BCSHalting.WeightedInvariant.completeClass μ ⋯ hSum ω f;
+      κ * ‖x - (Papers.LowTotalDegree.BCSHalting.WeightedInvariant.invariantProjection μ w hW hSum ω) x‖ ^ 2 ≤
+        (1 - Papers.LowTotalDegree.BCSHalting.WeightedInvariant.completedWalk μ w hW hPos hSum ω).reApplyInnerSelf x) :
+  Nonempty (Papers.LowTotalDegree.BCSHalting.WeightedInvariant.ExpandingPartitionConclusion μ w hW hPos ω κ)
+'Papers.LowTotalDegree.BCSHalting.WeightedInvariant.weighted_expanding_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.arbitrary_projection_angle_complex {I A G H : Type} [Fintype I]
+  [DecidableEq I] [Ring A] [CharP A 2] [Group G] [HaltingLCS.SpectralRoots.RootSystem I A G] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] (B : HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.BinaryLift)
+  (U : G →* H ≃ₗᵢ[ℂ] H) (V W : Submodule (ZMod 2) Papers.LowTotalDegree.BCSHalting.BinaryAdaptedCoordinates.Columns)
+  (hr : 10 ^ 12 ≤ Fintype.card I) (hV : Module.finrank (ZMod 2) ↥V ≤ 2) (hW : Module.finrank (ZMod 2) ↥W ≤ 2) :
+  ‖Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.expectation U
+            (HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.spanStabilizer B V) ∘SL
+          Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.expectation U
+            (HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.spanStabilizer B W) -
+        Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.expectation U
+          (HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.spanStabilizer B (V ⊓ W))‖ ≤
+    1 / 10000
+'HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.arbitrary_projection_angle_complex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.SpectralRoots.Section8Correction.separated {I A G : Type} [Fintype I] [DecidableEq I] [Ring A] [CharP A 2]
+  [Group G] [HaltingLCS.SpectralRoots.RootSystem I A G]
+  (B : HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.BinaryLift) (dim : ℕ → ℕ) (Ω : Ultrafilter ℕ) {J : ℕ → Type}
+  [(i : ℕ) → Fintype (J i)] [(i : ℕ) → DecidableEq (J i)]
+  (Z : (i : ℕ) → Papers.LowTotalDegree.BCSHalting.CenterSignRounding.Atoms (J i) (Fin (dim i)))
+  (φ : G →* Papers.LowTotalDegree.BCSHalting.TracialUnitaryQuotient.GroupQuotient (↑Ω) dim)
+  (hPres : Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.PreservesSigns dim Ω Z φ)
+  (hr : 10 ^ 12 ≤ Fintype.card I)
+  (hErg :
+    Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.centerSpace dim Ω Z ⊓
+        Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.fixed
+          (Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.tracialIso dim Ω φ) ⊤ ≤
+      ℂ ∙ Papers.LowTotalDegree.BCSHalting.TracialHilbertAction.coeL2 dim Ω 1)
+  (hd : ∀ᶠ (i : ℕ) in ↑Ω, 0 < dim i) {base b : Papers.LowTotalDegree.BCSHalting.BinaryAdaptedCoordinates.Columns}
+  (hb : base ≠ 0) (hB : b ≠ 0) (hDistinct : base ≠ b) (hSum : base + b ≠ 0)
+  {x y : ↥(Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.Signs dim Ω Z)}
+  (hx : HaltingLCS.SpectralRoots.Section8Correction.Code B dim Ω Z φ hPres hb x)
+  (hy : HaltingLCS.SpectralRoots.Section8Correction.Code B dim Ω Z φ hPres hb y) (hne : x ≠ y) :
+  1 / 2 - 1 / 10000 ≤ Papers.LowTotalDegree.BCSHalting.TracialCenterHamming.hamming dim Ω Z x y ∧
+    Papers.LowTotalDegree.BCSHalting.TracialCenterHamming.hamming dim Ω Z x y ≤ 1 / 2 + 1 / 10000
+'HaltingLCS.SpectralRoots.Section8Correction.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.SpectralRoots.Section8Correction.correct_to_code {I A G : Type} [Fintype I] [DecidableEq I] [Ring A]
+  [CharP A 2] [Algebra (ZMod 2) A] [Group G] [HaltingLCS.SpectralRoots.RootSystem I A G]
+  (B : HaltingLCS.SpectralRoots.AbstractBinarySpanAngle.BinaryLift) (dim : ℕ → ℕ) (Ω : Ultrafilter ℕ) {J : ℕ → Type}
+  [(i : ℕ) → Fintype (J i)] [(i : ℕ) → DecidableEq (J i)]
+  (Z : (i : ℕ) → Papers.LowTotalDegree.BCSHalting.CenterSignRounding.Atoms (J i) (Fin (dim i)))
+  (φ : G →* Papers.LowTotalDegree.BCSHalting.TracialUnitaryQuotient.GroupQuotient (↑Ω) dim)
+  (hPres : Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.PreservesSigns dim Ω Z φ) (hΩ : ↑Ω ≤ Filter.atTop)
+  (hr : 10 ^ 12 ≤ Fintype.card I)
+  (hErg :
+    Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.centerSpace dim Ω Z ⊓
+        Papers.LowTotalDegree.BCSHalting.HilbertSubgroupProjection.fixed
+          (Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.tracialIso dim Ω φ) ⊤ ≤
+      ℂ ∙ Papers.LowTotalDegree.BCSHalting.TracialHilbertAction.coeL2 dim Ω 1)
+  (hd : ∀ᶠ (i : ℕ) in ↑Ω, 0 < dim i) (i : I) {b : Papers.LowTotalDegree.BCSHalting.BinaryAdaptedCoordinates.Columns}
+  (hB : b ≠ 0) (hSum : Pi.single i 1 + b ≠ 0) (hAB : LinearIndependent (ZMod 2) ![Pi.single i 1, b])
+  (E : Submodule (ZMod 2) A) (hOne : 1 ∈ E) (hGen : Algebra.adjoin (ZMod 2) ↑E = ⊤)
+  (a : ↥(Papers.LowTotalDegree.BCSHalting.TracialCenterInvariantL2.Signs dim Ω Z)) :
+  ∃ y,
+    HaltingLCS.SpectralRoots.Section8Correction.Code B dim Ω Z φ hPres ⋯ y ∧
+      Papers.LowTotalDegree.BCSHalting.TracialCenterHamming.hamming dim Ω Z a y ≤
+        (100 + 1204 * HaltingLCS.SpectralRoots.Section8CorrectionReuse.columnConstant {i} ^ 2) *
+          (HaltingLCS.SpectralRoots.Section8Correction.eta dim Ω Z φ hPres i E a +
+            HaltingLCS.SpectralRoots.Section8TracialOrbit.defect B dim Ω Z φ hPres ⋯ a (Pi.single i 1) b)
+'HaltingLCS.SpectralRoots.Section8Correction.correct_to_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeHaltingLCSVerified, NativeCorollaryAlgorithm, NativeBitWireREComplete
+HaltingLCS.NativeHaltingLCSSpecification.theorem_1_1 : ∃ f, HaltingLCS.NativeHaltingLCSSpecification.Correct f
+'HaltingLCS.NativeHaltingLCSSpecification.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_verified :
+  HaltingLCS.NativeHaltingLCSSpecification.WeightedPresentationSpec
+    HaltingLCS.NativeHaltingLCSSpecification.verifiedEvidence
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence {nq ns : ℕ} (eq : ↑HaltingLCS.BinaryPairedPrefix.States ≃ Fin nq)
+  (es : HaltingLCS.BinaryUniversalPrefix.Tape ≃ Fin ns) (p : HaltingLCS.NativeActualRootPackets.RawInput) :
+  HaltingLCS.NativeHaltingLCSSpecification.RuntimeEvidence eq es p
+'HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm :
+  ∃ f,
+    Turing.MultiTapeTM.ComputableInPolyTime f HaltingLCS.NativeActualRootPackets.encRaw
+        HaltingLCS.NativeRowEmitter.tableEncoding ∧
+      ∃ gap,
+        0 < gap ∧
+          ∀ (p : HaltingLCS.NativeActualRootPackets.RawInput),
+            HaltingLCS.NativeHaltingLCSSpecification.Packed.BasePromise
+              (HaltingLCS.SortedBaseRows.sortAll (HaltingLCS.NativeRowSyntax.baseArray (f p))) gap
+              (HaltingLCS.NativeHaltingLCSSpecification.halts p)
+'HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeGridFeasibility.LiteralWire.binary_wire_re_complete_poly :
+  (∃ recognize,
+      REPred recognize ∧
+        ∀ (L : List HaltingLCS.NativeRowSyntax.FinalWord)
+          (hL : 0 < (HaltingLCS.NativeGridFeasibility.LiteralWire.rows L).length),
+          HaltingLCS.NativeGridFeasibility.LiteralWire.DistinctRows
+              (HaltingLCS.NativeGridFeasibility.LiteralWire.rows L) →
+            ((∃ S, S.winProbability = 1) → recognize (HaltingLCS.NativeGridFeasibility.LiteralWire.wireEncoding L)) ∧
+              ((∃ d,
+                    0 < d ∧
+                      Nonempty
+                        (HaltingLCS.NativeGridFeasibility.LiteralWire.NumericOperatorSolution
+                          (HaltingLCS.NativeGridFeasibility.LiteralWire.rows L) d)) →
+                  recognize (HaltingLCS.NativeGridFeasibility.LiteralWire.wireEncoding L)) ∧
+                (QuantumParallelRepetition.entangledValue
+                      (HaltingLCS.NativeGridFeasibility.LiteralWire.numericGame
+                        (HaltingLCS.NativeGridFeasibility.LiteralWire.rows L) hL) ≤
+                    9135 / 10000 →
+                  ¬recognize (HaltingLCS.NativeGridFeasibility.LiteralWire.wireEncoding L))) ∧
+    ∀ (P : List Bool → Prop),
+      REPred P →
+        ∃ emit,
+          Turing.MultiTapeTM.ComputableInPolyTime emit Turing.MultiTapeTM.encBits
+              HaltingLCS.NativeGridFeasibility.LiteralWire.wireEncoding ∧
+            ∀ (x : List Bool),
+              HaltingLCS.NativeGridFeasibility.LiteralWire.DistinctRows
+                  (HaltingLCS.NativeGridFeasibility.LiteralWire.rows (emit x)) ∧
+                ∃ (h : 0 < (HaltingLCS.NativeGridFeasibility.LiteralWire.rows (emit x)).length),
+                  (P x →
+                      ∃ d,
+                        0 < d ∧
+                          Nonempty
+                            (HaltingLCS.NativeGridFeasibility.LiteralWire.NumericOperatorSolution
+                              (HaltingLCS.NativeGridFeasibility.LiteralWire.rows (emit x)) d)) ∧
+                    (P x → ∃ T, T.winProbability = 1) ∧
+                      (¬P x →
+                        QuantumParallelRepetition.entangledValue
+                            (HaltingLCS.NativeGridFeasibility.LiteralWire.numericGame
+                              (HaltingLCS.NativeGridFeasibility.LiteralWire.rows (emit x)) h) ≤
+                          9135 / 10000)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.binary_wire_re_complete_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: NativeMIPAdaptivePolynomial, NativeAdaptivePhysicalRE, NativeFreshRegisterAcceptedScore
+HaltingLCS.NativeAdaptiveTranscript.ofOneRound_polynomial (V : HaltingLCS.NativeAdaptiveTranscript.OneRound) :
+  HaltingLCS.NativeAdaptiveTranscript.PolynomialVerifier (HaltingLCS.NativeAdaptiveTranscript.ofOneRound V)
+'HaltingLCS.NativeAdaptiveTranscript.ofOneRound_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_re (V : HaltingLCS.NativeAdaptiveTranscript.Verifier)
+  (hw : V.WellFormed) (p q : ℕ) (hq : 0 < q) : REPred (HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove V (↑p / ↑q))
+'HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeFreshRegister.simulate_accepted_score.{u_1, u_2} {d : Type u_1} {E : Type u_2} [Fintype d]
+  [DecidableEq d] [Fintype E] [DecidableEq E] (V : HaltingLCS.NativeAdaptiveTranscript.Verifier)
+  (w : HaltingLCS.NativeAdaptiveTranscript.Input) (hw : V.WellFormed) (a₀ : Fin (V.answerCount w) × E)
+  (K : ℕ → Fin (V.answerCount w) × E → Matrix d d ℂ) (hK : ∀ (h : ℕ), ∑ a, (K h a).conjTranspose * K h a = 1)
+  (v : HaltingLCS.NativeFreshRegister.GlobalData (Fin (V.provers w)) d → ℂ) :
+  ∃ g,
+    (∀ (h : ℕ),
+        g h ∈
+          Matrix.unitaryGroup
+            (Fin (HaltingLCS.NativeFreshRegister.readoutDim V w (HaltingLCS.NativeFreshRegister.rankSlot V w 0))) ℂ) ∧
+      ∃ z,
+        HaltingLCS.NativeFreshRegister.energy z = HaltingLCS.NativeFreshRegister.energy v ∧
+          HaltingLCS.NativeAdaptiveTranscript.physicalScore V w
+              (HaltingLCS.NativeFreshRegister.readoutDim V w (HaltingLCS.NativeFreshRegister.rankSlot V w 0)) g z =
+            HaltingLCS.NativeFreshRegister.instrumentScore V w hw K v
+'HaltingLCS.NativeFreshRegister.simulate_accepted_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeFreshRegisterHeterogeneous, NativeAdaptiveInstrumentEquivalence, NativeOrdinaryMIPClass
+HaltingLCS.NativeFreshRegister.instrumentWinAbove_to_physical (V : HaltingLCS.NativeAdaptiveTranscript.Verifier)
+  (hw : V.WellFormed) (t : ℝ) (w : HaltingLCS.NativeAdaptiveTranscript.Input) :
+  HaltingLCS.NativeFreshRegister.InstrumentWinAbove V hw t w →
+    HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove V t w
+'HaltingLCS.NativeFreshRegister.instrumentWinAbove_to_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeFreshRegister.instrumentWinAbove_iff_physical (V : HaltingLCS.NativeAdaptiveTranscript.Verifier)
+  (hw : V.WellFormed) (t : ℝ) (w : HaltingLCS.NativeAdaptiveTranscript.Input) :
+  HaltingLCS.NativeFreshRegister.InstrumentWinAbove V hw t w ↔
+    HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove V t w
+'HaltingLCS.NativeFreshRegister.instrumentWinAbove_iff_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeAdaptiveTranscript.ordinaryMIPStar_subset_RE {P : HaltingLCS.NativeAdaptiveTranscript.Input → Prop}
+  (h : HaltingLCS.NativeAdaptiveTranscript.OrdinaryMIPStar P) : REPred P
+'HaltingLCS.NativeAdaptiveTranscript.ordinaryMIPStar_subset_RE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: NativeCorollaryVerifierExact, NativeCorollaryVerifierAnswers, NativeCorollaryAnswerEquiv
+HaltingLCS.NativeCorollaryVerifierCode.accept_exact (rs : HaltingLCS.NativeRowSyntax.Table) (B : ℕ)
+  (fit : HaltingLCS.ConcreteBaseLayout.Fits (HaltingLCS.NativeCorollaryVerifierCode.rowsOf rs) B)
+  (sorted : HaltingLCS.ConcreteBaseLayout.Sorted (HaltingLCS.NativeCorollaryVerifierCode.rowsOf rs))
+  [Nonempty (Fin (HaltingLCS.NativeCorollaryVerifierCode.rowsOf rs).size)] (z : HaltingLCS.NativeCorollarySampler.seeds)
+  (a₀ a₁ b : Bool) :
+  have p := HaltingLCS.NativeCorollaryVerifierCode.sampledPair rs B fit sorted z;
+  HaltingLCS.NativeCorollaryVerifierCode.accept ((rs, ↑z), a₀, a₁, b) =
+    (HaltingLCS.NativeCorollarySampler.fairGame (HaltingLCS.NativeCorollaryVerifierCode.layoutOf rs B fit sorted) ⋯
+          (HaltingLCS.NativeCorollaryVerifierCode.enumerator rs)).predicate
+      p.1 p.2 (HaltingLCS.NativeCorollaryVerifierCode.toAlice a₀ a₁) (HaltingLCS.NativeCorollaryVerifierCode.toBob b)
+'HaltingLCS.NativeCorollaryVerifierCode.accept_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeCorollaryVerifierCode.numericAccept_polytime :
+  Turing.MultiTapeTM.ComputableInPolyTime HaltingLCS.NativeCorollaryVerifierCode.numericAccept
+    HaltingLCS.NativeCorollaryVerifierCode.encNumericCheck Turing.MultiTapeTM.encBool
+'HaltingLCS.NativeCorollaryVerifierCode.numericAccept_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeCorollaryVerifierCode.decodeAlice_encodeAlice (a : Fin 2 → ZMod 2) :
+  HaltingLCS.NativeCorollaryVerifierCode.decodeAlice (HaltingLCS.NativeCorollaryVerifierCode.encodeAlice a) = a
+'HaltingLCS.NativeCorollaryVerifierCode.decodeAlice_encodeAlice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeCorollaryVerifierCode.decodeBob_encodeBob (b : Fin 1 → ZMod 2) :
+  HaltingLCS.NativeCorollaryVerifierCode.decodeBob (HaltingLCS.NativeCorollaryVerifierCode.encodeBob b) = b
+'HaltingLCS.NativeCorollaryVerifierCode.decodeBob_encodeBob' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeCorollaryMIPWireMatch, NativeCorollaryMIPLowerVerifier, NativeCorollaryMIPRepeatedBaseMatch
+HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.matchOfWire (V : HaltingLCS.NativeMIPVerifierCode.Verifier)
+  (w : HaltingLCS.NativeMIPVerifierCode.Input) (rs : HaltingLCS.NativeRowSyntax.Table)
+  (hseed : V.seedBits w = HaltingLCS.NativeCorollaryVerifierCode.seedBits rs) (hans : V.answerBits w = 2)
+  (hquestions : ∀ (j : ℕ), (V.alice (w, j), V.bob (w, j)) = HaltingLCS.NativeCorollaryVerifierCode.questions (rs, j))
+  (haccept :
+    ∀ (j a b : ℕ), V.accept ((w, j), a, b) = HaltingLCS.NativeCorollaryVerifierCode.numericAccept ((rs, j), a, b))
+  (B : ℕ) (fit : HaltingLCS.ConcreteBaseLayout.Fits (HaltingLCS.NativeCorollaryVerifierCode.rowsOf rs) B)
+  (sorted : HaltingLCS.ConcreteBaseLayout.Sorted (HaltingLCS.NativeCorollaryVerifierCode.rowsOf rs))
+  [Nonempty (Fin (HaltingLCS.NativeCorollaryVerifierCode.rowsOf rs).size)]
+  (rowBound : (HaltingLCS.NativeCorollaryVerifierCode.rowsOf rs).size ≤ HaltingLCS.NativeMIPFairGame.questionCount V w)
+  (varBound : B ≤ HaltingLCS.NativeMIPFairGame.questionCount V w) :
+  HaltingLCS.NativeMIPRepeatedCodec.Match V w (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.short rs B fit sorted)
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.matchOfWire' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier_logarithmic {nq ns : ℕ}
+  (eq : ↑HaltingLCS.BinaryPairedPrefix.States ≃ Fin nq) (es : HaltingLCS.BinaryUniversalPrefix.Tape ≃ Fin ns)
+  (r : List Bool → HaltingLCS.NativeActualRootPackets.RawInput)
+  (hr :
+    Turing.MultiTapeTM.ComputableInPolyTime r Turing.MultiTapeTM.encBits HaltingLCS.NativeActualRootPackets.encRaw) :
+  ∃ c d,
+    ∀ (w : HaltingLCS.NativeMIPVerifierCode.Input),
+      (HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier eq es r hr).questionBits w ≤
+        c + d * Nat.clog 2 (List.length w + 2)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier_logarithmic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.concreteMatch {nq ns : ℕ}
+  (eq : ↑HaltingLCS.BinaryPairedPrefix.States ≃ Fin nq) (es : HaltingLCS.BinaryUniversalPrefix.Tape ≃ Fin ns)
+  (r : List Bool → HaltingLCS.NativeActualRootPackets.RawInput)
+  (hr : Turing.MultiTapeTM.ComputableInPolyTime r Turing.MultiTapeTM.encBits HaltingLCS.NativeActualRootPackets.encRaw)
+  (u : HaltingLCS.NativeMIPVerifierCode.Input) (b : ℕ)
+  (hf :
+    HaltingLCS.ConcreteBaseLayout.Fits
+      (HaltingLCS.NativeCorollaryVerifierCode.rowsOf
+        (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.rsRuntime eq es r u))
+      b)
+  (hs :
+    HaltingLCS.ConcreteBaseLayout.Sorted
+      (HaltingLCS.NativeCorollaryVerifierCode.rowsOf
+        (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.rsRuntime eq es r u)))
+  [Nonempty
+      (Fin
+        (HaltingLCS.NativeCorollaryVerifierCode.rowsOf
+            (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.rsRuntime eq es r u)).size)]
+  (hx :
+    (HaltingLCS.NativeCorollaryVerifierCode.rowsOf
+          (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.rsRuntime eq es r u)).size ≤
+      HaltingLCS.NativeMIPFairGame.questionCount
+        (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.compiledVerifier eq es r hr) u)
+  (hy :
+    b ≤
+      HaltingLCS.NativeMIPFairGame.questionCount
+        (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.compiledVerifier eq es r hr) u) :
+  HaltingLCS.NativeMIPRepeatedCodec.Match (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.compiledVerifier eq es r hr) u
+    (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.short
+      (HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.rsRuntime eq es r u) b hf hs)
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.concreteMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: NativeCorollaryFairRepetition, NativeCorollaryMIPFixedGap, NativeMIPAdaptiveScore
+HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_repeated_half {nq ns : ℕ}
+  (eq : ↑HaltingLCS.BinaryPairedPrefix.States ≃ Fin nq) (es : HaltingLCS.BinaryUniversalPrefix.Tape ≃ Fin ns) :
+  ∃ k,
+    0 < k ∧
+      ∀ (p : HaltingLCS.NativeActualRootPackets.RawInput),
+        HaltingLCS.NativeHaltingLCSSpecification.Packed.RepeatedPromise
+          (HaltingLCS.SortedBaseRows.sortAll
+            (HaltingLCS.NativeRowSyntax.baseArray
+              (HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler eq es p)))
+          k (HaltingLCS.NativeHaltingLCSSpecification.halts p)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_repeated_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRound {P : List Bool → Prop} (hP : REPred P) :
+  HaltingLCS.NativeMIPFairGame.MIPStarOneRound P
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeAdaptiveTranscript.oneRound_path_sum (V : HaltingLCS.NativeAdaptiveTranscript.OneRound)
+  (w : HaltingLCS.NativeAdaptiveTranscript.Input) (f : List HaltingLCS.NativeAdaptiveTranscript.Event → ℝ) :
+  (List.map f ((HaltingLCS.NativeAdaptiveTranscript.ofOneRound V).acceptedPaths w)).sum =
+    ∑ s,
+      ∑ a,
+        ∑ b,
+          if V.accept ((w, ↑s), ↑a, ↑b) = true then
+            f [(Encodable.encode (1, [], V.bob (w, ↑s)), 1, ↑b), (Encodable.encode (0, [], V.alice (w, ↑s)), 0, ↑a)]
+          else 0
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_path_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeOneRoundFairSum, NativeOneRoundAdaptiveValue, NativeHaltingLCSMIPComplete
+HaltingLCS.NativeMIPFairGame.fair_score_sum (V : HaltingLCS.NativeMIPVerifierCode.Verifier)
+  (w : HaltingLCS.NativeMIPVerifierCode.Input)
+  (S₀ : HaltingLCS.NativeMIPFairGame.S (HaltingLCS.NativeMIPFairGame.data V w)) :
+  HaltingLCS.NativeMIPFairGame.score (HaltingLCS.NativeMIPFairGame.data V w) S₀ =
+    (∑ i,
+        ∑ a,
+          ∑ b,
+            if V.accept ((w, ↑i), ↑a, ↑b) = true then
+              (star S₀.ψ ⬝ᵥ
+                  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (S₀.PA.M (HaltingLCS.NativeMIPFairGame.aliceTag V w i) a)
+                        (S₀.PB.M (HaltingLCS.NativeMIPFairGame.bobTag V w i) b)).mulVec
+                    S₀.ψ).re
+            else 0) /
+      ↑(HaltingLCS.NativeMIPFairGame.seedCount V w)
+'HaltingLCS.NativeMIPFairGame.fair_score_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeAdaptiveTranscript.oneRound_value_iff_physical (V : HaltingLCS.NativeAdaptiveTranscript.OneRound)
+  (w : HaltingLCS.NativeAdaptiveTranscript.Input) (t : ℝ) :
+  t < HaltingLCS.NativeMIPFairGame.value (HaltingLCS.NativeMIPFairGame.data V w) ↔
+    HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove (HaltingLCS.NativeAdaptiveTranscript.ofOneRound V) t w
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_value_iff_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeAdaptiveTranscript.oneRound_mipStar_eq_RE (P : HaltingLCS.NativeAdaptiveTranscript.Input → Prop) :
+  HaltingLCS.NativeMIPFairGame.MIPStarOneRound P ↔ REPred P
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_mipStar_eq_RE' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeCorollaryShortProtocol, NativeMIPProofRouteAudit, NativeGridSharedStateCorollary
+HaltingLCS.NativeHaltingLCSSpecification.Packed.cor_mip_short_protocol {P : List Bool → Prop} (hP : REPred P) :
+  ∃ rows qBits gap,
+    0 < gap ∧
+      Turing.MultiTapeTM.ComputableInPolyTime rows Turing.MultiTapeTM.encBits
+          HaltingLCS.NativeRowEmitter.tableEncoding ∧
+        Turing.MultiTapeTM.ComputableInPolyTime qBits Turing.MultiTapeTM.encBits Turing.MultiTapeTM.encUnary ∧
+          (∃ c d, ∀ (w : List Bool), qBits w ≤ c + d * Nat.clog 2 (w.length + 2)) ∧
+            (∀ (w : List Bool) (i : ℕ),
+                (HaltingLCS.NativeCorollaryVerifierCode.questions (rows w, i)).1 < 2 ^ qBits w ∧
+                  (HaltingLCS.NativeCorollaryVerifierCode.questions (rows w, i)).2 < 2 ^ qBits w) ∧
+              ∀ (w : List Bool),
+                HaltingLCS.NativeHaltingLCSSpecification.Packed.FairPromise
+                  (HaltingLCS.SortedBaseRows.sortAll (HaltingLCS.NativeRowSyntax.baseArray (rows w))) gap (P w)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.cor_mip_short_protocol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeAdaptiveTranscript.mipStar_eq_RE (P : HaltingLCS.NativeAdaptiveTranscript.Input → Prop) :
+  HaltingLCS.NativeAdaptiveTranscript.OrdinaryMIPStar P ↔ REPred P
+'HaltingLCS.NativeAdaptiveTranscript.mipStar_eq_RE' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.verified_shared_state_size_corollary :
+  ∃ f,
+    HaltingLCS.NativeHaltingLCSSpecification.Correct f ∧
+      ∀ (t : ℚ),
+        9135 / 10000 < ↑t →
+          t < 1 →
+            ¬∃ D,
+                Computable D ∧
+                  ∀ (p : HaltingLCS.NativeActualRootPackets.RawInput),
+                    HaltingLCS.NativeHaltingLCSSpecification.halts p →
+                      HaltingLCS.NativeHaltingLCSSpecification.BoundedSuccess (f p)
+                        (D (HaltingLCS.NativeHaltingLCSSpecification.FinalBitLength (f p))) ↑t
+'HaltingLCS.NativeHaltingLCSSpecification.verified_shared_state_size_corollary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: NativeGroupPromiseBits, NativeHaltingLCSNonhyperlinear, NativeExplicitTableHalting
+HaltingLCS.NativeGroupPromiseCode.marked_group_re_complete_bits :
+  ∃ α,
+    0 < α ∧
+      REPred HaltingLCS.NativeGroupPromiseCode.Accepts ∧
+        (∀ (a : HaltingLCS.NativeGroupPromiseCode.InstanceCode),
+            HaltingLCS.NativeGroupPromiseCode.Yes a → HaltingLCS.NativeGroupPromiseCode.Accepts a) ∧
+          (∀ (a : HaltingLCS.NativeGroupPromiseCode.InstanceCode),
+              HaltingLCS.NativeGroupPromiseCode.No α a → ¬HaltingLCS.NativeGroupPromiseCode.Accepts a) ∧
+            ∀ (P : List Bool → Prop),
+              REPred P →
+                ∃ f,
+                  Turing.MultiTapeTM.ComputableInPolyTime f Turing.MultiTapeTM.encBits
+                      HaltingLCS.NativeGroupPromiseCode.encInstance ∧
+                    ∀ (w : List Bool),
+                      (P w → HaltingLCS.NativeGroupPromiseCode.Yes (f w)) ∧
+                        (¬P w → HaltingLCS.NativeGroupPromiseCode.No α (f w))
+'HaltingLCS.NativeGroupPromiseCode.marked_group_re_complete_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.nonhyperlinear_corollary :
+  ∃ f p,
+    HaltingLCS.NativeHaltingLCSSpecification.Correct f ∧
+      ¬HaltingLCS.NativeHaltingLCSSpecification.halts p ∧
+        have L := f p;
+        Papers.LowTotalDegree.BCSHalting.NonhyperlinearWireGroup.marked
+              (HaltingLCS.NativeHaltingLCSSpecification.groupRows L) ≠
+            1 ∧
+          HaltingLCS.NativeHaltingLCSSpecification.KillsMarked L ∧
+            Finite
+                (Papers.LowTotalDegree.BCSHalting.NonhyperlinearWireGroup.Gen
+                  (HaltingLCS.NativeHaltingLCSSpecification.groupRows L)) ∧
+              ∃ (N : Nonempty (Fin (HaltingLCS.NativeHaltingLCSSpecification.Decoded L).length)),
+                have x := N;
+                have G := HaltingLCS.NativeFinalListGame.game (HaltingLCS.NativeHaltingLCSSpecification.Decoded L);
+                QuantumParallelRepetition.entangledValue G ≤ 9135 / 10000 ∧
+                  Papers.LowTotalDegree.BCSHalting.NonhyperlinearCommutingValue.commutingValue G = 1 ∧
+                    ∃ S, Papers.LowTotalDegree.BCSHalting.NonhyperlinearMeasurements.winProbability G S = 1
+'HaltingLCS.NativeHaltingLCSSpecification.nonhyperlinear_corollary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.not_hyperlinear_of_mark (L : List HaltingLCS.NativeRowSyntax.FinalWord)
+  (hj :
+    Papers.LowTotalDegree.BCSHalting.NonhyperlinearWireGroup.marked
+        (HaltingLCS.NativeHaltingLCSSpecification.groupRows L) ≠
+      1)
+  (hk : HaltingLCS.NativeHaltingLCSSpecification.KillsMarked L) (ι : Type) (ω : Ultrafilter ι) (dim : ι → ℕ)
+  (φ :
+    Papers.LowTotalDegree.BCSHalting.NonhyperlinearWireGroup.SolutionGroup
+        (HaltingLCS.NativeHaltingLCSSpecification.groupRows L) →*
+      Papers.LowTotalDegree.BCSHalting.NonhyperlinearSVGerms.UQ (↑ω) dim) :
+  ¬Function.Injective ⇑φ
+'HaltingLCS.NativeHaltingLCSSpecification.not_hyperlinear_of_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeExplicitTableHalting.theorem_for_explicit_tables :
+  ∃ f,
+    Turing.MultiTapeTM.ComputableInPolyTime f
+        (Turing.MultiTapeTM.encPair HaltingLCS.NativeTableSerializationPrimrec.eDesc Turing.MultiTapeTM.encBits)
+        (Turing.MultiTapeTM.encList HaltingLCS.NativeRowEmitter.finalEncoding) ∧
+      ∀ (p : Turing.MultiTapeTM.Universal.Desc × List Bool),
+        (∀ r ∈ f p, HaltingLCS.NativeFinalListGame.ValidEncodedRow r) ∧
+          ∃ (N : Nonempty (Fin (HaltingLCS.NativeHaltingLCSSpecification.Decoded (f p)).length)),
+            have x := N;
+            ((p.1.eval (List.map Bool.toNat p.2)).Dom →
+                ∃ d,
+                  0 < d ∧
+                    Nonempty
+                      (HaltingLCS.Positive.LiteralSolution (HaltingLCS.NativeHaltingLCSSpecification.Decoded (f p))
+                        d)) ∧
+              (¬(p.1.eval (List.map Bool.toNat p.2)).Dom →
+                QuantumParallelRepetition.entangledValue
+                    (HaltingLCS.NativeFinalListGame.game (HaltingLCS.NativeHaltingLCSSpecification.Decoded (f p))) ≤
+                  9135 / 10000)
+'HaltingLCS.NativeExplicitTableHalting.theorem_for_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: NativeExplicitTablePresentation, NativeGroupPromiseTables, NativeBinaryComparisonProposition
+HaltingLCS.NativeExplicitTablePresentation.weighted_presentation_for_explicit_tables :
+  Turing.MultiTapeTM.ComputableInPolyTime
+      (fun p =>
+        (HaltingLCS.NativeFinitePresentationAlphabet.supportNames
+            (HaltingLCS.NativeHaltingLCSSpecification.outputData
+              (Fintype.equivFin ↑HaltingLCS.BinaryPairedPrefix.States)
+              (Fintype.equivFin HaltingLCS.BinaryUniversalPrefix.Tape)
+              (HaltingLCS.NativeExplicitTableHalting.rawTable p)),
+          HaltingLCS.NativeHaltingLCSSpecification.outputData (Fintype.equivFin ↑HaltingLCS.BinaryPairedPrefix.States)
+            (Fintype.equivFin HaltingLCS.BinaryUniversalPrefix.Tape)
+            (HaltingLCS.NativeExplicitTableHalting.rawTable p)))
+      (Turing.MultiTapeTM.encPair HaltingLCS.NativeTableSerializationPrimrec.eDesc Turing.MultiTapeTM.encBits)
+      (Turing.MultiTapeTM.encPair (Turing.MultiTapeTM.encList HaltingLCS.NativeCodeScopedTags.encName)
+        HaltingLCS.NativeCodeJoinedEmitter.encOutput) ∧
+    ∃ δ,
+      0 < δ ∧
+        ∀ (p : Turing.MultiTapeTM.Universal.Desc × List Bool),
+          let X :=
+            HaltingLCS.NativeHaltingLCSSpecification.outputData (Fintype.equivFin ↑HaltingLCS.BinaryPairedPrefix.States)
+              (Fintype.equivFin HaltingLCS.BinaryUniversalPrefix.Tape)
+              (HaltingLCS.NativeExplicitTableHalting.rawTable p);
+          have ν :=
+            HaltingLCS.NativeHaltingLCSSpecification.finiteWeightedLaw
+              (HaltingLCS.NativeHaltingLCSSpecification.verifiedEvidence
+                (HaltingLCS.NativeExplicitTableHalting.rawTable p));
+          Papers.LowTotalDegree.BCSHalting.CVY.Weighted.HasRationalMass ν ∧
+            (∀
+                (w :
+                  HaltingLCS.NativeCodeWeightedJoin.Word
+                    (HaltingLCS.NativeFinitePresentationAlphabet.Alphabet
+                      (HaltingLCS.NativeHaltingLCSSpecification.outputData
+                        (Fintype.equivFin ↑HaltingLCS.BinaryPairedPrefix.States)
+                        (Fintype.equivFin HaltingLCS.BinaryUniversalPrefix.Tape)
+                        (HaltingLCS.NativeExplicitTableHalting.rawTable p)))),
+                w ∈ ν.support ↔ w ∈ List.map Prod.fst (HaltingLCS.NativeFinitePresentationAlphabet.liftRows X)) ∧
+              (∀ w ∈ ν.support, List.length w ≤ 5) ∧
+                (∃ a, HaltingLCS.NativeFinitePresentationAlphabet.liftMarker X = [(a, false)]) ∧
+                  ((p.1.eval (List.map Bool.toNat p.2)).Dom →
+                      ∃ G x,
+                        ∃ (_ : Finite G),
+                          ∃ f,
+                            Function.Surjective ⇑f ∧
+                              f
+                                  (HaltingLCS.NativeHaltingLCSSpecification.finiteMarker
+                                    (HaltingLCS.NativeExplicitTableHalting.rawTable p)) ≠
+                                1) ∧
+                    (¬(p.1.eval (List.map Bool.toNat p.2)).Dom →
+                      ∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [Nonempty D]
+                        (u : HaltingLCS.NativeFinitePresentationAlphabet.Alphabet X → ↥(unitary (Matrix D D ℂ))),
+                        1 / 2 ≤
+                            Papers.LowTotalDegree.BCSHalting.SlofstraSixRows.hsDistance
+                              (Papers.LowTotalDegree.BCSHalting.HaltingGroupWitness.value u
+                                (HaltingLCS.NativeFinitePresentationAlphabet.liftMarker X))
+                              1 →
+                          δ ≤
+                            Papers.LowTotalDegree.BCSHalting.HaltingLCSCodeNamedPresentation.realExpect ν fun w =>
+                              Papers.LowTotalDegree.BCSHalting.SlofstraSixRows.hsDistance
+                                  (Papers.LowTotalDegree.BCSHalting.HaltingGroupWitness.value u w) 1 ^
+                                2)
+'HaltingLCS.NativeExplicitTablePresentation.weighted_presentation_for_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeGroupPromiseCode.marked_group_for_explicit_tables :
+  ∃ α,
+    0 < α ∧
+      ∃ f,
+        Turing.MultiTapeTM.ComputableInPolyTime f
+            (Turing.MultiTapeTM.encPair HaltingLCS.NativeTableSerializationPrimrec.eDesc Turing.MultiTapeTM.encBits)
+            HaltingLCS.NativeGroupPromiseCode.encInstance ∧
+          ∀ (p : Turing.MultiTapeTM.Universal.Desc × List Bool),
+            ((p.1.eval (List.map Bool.toNat p.2)).Dom → HaltingLCS.NativeGroupPromiseCode.Yes (f p)) ∧
+              (¬(p.1.eval (List.map Bool.toNat p.2)).Dom → HaltingLCS.NativeGroupPromiseCode.No α (f p))
+'HaltingLCS.NativeGroupPromiseCode.marked_group_for_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeBinaryComparison.binary_comparison {X Y : Type} [Fintype X] [Fintype Y] {k : ℕ}
+  (D : Papers.LowTotalDegree.BCSHalting.AffineGameReuse.Data X Y k) :
+  (∀ (r : HaltingLCS.NativeBinaryComparison.URow D),
+      Function.Injective ((HaltingLCS.NativeBinaryComparison.comparisonCode D).row r).1) ∧
+    (∀ (m : ℕ) (a : Papers.LowTotalDegree.BCSHalting.ConcreteVerifierPerfect.AffineProjectors D m),
+        ∃ U,
+          (∀ (v : HaltingLCS.NativeBinaryComparison.UKey D), (U v).IsHermitian ∧ U v * U v = 1) ∧
+            ∀
+              (t :
+                Papers.LowTotalDegree.BCSHalting.RationalVerifierCode.Ticket
+                  (HaltingLCS.NativeBinaryComparison.comparisonCode D)),
+              (∀ (i j : Fin 3),
+                  Commute (U (HaltingLCS.NativeBinaryComparison.uname D t.fst i))
+                    (U (HaltingLCS.NativeBinaryComparison.uname D t.fst j))) ∧
+                U (HaltingLCS.NativeBinaryComparison.uname D t.fst 0) *
+                      U (HaltingLCS.NativeBinaryComparison.uname D t.fst 1) *
+                    U (HaltingLCS.NativeBinaryComparison.uname D t.fst 2) =
+                  ↑(Papers.LowTotalDegree.BCSHalting.ProjectiveLegalRows.signBit
+                        (HaltingLCS.NativeBinaryComparison.urhs D t.fst)) •
+                    1) ∧
+      (QuantumParallelRepetition.entangledValue (Papers.LowTotalDegree.BCSHalting.AffineGameReuse.asGame D ⋯) ≤
+          1 / 1000000 →
+        QuantumParallelRepetition.entangledValue
+            (HaltingLCS.NativeBinaryComparison.ticketOccurrence (HaltingLCS.NativeBinaryComparison.comparisonCode D)) ≤
+          9135 / 10000)
+'HaltingLCS.NativeBinaryComparison.binary_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeListedRECompleteness, NativeWeightedConversionVerified, NativeStandaloneCVY
+Recognized shared-name import collision for 3 imports; retrying in isolated smaller batches.
+Audit imports: NativeListedRECompleteness
+HaltingLCS.NativeGridFeasibility.LiteralWire.listed_three_variable_promise_re_complete :
+  (∃ recognizes,
+      REPred recognizes ∧
+        ∀ (L : List HaltingLCS.NativeGridFeasibility.LiteralWire.Row) (h : 0 < L.length),
+          HaltingLCS.NativeGridFeasibility.LiteralWire.DistinctRows L →
+            ((∃ T, T.winProbability = 1) → recognizes L) ∧
+              ((∃ d, 0 < d ∧ Nonempty (HaltingLCS.NativeGridFeasibility.LiteralWire.NumericOperatorSolution L d)) →
+                  recognizes L) ∧
+                (QuantumParallelRepetition.entangledValue
+                      (HaltingLCS.NativeGridFeasibility.LiteralWire.numericGame L h) ≤
+                    9135 / 10000 →
+                  ¬recognizes L)) ∧
+    ∀ {α : Type} [inst : Primcodable α] (P : α → Prop),
+      REPred P →
+        ∃ reduce,
+          Computable reduce ∧
+            ∀ (x : α),
+              HaltingLCS.NativeGridFeasibility.LiteralWire.DistinctRows (reduce x) ∧
+                ∃ (h : 0 < (reduce x).length),
+                  (P x →
+                      ∃ d,
+                        0 < d ∧
+                          Nonempty
+                            (HaltingLCS.NativeGridFeasibility.LiteralWire.NumericOperatorSolution (reduce x) d)) ∧
+                    (P x → ∃ T, T.winProbability = 1) ∧
+                      (¬P x →
+                        QuantumParallelRepetition.entangledValue
+                            (HaltingLCS.NativeGridFeasibility.LiteralWire.numericGame (reduce x) h) ≤
+                          9135 / 10000)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.listed_three_variable_promise_re_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: NativeWeightedConversionVerified, NativeStandaloneCVY
+HaltingLCS.NativeWeightedConversion.weighted_conversion (L : ℕ) (δ : ℝ) (hδ : 0 < δ) :
+  Turing.MultiTapeTM.ComputableInPolyTime (HaltingLCS.NativeWeightedConversion.run L)
+      (HaltingLCS.NativeLocalTemplates.encSourceInput Turing.MultiTapeTM.encNat)
+      (Turing.MultiTapeTM.encList HaltingLCS.NativeRowEmitter.rowEncoding) ∧
+    ∃ g,
+      0 < g ∧
+        ∀ (z : HaltingLCS.NativeWeightedConversion.Input),
+          HaltingLCS.NativeWeightedConversion.Valid L z →
+            let out := HaltingLCS.NativeRowSyntax.baseArray (HaltingLCS.NativeWeightedConversion.run L z);
+            ∃ B,
+              ∃ (fit : HaltingLCS.ConcreteBaseLayout.Fits out B) (sorted : HaltingLCS.ConcreteBaseLayout.Sorted out) (N
+                : Nonempty (Fin out.size)),
+                have x := N;
+                have D := HaltingLCS.ConcreteBaseLayout.layout out B fit sorted;
+                (∀ (i : Fin out.size), (D.support i).card = 3) ∧
+                  (HaltingLCS.NativeWeightedConversion.DetectingQuotient z →
+                      ∃ d, 0 < d ∧ Nonempty (Papers.LowTotalDegree.BCSHalting.BaseGame.OperatorSolution D d)) ∧
+                    (HaltingLCS.NativeWeightedConversion.MeanDefect z δ →
+                      QuantumParallelRepetition.entangledValue (Papers.LowTotalDegree.BCSHalting.BaseGame.game D) ≤
+                        1 - g)
+'HaltingLCS.NativeWeightedConversion.weighted_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCVY.compile_polytime :
+  Turing.MultiTapeTM.ComputableInPolyTime HaltingLCS.NativeStandaloneCVY.compile
+    (Turing.MultiTapeTM.encList HaltingLCS.NativeRootMassArithmetic.encFrac) HaltingLCS.NativeStandaloneCVY.encOutput
+'HaltingLCS.NativeStandaloneCVY.compile_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCVY.designated_get (w : List HaltingLCS.NativeRootMassArithmetic.Fraction)
+  (i : Fin w.length) : (HaltingLCS.NativeStandaloneCVY.compile w).1[↑i] = HaltingLCS.NativeCVYPackets.bobBitID ↑i
+'HaltingLCS.NativeStandaloneCVY.designated_get' depends on axioms: [propext, Quot.sound]
+HaltingLCS.NativeStandaloneCVY.exactLaw {n : ℕ} (S : HaltingLCS.NativeCVYGeometryExact.Selected n)
+  (w : Fin n → HaltingLCS.NativeRootMassArithmetic.Fraction) (ξ : PMF (Fin n))
+  (h : ∀ (i : Fin n), HaltingLCS.NativeCVYOccurrenceLaw.mass (w i) = (ξ i).toReal)
+  (f : HaltingLCS.NativeCVYFullPacketLaw.PacketCore → ℝ) :
+  HaltingLCS.NativeCVYOccurrenceLaw.expectation
+      (List.map (fun q => (HaltingLCS.NativeCVYFullPacketLaw.packetCore q, q.2.2.2))
+        (HaltingLCS.NativeStandaloneCVY.compile (List.ofFn w)).2)
+      f =
+    Papers.LowTotalDegree.BCSHalting.CVY.bitRealExpect
+      (PMF.map
+        (Papers.LowTotalDegree.BCSHalting.CVY.testForDraw
+          (HaltingLCS.NativeCVYDenseLocations.concreteLocations S.modulus))
+        (HaltingLCS.NativeCVYDrawTransport.drawFrom (HaltingLCS.NativeCVYIndexedLaw.weightedOuter ξ ⋯) ⋯))
+      (f ∘
+        HaltingLCS.NativeCVYFullPacketLaw.compileTestCore ∘
+          HaltingLCS.NativeCVYConcreteExposure.realTest S ∘
+            HaltingLCS.NativeCVYTestExposure.reparamTest S.modulus
+              (HaltingLCS.NativeCVYDrawTransport.actualReparam S.modulus))
+'HaltingLCS.NativeStandaloneCVY.exactLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeStandaloneCVYRecovery, NativeStandaloneCVYPerfect, NativeStandaloneCVYCounts
+HaltingLCS.NativeStandaloneCVY.emitted_recovery {n : ℕ} (S : HaltingLCS.NativeCVYGeometryExact.Selected n) {D : Type}
+  [Fintype D] [DecidableEq D] [Nonempty D] (w : Fin n → HaltingLCS.NativeRootMassArithmetic.Fraction) (ξ : PMF (Fin n))
+  (hξ : ∀ (i : Fin n), HaltingLCS.NativeCVYOccurrenceLaw.mass (w i) = (ξ i).toReal)
+  (A :
+    ℕ →
+      Cslib.Quantum.POVM
+        (Papers.LowTotalDegree.BCSHalting.CVY.Coefficients (HaltingLCS.NativeConcreteKernel.K S.modulus)
+          (HaltingLCS.NativeCVYLines.manuscriptDim (n, true)))
+        D)
+  (B : ℕ → Cslib.Quantum.POVM (HaltingLCS.NativeConcreteKernel.K S.modulus) D)
+  (Bob : ℕ → Cslib.Quantum.POVM Papers.LowTotalDegree.BCSHalting.CVY.Bit D) :
+  ∃ P,
+    Papers.LowTotalDegree.EndToEnd.IsProjPOVM P ∧
+      Papers.LowTotalDegree.EndToEnd.IsProjPOVM (Papers.LowTotalDegree.StrategyMatrix.transposePOVM P) ∧
+        (Papers.LowTotalDegree.MixedBlock.prob (Papers.LowTotalDegree.BCSHalting.CVYBase.maxDensity D) P
+              (Papers.LowTotalDegree.StrategyMatrix.transposePOVM P) fun x1 x2 => x1 ≠ x2) =
+            0 ∧
+          (Papers.LowTotalDegree.BCSHalting.CVY.bitRealExpect ξ fun i =>
+              Papers.LowTotalDegree.MixedBlock.prob (Papers.LowTotalDegree.BCSHalting.CVYBase.maxDensity D) P
+                (Bob (HaltingLCS.NativeCVYPackets.bobBitID ↑i)) fun a y => a i ≠ y) ≤
+            Papers.LowTotalDegree.BCSHalting.CVY.Weighted.soundnessConstant *
+              HaltingLCS.NativeCVYOccurrenceLaw.expectation (HaltingLCS.NativeStandaloneCVY.out w)
+                (HaltingLCS.NativeStandaloneCVY.packetLoss S A B Bob)
+'HaltingLCS.NativeStandaloneCVY.emitted_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCVY.emitted_perfect {n : ℕ} (S : HaltingLCS.NativeCVYGeometryExact.Selected n)
+  (w : Fin n → HaltingLCS.NativeRootMassArithmetic.Fraction) (ξ : PMF (Fin n))
+  (hξ : ∀ (i : Fin n), HaltingLCS.NativeCVYOccurrenceLaw.mass (w i) = (ξ i).toReal)
+  (a : Fin n → Papers.LowTotalDegree.BCSHalting.CVY.Bit) :
+  HaltingLCS.NativeCVYOccurrenceLaw.expectation
+      (List.map (fun q => (HaltingLCS.NativeCVYFullPacketLaw.packetCore q, q.2.2.2))
+        (HaltingLCS.NativeStandaloneCVY.compile (List.ofFn w)).2)
+      (HaltingLCS.NativeStandaloneCVY.packetLoss S
+        (fun t =>
+          HaltingLCS.NativeStandaloneCVY.deterministic✝ ((HaltingLCS.NativeStandaloneCVY.numericAliceHonest S t) a))
+        (fun t =>
+          HaltingLCS.NativeStandaloneCVY.deterministic✝ ((HaltingLCS.NativeStandaloneCVY.numericFieldHonest S t) a))
+        fun t =>
+        HaltingLCS.NativeStandaloneCVY.deterministic✝ ((HaltingLCS.NativeStandaloneCVY.numericBitHonest t) a)) =
+    0
+'HaltingLCS.NativeStandaloneCVY.emitted_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCVY.numericBit_at {n : ℕ} (i : Fin n) :
+  HaltingLCS.NativeStandaloneCVY.numericBitHonest ((fun i => HaltingLCS.NativeCVYPackets.bobBitID ↑i) i) =
+    LinearMap.proj i
+'HaltingLCS.NativeStandaloneCVY.numericBit_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCVY.tests_polynomial :
+  ∃ P,
+    ∀ (w : List HaltingLCS.NativeRootMassArithmetic.Fraction),
+      (HaltingLCS.NativeStandaloneCVY.compile w).2.length ≤
+        Polynomial.eval (Turing.MultiTapeTM.encUnary w.length).length P
+'HaltingLCS.NativeStandaloneCVY.tests_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeStandaloneCVYResources, NativeCorollaryAlgorithmTables, NativeStandaloneCodeEmitter
+HaltingLCS.NativeStandaloneCVY.dimensions_logarithmic (w : List HaltingLCS.NativeRootMassArithmetic.Fraction)
+  (h : 0 < w.length) (p : HaltingLCS.NativeCodeFourierTickets.Packet)
+  (hp : p ∈ (HaltingLCS.NativeStandaloneCVY.compile w).2) :
+  p.2.1.2.2.1 ≤ 3168 * Nat.clog 2 (w.length + 1) ∧
+    p.2.1.2.1 ≤ 3168 * Nat.clog 2 (w.length + 1) ∧ p.2.1.2.2.2 ≤ 3168 * Nat.clog 2 (w.length + 1)
+'HaltingLCS.NativeStandaloneCVY.dimensions_logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCVY.catalogue_lengths (w : List HaltingLCS.NativeRootMassArithmetic.Fraction) :
+  (HaltingLCS.NativeStandaloneCVY.aliceCatalogue w).length = (HaltingLCS.NativeStandaloneCVY.compile w).2.length ∧
+    (HaltingLCS.NativeStandaloneCVY.bobCatalogue w).length =
+      w.length + (HaltingLCS.NativeStandaloneCVY.compile w).2.length
+'HaltingLCS.NativeStandaloneCVY.catalogue_lengths' depends on axioms: [propext, Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm_explicit_tables :
+  ∃ f,
+    Turing.MultiTapeTM.ComputableInPolyTime f
+        (Turing.MultiTapeTM.encPair HaltingLCS.NativeTableSerializationPrimrec.eDesc Turing.MultiTapeTM.encBits)
+        HaltingLCS.NativeRowEmitter.tableEncoding ∧
+      ∃ gap,
+        0 < gap ∧
+          ∀ (p : Turing.MultiTapeTM.Universal.Desc × List Bool),
+            HaltingLCS.NativeHaltingLCSSpecification.Packed.BasePromise (HaltingLCS.NativeRowSyntax.baseArray (f p)) gap
+              (p.1.eval (List.map Bool.toNat p.2)).Dom
+'HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeEmitter.compile_polytime :
+  Turing.MultiTapeTM.ComputableInPolyTime HaltingLCS.NativeStandaloneCodeEmitter.compile
+    HaltingLCS.NativeRootKernelChecks.encInput HaltingLCS.NativeStandaloneCodeEmitter.encOutput
+'HaltingLCS.NativeStandaloneCodeEmitter.compile_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit imports: NativeStandaloneCodeInput, NativeStandaloneCodeSelectedFidelity, NativeNumericLegalGame
+HaltingLCS.NativeStandaloneCodeInput.stability_for_original (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) {D : Type} [Fintype D]
+  [DecidableEq D] [Nonempty D]
+  (U : (HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).Gen → ↥(unitary (Matrix D D ℂ))) :
+  ∃ π,
+    (Papers.LowTotalDegree.BCSHalting.CVY.bitRealExpect (HaltingLCS.NativeStandaloneCodeInput.originalLaw x hsum)
+        fun j =>
+        Papers.LowTotalDegree.BCSHalting.CVYBase.hsSq
+          (↑(U ((HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).designated j)) -
+            ↑(π
+                (Multiplicative.ofAdd
+                  (HaltingLCS.NativeActualRootHonestLinear.label (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x)
+                    j))))) ≤
+      2 * Papers.LowTotalDegree.BCSHalting.HaltingLCSCodePresentation.absoluteConstant *
+        Papers.LowTotalDegree.BCSHalting.HaltingLCSCodeNamedPresentation.realExpect
+          (HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).relatorLaw fun w =>
+          Papers.LowTotalDegree.BCSHalting.CVYBase.hsSq
+            (↑(Papers.LowTotalDegree.BCSHalting.CVYFullWordWalk.eval U w) - 1)
+'HaltingLCS.NativeStandaloneCodeInput.stability_for_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCodeInput.ambient_exact (x : HaltingLCS.NativeRootKernelChecks.Input) :
+  HaltingLCS.NativeActualRootHonestLinear.ambientWidth (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x) = x.1
+'HaltingLCS.NativeStandaloneCodeInput.ambient_exact' depends on axioms: [propext]
+HaltingLCS.NativeStandaloneCodeInput.label_exact (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (i : Fin (HaltingLCS.NativeRootKernelChecks.labels (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x)).length) :
+  HaltingLCS.NativeActualRootHonestLinear.label (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x) i =
+    HaltingLCS.NativeBinarySelection.rowVec
+      (HaltingLCS.NativeActualRootHonestLinear.ambientWidth (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x))
+      (x.2.get (Fin.cast ⋯ i)).1
+'HaltingLCS.NativeStandaloneCodeInput.label_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.additive_group (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) :
+  ∃ e,
+    ∀
+      (s :
+        Papers.LowTotalDegree.BCSHalting.HaltingLCSCodeNamedPresentation.Generator
+          (HaltingLCS.NativeCodeExtras.labels
+            (HaltingLCS.NativeCompleteHonestCatalogue.emit
+                (HaltingLCS.NativeCompleteHonestCatalogue.data
+                  (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x))).2)),
+      e (PresentedGroup.of s) =
+        Multiplicative.ofAdd
+          (Papers.LowTotalDegree.BCSHalting.HaltingLCSCodeNamedPresentation.generatorLabel
+            (HaltingLCS.NativeCodeExtras.labels
+              (HaltingLCS.NativeCompleteHonestCatalogue.emit
+                  (HaltingLCS.NativeCompleteHonestCatalogue.data
+                    (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x))).2)
+            s)
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.additive_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator_injective (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) :
+  Function.Injective (HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator x hn hden hsum hwidth)
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_designated (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1)
+  (i : Fin (HaltingLCS.NativeRootKernelChecks.labels (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x)).length) :
+  HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator x hn hden hsum hwidth
+      ((HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).designated i) =
+    (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.1[↑i]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_designated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_label (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1)
+  (g : (HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).Gen)
+  (i :
+    Fin
+      (HaltingLCS.NativeCompleteHonestCatalogue.emit
+            (HaltingLCS.NativeCompleteHonestCatalogue.data
+              (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x))).2.1) :
+  HaltingLCS.NativeBinarySelection.bitValue
+      (HaltingLCS.NativeStandaloneCodeLabels.coordinate
+        (HaltingLCS.NativeCompleteHonestCatalogue.emit
+            (HaltingLCS.NativeCompleteHonestCatalogue.data (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x))).2
+        (HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator x hn hden hsum hwidth g) ↑i) =
+    (HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).label g i
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.emitted_expectation (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1)
+  (f : HaltingLCS.NativeCodeExtras.Word → ℚ) :
+  ↑(HaltingLCS.NativeCodeWeightedJoin.expect f (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.2) =
+    Papers.LowTotalDegree.BCSHalting.HaltingLCSCodeNamedPresentation.realExpect
+      (HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).relatorLaw fun z =>
+      ↑(f
+          (List.map
+            (Prod.map (HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator x hn hden hsum hwidth) id) z))
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.emitted_expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_mass_normalized (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) :
+  HaltingLCS.NativeCodeWeightedJoin.totalMass (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.2 = 1
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_mass_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_length (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (a : HaltingLCS.NativeCodeExtras.WordTicket) (ha : a ∈ (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.2) :
+  List.length a.1 ≤ 4
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_positive (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2) (a : HaltingLCS.NativeCodeExtras.WordTicket)
+  (ha : a ∈ (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.2) : 0 < HaltingLCS.NativeCodeWeightedJoin.value a
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_legal_value_eq
+  (L : List HaltingLCS.NativeGridFeasibility.LiteralWire.Row) (hL : 0 < L.length) :
+  QuantumParallelRepetition.entangledValue (HaltingLCS.NativeGridFeasibility.LiteralWire.numericGame L hL) =
+    QuantumParallelRepetition.entangledValue (HaltingLCS.NativeGridFeasibility.LiteralWire.legalGame L hL)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_legal_value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_perfect_iff_legal
+  (L : List HaltingLCS.NativeGridFeasibility.LiteralWire.Row) (hL : 0 < L.length) :
+  (∃ T, T.winProbability = 1) ↔ ∃ T, T.winProbability = 1
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_perfect_iff_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector, NativeStandaloneCodeResources, NativeStandaloneCodeOperational
+Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector.predictable_vector_parameterized {F D : Type} [Field F]
+  [Fintype F] [DecidableEq F] [Fintype D] [DecidableEq D] [Nonempty D] {m d : ℕ} {U : Type} [Fintype U] (hm : 0 < m)
+  (hq : 3200 * (d + 1) ≤ Fintype.card F ∨ 8 * (m + 1) * (d + 1) ^ 2 ≤ Fintype.card F)
+  (A : Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.Line F m → Cslib.Quantum.POVM U D)
+  (p : Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.Line F m → U → Polynomial F)
+  (hp : ∀ (l : Papers.LowTotalDegree.BCSHalting.LocalVerifierSampler.Line F m) (u : U), (p l u).natDegree ≤ d) {β : ℝ}
+  (he :
+    Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector.quadraticDefect hm
+        (Papers.LowTotalDegree.BCSHalting.CVY.bitLinePOVM hm A p) 1 <
+      Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector.threshold β) :
+  ∃ u,
+    ‖u‖ = 1 ∧
+      1 -
+          ∑ x,
+            Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector.maxProb
+                (Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector.conditionalPoint hm
+                  (Papers.LowTotalDegree.BCSHalting.CVY.bitLinePOVM hm A p) x)
+                u /
+              ↑(Fintype.card (Fin m → F)) <
+        β
+'Papers.LowTotalDegree.BCSHalting.HaltingLCSTraceVector.predictable_vector_parameterized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeResources.bit_length_polynomial :
+  ∃ P,
+    ∀ (x : HaltingLCS.NativeRootKernelChecks.Input),
+      (HaltingLCS.NativeStandaloneCodeEmitter.encOutput (HaltingLCS.NativeStandaloneCodeEmitter.compile x)).length ≤
+        Polynomial.eval (HaltingLCS.NativeRootKernelChecks.encInput x).length P
+'HaltingLCS.NativeStandaloneCodeResources.bit_length_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeResources.relator_count_polynomial :
+  ∃ P,
+    ∀ (x : HaltingLCS.NativeRootKernelChecks.Input),
+      (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.2.length ≤
+        Polynomial.eval (HaltingLCS.NativeRootKernelChecks.encInput x).length P
+'HaltingLCS.NativeStandaloneCodeResources.relator_count_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeResources.original_name_count_polynomial :
+  ∃ P,
+    ∀ (x : HaltingLCS.NativeRootKernelChecks.Input),
+      (HaltingLCS.NativeStandaloneCodeEmitter.compile x).1.2.length ≤
+        Polynomial.eval (HaltingLCS.NativeRootKernelChecks.encInput x).length P
+'HaltingLCS.NativeStandaloneCodeResources.original_name_count_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeStandaloneCodeOperational.wireLaw_exact (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) :
+  HaltingLCS.NativeStandaloneCodeOperational.wireLaw x hn hden hsum hwidth =
+    PMF.map
+      (fun r =>
+        List.map (Prod.map (HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator x hn hden hsum hwidth) id)
+          r)
+      (HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).relatorLaw
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCodeOperational.wireLaw_full (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1)
+  (r : HaltingLCS.NativeCodeExtras.Word) :
+  r ∈ (HaltingLCS.NativeStandaloneCodeOperational.wireLaw x hn hden hsum hwidth).support ↔
+    r ∈ List.map Prod.fst (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.2
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCodeOperational.wireLaw_rational (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) :
+  Papers.LowTotalDegree.BCSHalting.CVY.Weighted.HasRationalMass
+    (HaltingLCS.NativeStandaloneCodeOperational.wireLaw x hn hden hsum hwidth)
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeStandaloneCodeOperational.compiled_word_honest (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) {A : Type} [Group A]
+  (ρ :
+    Multiplicative
+        (Papers.LowTotalDegree.BCSHalting.CVYBase.Binary
+          (HaltingLCS.NativeActualRootHonestLinear.ambientWidth
+            (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x))) →*
+      A)
+  (r : HaltingLCS.NativeCodeExtras.WordTicket) (hr : r ∈ (HaltingLCS.NativeStandaloneCodeEmitter.compile x).2.2) :
+  Papers.LowTotalDegree.BCSHalting.CVYFullWordWalk.eval
+      (fun a => ρ (Multiplicative.ofAdd (HaltingLCS.NativeStandaloneCodeOperational.wireLabel x a))) r.1 =
+    1
+'HaltingLCS.NativeStandaloneCodeOperational.compiled_word_honest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Audit imports: NativeStandaloneCodeWireStability, NativeCorollaryMIP
+HaltingLCS.NativeStandaloneCodeWireStability.stability_on_wire (x : HaltingLCS.NativeRootKernelChecks.Input)
+  (hn : 0 < x.2.length) (hden : ∀ r ∈ x.2, 0 < r.2.2)
+  (hsum : (List.map (fun t => HaltingLCS.NativeKernelRealDrawLaw.value t.2) x.2).sum = 1)
+  (hwidth : ∀ r ∈ HaltingLCS.NativeRootKernelChecks.labels x, List.length r = x.1) {D : Type} [Fintype D]
+  [DecidableEq D] [Nonempty D]
+  (U : HaltingLCS.NativeCodeExtras.Gen → ↥HaltingLCS.NativeStandaloneCodeWireStability.Unitary) :
+  ∃ π,
+    (Papers.LowTotalDegree.BCSHalting.CVY.bitRealExpect (HaltingLCS.NativeStandaloneCodeInput.originalLaw x hsum)
+        fun i =>
+        Papers.LowTotalDegree.BCSHalting.CVYBase.hsSq
+          (↑(U
+                (HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator x hn hden hsum hwidth
+                  ((HaltingLCS.NativeStandaloneCodeInput.selectedModel x hn hden hsum hwidth).designated i))) -
+            ↑(π
+                (Multiplicative.ofAdd
+                  (HaltingLCS.NativeActualRootHonestLinear.label (HaltingLCS.NativeStandaloneLawSmoothing.smoothInput x)
+                    i))))) ≤
+      2 * Papers.LowTotalDegree.BCSHalting.HaltingLCSCodePresentation.absoluteConstant *
+        Papers.LowTotalDegree.BCSHalting.HaltingLCSCodeNamedPresentation.realExpect
+          (HaltingLCS.NativeStandaloneCodeOperational.wireLaw x hn hden hsum hwidth)
+          (HaltingLCS.NativeStandaloneCodeWireStability.defect U)
+'HaltingLCS.NativeStandaloneCodeWireStability.stability_on_wire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRoundConstantGap {P : List Bool → Prop}
+  (hP : REPred P) : HaltingLCS.NativeMIPFairGame.MIPStarOneRoundConstantGap P
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRoundConstantGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HaltingLCS.NativeHaltingLCSSpecification.Packed.lower_gap_protocol {P : List Bool → Prop} (hP : REPred P) :
+  ∃ W gap,
+    0 < gap ∧
+      (∃ c d,
+          ∀ (w : HaltingLCS.NativeMIPVerifierCode.Input), W.questionBits w ≤ c + d * Nat.clog 2 (List.length w + 2)) ∧
+        (∀ (w : HaltingLCS.NativeMIPVerifierCode.Input), W.answerBits w = 2) ∧
+          ∀ (w : List Bool),
+            (P w → ∃ S₀, HaltingLCS.NativeMIPFairGame.score (HaltingLCS.NativeMIPFairGame.data W w) S₀ = 1) ∧
+              (¬P w → HaltingLCS.NativeMIPFairGame.value (HaltingLCS.NativeMIPFairGame.data W w) ≤ 1 - gap / 2)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lower_gap_protocol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COROLLARY_REPLAY_REBUILT 0; CHECKPOINT_VERIFIED 288; AUDIT_BATCHED
+FULL_COROLLARY_AUDIT_PASS config=0608b0931a9b26a6fd443c1a8aba9ab551d2eaa4cdd81af77c165eec69fb3a7d closure=b5a63c740520b6d618541ae9992d45b1ed09590e53e0a359c43b20e7cb50b818 endpoints=90 fresh_modules=288

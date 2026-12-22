@@ -1,0 +1,3 @@
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.cor_mip_short_protocol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

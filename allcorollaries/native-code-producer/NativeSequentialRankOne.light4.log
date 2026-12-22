@@ -1,0 +1,7 @@
+'HaltingLCS.NativeSequentialUnitaryDensity.rankOneDensity_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.rankOneDensity_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.rankOne_score' depends on axioms: [propext, Classical.choice, Quot.sound]

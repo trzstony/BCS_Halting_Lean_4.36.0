@@ -1,0 +1,3 @@
+'HaltingLCS.NativeStandaloneCodeEmitter.positive_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeEmitter.compile_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeEmitter.designatedNames_get' depends on axioms: [propext, Quot.sound]

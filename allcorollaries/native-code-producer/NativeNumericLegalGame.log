@@ -1,0 +1,6 @@
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_legal_value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_perfect_iff_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

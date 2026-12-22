@@ -1,0 +1,5 @@
+'HaltingLCS.NativeStandaloneCodeLaw.identified_ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.fourier_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.completed_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.rows_mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.rows_length' depends on axioms: [propext, Classical.choice, Quot.sound]

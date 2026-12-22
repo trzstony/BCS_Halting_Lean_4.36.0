@@ -1,0 +1,3 @@
+'HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_to_oneRound_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

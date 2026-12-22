@@ -1,0 +1,318 @@
+Pinned toolchain: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+478436052b094d8e9b2c9aae1acc2e8789551f2856d6902c2587be7d0c18cdb4  ../Halting-LCS.tex
+b0df67ee404977ed75c3d7b36f666f28bc39b79cbbf1ce22cea16c07ce2f690c  ../prior/formal/lake-manifest.json
+
+Replaying NativeStableRootCodeTransport
+'HaltingLCS.NativeStableRootCode.transportGen_designated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStableRootCode.transportGen_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPacketCoreLaw
+'HaltingLCS.NativeActualPacketCoreLaw.actual_packet_core_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualReadyKeys
+'HaltingLCS.NativeActualReadyKeys.ready_typedKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualRootModel
+'HaltingLCS.NativeActualRootModel.core_from_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualRootModel.model_from_actual_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualRootSelectedModel
+'HaltingLCS.NativeActualRootSelectedModel.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualRootSelectedProjections
+'HaltingLCS.NativeActualRootSelectedProjections.genEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualRootSelectedProjections.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualRootSelectedProjections.designated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualRootSelectedProjections.designated_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeActualRootSelectedProjections.ticketTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualRootSelectedProjections.relatorLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPairedInputs
+'HaltingLCS.NativeActualPairedInputs.fractions_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedInputs.fractions_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedInputs.label_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedInputs.fraction_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPairedCoordinates
+'HaltingLCS.NativeActualPairedCoordinates.installation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedCoordinates.labels_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedCoordinates.masses_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPairedModels
+'HaltingLCS.NativeActualPairedModels.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedModels.rootModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPairedPacketPayload
+'HaltingLCS.NativeActualPairedCoordinates.root_packet_payload' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeActualPairedCoordinates.root_identify_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPairedReady
+'HaltingLCS.NativeActualPairedReady.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedReady.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedReady.extra_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeCompleteCatalogueWidths
+'HaltingLCS.NativeCompleteHonestCatalogue.ready_label_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeReadyFourierOccurrences
+'HaltingLCS.NativeReadyFourierOccurrences.occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeReadyFourierProjection
+'HaltingLCS.NativeReadyFourierOccurrences.completed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeFourierOccurrenceTransport
+'HaltingLCS.NativeActualPairedRootCode.transportOccurrences_completed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.map_relabel_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPairedOccurrences
+'HaltingLCS.NativeActualPairedOccurrences.occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedOccurrences.occurrenceGen_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedOccurrences.occurrenceGen_completed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Replaying NativeActualReadyProjectionData
+cumulative profiling times:
+	.olean serialization 16.4ms
+	attribute application 189ms
+	compilation (IR) 1.73ms
+	compilation (LCNF base) 60.5ms
+	compilation (LCNF impure) 7.16ms
+	compilation (LCNF mono) 18.3ms
+	congr simp thm 23.1ms
+	declTypeLinter 4.29ms
+	elaboration 228ms
+	fix level params 0.316ms
+	instantiate metavars 0.0752ms
+	interpretation 3.2ms
+	let-to-have transformation 0.164ms
+	linting 63.6ms
+	module linting 0.188ms
+	parsing 3.05ms
+	process pre-definitions 7.49ms
+	share common exprs 1.38ms
+	simp 0.63ms
+	tacticAnalysis 2.85ms
+	type checking 30.4ms
+	typeclass inference 102ms
+
+Replaying NativeActualPairedReadyProjection
+'HaltingLCS.NativeActualAllRootEvidence.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeActualPairedChartJoin
+type checking took 160ms
+type checking took 7.07s
+'HaltingLCS.NativeActualPairedChartJoin.runtimeEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 14.1s
+'HaltingLCS.NativeActualPairedChartJoin.joined_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedChartJoin.joined_designated' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 54.8ms
+	attribute application 226ms
+	compilation (IR) 2ms
+	compilation (LCNF base) 70.2ms
+	compilation (LCNF impure) 8.28ms
+	compilation (LCNF mono) 19.9ms
+	congr simp thm 77.2ms
+	declTypeLinter 15ms
+	elaboration 14.7s
+	fix level params 1.37ms
+	instantiate metavars 0.776ms
+	interpretation 12.9ms
+	let-to-have transformation 1.32ms
+	linting 221ms
+	module linting 0.489ms
+	parsing 19.7ms
+	process pre-definitions 23.2ms
+	share common exprs 6.2ms
+	simp 1.4ms
+	tactic execution 48.7ms
+	tacticAnalysis 8.83ms
+	type checking 7.39s
+	typeclass inference 209ms
+
+Replaying NativeActualPairedProjectionJoin
+'HaltingLCS.NativeActualPairedProjectionJoin.actualEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 108ms
+'HaltingLCS.NativeActualPairedProjectionJoin.law_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedProjectionJoin.name_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 13.7ms
+	attribute application 221ms
+	compilation (IR) 1.92ms
+	compilation (LCNF base) 64.1ms
+	compilation (LCNF impure) 8.65ms
+	compilation (LCNF mono) 21.3ms
+	declTypeLinter 10.2ms
+	elaboration 420ms
+	fix level params 0.552ms
+	instantiate metavars 0.187ms
+	interpretation 3.89ms
+	let-to-have transformation 0.377ms
+	linting 92.1ms
+	module linting 0.396ms
+	parsing 5.52ms
+	process pre-definitions 12.6ms
+	share common exprs 2.94ms
+	tactic execution 39.6ms
+	tacticAnalysis 4.58ms
+	type checking 16ms
+	typeclass inference 138ms
+
+Replaying NativeActualAllRootEvidence
+'HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeRuntimePresentationPositive
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_output_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.raw_presentation_finite_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.raw_occurrence_fullSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.raw_marker_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Replaying NativeRuntimePresentationDefect
+'HaltingLCS.NativeHaltingLCSSpecification.uniform_raw_occurrence_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Replaying NativeFinitePresentationAlphabet
+'HaltingLCS.NativeFinitePresentationAlphabet.liftWord_restore' does not depend on any axioms
+'HaltingLCS.NativeFinitePresentationAlphabet.liftRows_restore' depends on axioms: [propext, Quot.sound]
+
+Replaying NativeFinitePresentationModel
+'HaltingLCS.NativeFinitePresentationAlphabet.finite_assignment' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeFinitePresentationAlphabet.finite_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativeRuntimeFinitePresentation
+'HaltingLCS.NativeHaltingLCSSpecification.finite_alphabet_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.uniform_finite_alphabet_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Replaying NativeOccurrenceRationalLaw
+'HaltingLCS.NativeOccurrenceRationalLaw.wordLaw_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeOccurrenceRationalLaw.wordLaw_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeOccurrenceRationalLaw.wordLaw_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Replaying NativePresentationSupportComplexity
+'HaltingLCS.NativeHaltingLCSSpecification.presentation_with_inventory_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Replaying NativeRuntimeFiniteLaw
+'HaltingLCS.NativeHaltingLCSSpecification.finiteWeightedLaw_is_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.finiteWeightedLaw_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.uniform_finite_weighted_law_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.finite_relators_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.finite_marker_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Replaying NativeWeightedPresentationEndpoint
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_of_evidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Replaying NativeHaltingLCSVerified
+'HaltingLCS.NativeHaltingLCSSpecification.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Final statement and dependency audit
+def HaltingLCS.NativeHaltingLCSSpecification.Correct : (HaltingLCS.NativeActualRootPackets.RawInput →
+    List HaltingLCS.NativeRowSyntax.FinalWord) →
+  Prop :=
+fun f =>
+  Turing.MultiTapeTM.ComputableInPolyTime f HaltingLCS.NativeActualRootPackets.encRaw
+      (Turing.MultiTapeTM.encList HaltingLCS.NativeRowEmitter.finalEncoding) ∧
+    ∀ (p : HaltingLCS.NativeActualRootPackets.RawInput),
+      (∀ r ∈ f p, HaltingLCS.NativeFinalListGame.ValidEncodedRow r) ∧
+        ∃ (N : Nonempty (Fin (HaltingLCS.NativeHaltingLCSSpecification.Decoded (f p)).length)),
+          have x := N;
+          (HaltingLCS.NativeHaltingLCSSpecification.halts p →
+              ∃ d,
+                0 < d ∧
+                  Nonempty
+                    (HaltingLCS.Positive.LiteralSolution (HaltingLCS.NativeHaltingLCSSpecification.Decoded (f p)) d)) ∧
+            (¬HaltingLCS.NativeHaltingLCSSpecification.halts p →
+              QuantumParallelRepetition.entangledValue
+                  (HaltingLCS.NativeFinalListGame.game (HaltingLCS.NativeHaltingLCSSpecification.Decoded (f p))) ≤
+                9135 / 10000)
+def HaltingLCS.NativeHaltingLCSSpecification.WeightedPresentationSpec : {nq ns : ℕ} →
+  {eq : ↑HaltingLCS.BinaryPairedPrefix.States ≃ Fin nq} →
+    {es : HaltingLCS.BinaryUniversalPrefix.Tape ≃ Fin ns} →
+      ((p : HaltingLCS.NativeActualRootPackets.RawInput) →
+          HaltingLCS.NativeHaltingLCSSpecification.RuntimeEvidence eq es p) →
+        Prop :=
+fun {nq ns} {eq} {es} evidence =>
+  Turing.MultiTapeTM.ComputableInPolyTime
+      (fun p =>
+        (HaltingLCS.NativeFinitePresentationAlphabet.supportNames
+            (HaltingLCS.NativeHaltingLCSSpecification.outputData eq es p),
+          HaltingLCS.NativeHaltingLCSSpecification.outputData eq es p))
+      HaltingLCS.NativeActualRootPackets.encRaw
+      (Turing.MultiTapeTM.encPair (Turing.MultiTapeTM.encList HaltingLCS.NativeCodeScopedTags.encName)
+        HaltingLCS.NativeCodeJoinedEmitter.encOutput) ∧
+    ∃ δ,
+      0 < δ ∧
+        ∀ (p : HaltingLCS.NativeActualRootPackets.RawInput),
+          let X := HaltingLCS.NativeHaltingLCSSpecification.outputData eq es p;
+          have ν := HaltingLCS.NativeHaltingLCSSpecification.finiteWeightedLaw (evidence p);
+          Papers.LowTotalDegree.BCSHalting.CVY.Weighted.HasRationalMass ν ∧
+            (∀
+                (w :
+                  HaltingLCS.NativeCodeWeightedJoin.Word
+                    (HaltingLCS.NativeFinitePresentationAlphabet.Alphabet
+                      (HaltingLCS.NativeHaltingLCSSpecification.outputData eq es p))),
+                w ∈ ν.support ↔ w ∈ List.map Prod.fst (HaltingLCS.NativeFinitePresentationAlphabet.liftRows X)) ∧
+              (∀ w ∈ ν.support, List.length w ≤ 5) ∧
+                (∃ a, HaltingLCS.NativeFinitePresentationAlphabet.liftMarker X = [(a, false)]) ∧
+                  (HaltingLCS.NativeHaltingLCSSpecification.halts p →
+                      ∃ G x,
+                        ∃ (_ : Finite G),
+                          ∃ f,
+                            Function.Surjective ⇑f ∧ f (HaltingLCS.NativeHaltingLCSSpecification.finiteMarker p) ≠ 1) ∧
+                    (¬HaltingLCS.NativeHaltingLCSSpecification.halts p →
+                      ∀ {D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [Nonempty D]
+                        (u : HaltingLCS.NativeFinitePresentationAlphabet.Alphabet X → ↥(unitary (Matrix D D ℂ))),
+                        1 / 2 ≤
+                            Papers.LowTotalDegree.BCSHalting.SlofstraSixRows.hsDistance
+                              (Papers.LowTotalDegree.BCSHalting.HaltingGroupWitness.value u
+                                (HaltingLCS.NativeFinitePresentationAlphabet.liftMarker X))
+                              1 →
+                          δ ≤
+                            Papers.LowTotalDegree.BCSHalting.HaltingLCSCodeNamedPresentation.realExpect ν fun w =>
+                              Papers.LowTotalDegree.BCSHalting.SlofstraSixRows.hsDistance
+                                  (Papers.LowTotalDegree.BCSHalting.HaltingGroupWitness.value u w) 1 ^
+                                2)
+def HaltingLCS.NativeActualRootPackets.encRaw : HaltingLCS.NativeActualRootPackets.RawInput ↪ List Bool :=
+Turing.MultiTapeTM.encPair Turing.MultiTapeTM.encNat Turing.MultiTapeTM.encNat
+'HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+FINAL_AUDIT_PASS: exact three standard axioms on all three endpoints.

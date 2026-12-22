@@ -1,0 +1,1203 @@
+# Successful strict build evidence for the final replay
+# 288 freshly checked project/port modules: 4 from the exact matching provisional
+# pass, 250 before a local lint-only correction, and 34 after that correction.
+# Every completed artifact's content and transitive key are independently validated
+# by the grouped endpoint audit. The correction at NativeBasisParametricReplacement
+# followed the 254 earlier commits, and changes no Lean statement or proof.
+# Configuration SHA-256: 0608b0931a9b26a6fd443c1a8aba9ab551d2eaa4cdd81af77c165eec69fb3a7d
+# Final source closure SHA-256: b5a63c740520b6d618541ae9992d45b1ed09590e53e0a359c43b20e7cb50b818
+# This ledger includes only successful strict project/port module jobs,
+# not rejected attempts, the endpoint audit, or a cold build of Lean/Mathlib.
+Replaying NativeRuntimeToHaltingLCS (native-code-producer/NativeRuntimeToHaltingLCS.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.compiler_correct_of_runtimeEvidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.exists_compiler_of_runtimeEvidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativePairedRuntimeBridge (native-code-producer/NativePairedRuntimeBridge.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.outputData_eq_assemble' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.runtimeEvidence_of_components' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeActualPairedCertificate (native-code-producer/NativeActualPairedCertificate.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.paired_register_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.paired_join_input_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.pairedComponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.paired_exact_marker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.runtimeEvidence_of_pairedCertificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeActualPairedInputs (native-code-producer/NativeActualPairedInputs.lean)
+'HaltingLCS.NativeActualPairedInputs.fractions_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedInputs.fractions_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedInputs.label_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedInputs.fraction_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeActualPairedCoordinates (native-code-producer/NativeActualPairedCoordinates.lean)
+'HaltingLCS.NativeActualPairedCoordinates.installation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedCoordinates.labels_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedCoordinates.masses_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeActualPairedRootCode (native-code-producer/NativeActualPairedRootCode.lean)
+'HaltingLCS.NativeActualPairedRootCode.scoped_code_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.FourierOccurrences.ofNormalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.codeRows_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.pairedRootPacket_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.paired_scope_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.pairedCodeWireOfCharts_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.pairedRootCodeCertificate_of_occurrences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeActualPairedChartJoin (native-code-producer/NativeActualPairedChartJoin.lean)
+type checking took 160ms
+type checking took 7.6s
+'HaltingLCS.NativeActualPairedChartJoin.runtimeEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 15.1s
+'HaltingLCS.NativeActualPairedChartJoin.joined_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedChartJoin.joined_designated' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 55.7ms
+	attribute application 236ms
+	compilation (IR) 2.04ms
+	compilation (LCNF base) 73.1ms
+	compilation (LCNF impure) 8.62ms
+	compilation (LCNF mono) 24.3ms
+	congr simp thm 54.1ms
+	declTypeLinter 71.5ms
+	elaboration 15.8s
+	fix level params 1.29ms
+	instantiate metavars 0.92ms
+	interpretation 14.8ms
+	let-to-have transformation 1.44ms
+	linting 407ms
+	module linting 2.58ms
+	parsing 22.5ms
+	process pre-definitions 25ms
+	share common exprs 6.33ms
+	simp 3.3ms
+	tactic execution 50.9ms
+	tacticAnalysis 14.4ms
+	type checking 7.94s
+	typeclass inference 238ms
+Replaying NativeActualPairedPacketPayload (native-code-producer/NativeActualPairedPacketPayload.lean)
+'HaltingLCS.NativeActualPairedCoordinates.root_packet_payload' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeActualPairedCoordinates.root_identify_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeReadyFourierOccurrences (native-code-producer/NativeReadyFourierOccurrences.lean)
+'HaltingLCS.NativeReadyFourierOccurrences.occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFourierOccurrenceTransport (native-code-producer/NativeFourierOccurrenceTransport.lean)
+'HaltingLCS.NativeActualPairedRootCode.transportOccurrences_completed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeActualPairedRootCode.map_relabel_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeActualPairedOccurrences (native-code-producer/NativeActualPairedOccurrences.lean)
+'HaltingLCS.NativeActualPairedOccurrences.occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedOccurrences.occurrenceGen_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedOccurrences.occurrenceGen_completed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeActualReadyProjectionData (native-code-producer/NativeActualReadyProjectionData.lean)
+cumulative profiling times:
+	.olean serialization 19.2ms
+	attribute application 218ms
+	compilation (IR) 1.81ms
+	compilation (LCNF base) 68.7ms
+	compilation (LCNF impure) 7.51ms
+	compilation (LCNF mono) 19.5ms
+	congr simp thm 29.5ms
+	declTypeLinter 5.05ms
+	elaboration 233ms
+	fix level params 0.233ms
+	instantiate metavars 0.0587ms
+	interpretation 3.41ms
+	let-to-have transformation 0.175ms
+	linting 80.9ms
+	module linting 0.252ms
+	parsing 3.04ms
+	process pre-definitions 8.44ms
+	share common exprs 1.45ms
+	simp 0.675ms
+	tacticAnalysis 2.98ms
+	type checking 36.5ms
+	typeclass inference 104ms
+Replaying NativeActualPairedProjectionJoin (native-code-producer/NativeActualPairedProjectionJoin.lean)
+'HaltingLCS.NativeActualPairedProjectionJoin.actualEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 126ms
+'HaltingLCS.NativeActualPairedProjectionJoin.law_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedProjectionJoin.name_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 12.6ms
+	attribute application 236ms
+	compilation (IR) 2.05ms
+	compilation (LCNF base) 76.5ms
+	compilation (LCNF impure) 7.69ms
+	compilation (LCNF mono) 22.1ms
+	declTypeLinter 6.17ms
+	elaboration 388ms
+	fix level params 0.461ms
+	instantiate metavars 0.205ms
+	interpretation 3.73ms
+	let-to-have transformation 0.349ms
+	linting 101ms
+	module linting 0.132ms
+	parsing 5.24ms
+	process pre-definitions 14.4ms
+	share common exprs 3.07ms
+	tactic execution 46ms
+	tacticAnalysis 4.16ms
+	type checking 19.9ms
+	typeclass inference 134ms
+Replaying NativeReadyFourierProjection (native-code-producer/NativeReadyFourierProjection.lean)
+'HaltingLCS.NativeReadyFourierOccurrences.completed_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeActualPairedReady (native-code-producer/NativeActualPairedReady.lean)
+'HaltingLCS.NativeActualPairedReady.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedReady.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedReady.extra_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeActualPairedModels (native-code-producer/NativeActualPairedModels.lean)
+'HaltingLCS.NativeActualPairedModels.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeActualPairedModels.rootModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeActualPairedReadyProjection (native-code-producer/NativeActualPairedReadyProjection.lean)
+'HaltingLCS.NativeActualAllRootEvidence.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeActualAllRootEvidence (native-code-producer/NativeActualAllRootEvidence.lean)
+'HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeRuntimePresentationDefect (native-code-producer/NativeRuntimePresentationDefect.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.uniform_raw_occurrence_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeFinitePresentationModel (native-code-producer/NativeFinitePresentationModel.lean)
+'HaltingLCS.NativeFinitePresentationAlphabet.finite_assignment' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeFinitePresentationAlphabet.finite_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeRuntimePresentationPositive (native-code-producer/NativeRuntimePresentationPositive.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_output_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.raw_presentation_finite_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.raw_occurrence_fullSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.raw_marker_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeRuntimeFinitePresentation (native-code-producer/NativeRuntimeFinitePresentation.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.finite_alphabet_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.uniform_finite_alphabet_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOccurrenceRationalLaw (native-code-producer/NativeOccurrenceRationalLaw.lean)
+'HaltingLCS.NativeOccurrenceRationalLaw.wordLaw_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeOccurrenceRationalLaw.wordLaw_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeOccurrenceRationalLaw.wordLaw_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativePresentationSupportComplexity (native-code-producer/NativePresentationSupportComplexity.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.presentation_with_inventory_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeRuntimeFiniteLaw (native-code-producer/NativeRuntimeFiniteLaw.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.finiteWeightedLaw_is_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.finiteWeightedLaw_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.uniform_finite_weighted_law_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.finite_relators_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.finite_marker_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeWeightedPresentationEndpoint (native-code-producer/NativeWeightedPresentationEndpoint.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_of_evidence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeHaltingLCSVerified (native-code-producer/NativeHaltingLCSVerified.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.weighted_presentation_verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryBaseSerializer (native-code-producer/NativeCorollaryBaseSerializer.lean)
+'HaltingLCS.NativeLocalTemplates.compileCompactBase_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeLocalTemplates.compileCompactBase_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryUnamplifiedGap (native-code-producer/NativeCorollaryUnamplifiedGap.lean)
+'HaltingLCS.NativeBasisParametricJoint.uniform_native_nonperiodic_active_base_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryUnamplifiedPacked (native-code-producer/NativeCorollaryUnamplifiedPacked.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryAlgorithm (native-code-producer/NativeCorollaryAlgorithm.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGridLiteralWire (native-code-producer/NativeGridLiteralWire.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.weight_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.payoff_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGridFeasibility (native-code-producer/NativeGridFeasibility.lean)
+'HaltingLCS.NativeGridFeasibility.feasibility_iff_all_grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGridResidual (native-code-producer/NativeGridResidual.lean)
+'HaltingLCS.NativeGridFeasibility.Expr.rational_feasibility_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridEnumeration (native-code-producer/NativeGridEnumeration.lean)
+Replaying NativeGridProgram (native-code-producer/NativeGridProgram.lean)
+Replaying NativeGridWeightCode (native-code-producer/NativeGridWeightCode.lean)
+Replaying NativeGridLiteralNumericGame (native-code-producer/NativeGridLiteralNumericGame.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.predicate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGridLiteralIncidence (native-code-producer/NativeGridLiteralIncidence.lean)
+Replaying NativeIncidencePullback (native-code-producer/NativeIncidencePullback.lean)
+'HaltingLCS.IncidencePullback.value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBoundedStrategyReindex (native-code-producer/NativeBoundedStrategyReindex.lean)
+'HaltingLCS.NativeBoundedStrategyReindex.changeBasis_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMatrixInclusion (native-code-producer/NativeMatrixInclusion.lean)
+Replaying NativeBoundedStrategyPadding (native-code-producer/NativeBoundedStrategyPadding.lean)
+'HaltingLCS.NativeBoundedStrategyPadding.finPad_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStrategyAtDimension (native-code-producer/NativeStrategyAtDimension.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.fixedStrategy_of_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeHaltingDecisionCore (native-code-producer/NativeHaltingDecisionCore.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.halts_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.halts_not_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.operator_promise_reHard_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeHaltingLCSComputability (native-code-producer/NativeHaltingLCSComputability.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.compiler_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeSharedStateBoundReduction (native-code-producer/NativeSharedStateBoundReduction.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.no_computable_bound_of_bounded_infeasible_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeBoundedSuccessPadding (native-code-producer/NativeBoundedSuccessPadding.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.boundedSuccess_iff_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.not_boundedSuccess_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridLiteralTransport (native-code-producer/NativeGridLiteralTransport.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.rawWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.support_predicate_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.origToNumeric_win' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numericToOrig_win' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.boundedSuccess_iff_numeric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeNumericOperatorComplete (native-code-producer/NativeNumericOperatorComplete.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.operator_numericPerfect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeNumericPromiseHardness (native-code-producer/NativeNumericPromiseHardness.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_promise_reHard_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeIndexedDataCore (native-code-producer/NativeIndexedDataCore.lean)
+Replaying NativeIndexedDataWeights (native-code-producer/NativeIndexedDataWeights.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.IndexedData.total_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying MIPRE.Tactics (prior/vidick-value-port/MIPRE/Tactics.lean)
+Replaying MIPRE.Foundations.ValueApprox.RawInt (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawInt.lean)
+prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawInt.lean:8:0: warning: 
+'Mathlib.Data.Complex.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.Basic
+Replaying MIPRE.Foundations.Games (native-code-producer/decision-port-source/MIPRE/Foundations/Games.lean)
+native-code-producer/decision-port-source/MIPRE/Foundations/Games.lean:749:59: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+native-code-producer/decision-port-source/MIPRE/Foundations/Games.lean:769:80: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Replaying MIPRE.Foundations.ValueApprox (prior/vidick-value-port/MIPRE/Foundations/ValueApprox.lean)
+Replaying MIPRE.Foundations.ValueApprox.Cayley (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Cayley.lean)
+Replaying MIPRE.Foundations.ValueApprox.Projective (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Projective.lean)
+Replaying MIPRE.Foundations.ValueApprox.Gaussian (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Gaussian.lean)
+Replaying MIPRE.Foundations.ValueApprox.Norms (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Norms.lean)
+prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Norms.lean:241:87: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Norms.lean:248:21: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+Replaying MIPRE.Foundations.ValueApprox.Dense (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Dense.lean)
+Replaying MIPRE.Foundations.ValueApprox.Strategy (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/Strategy.lean)
+Replaying MIPRE.Foundations.GameTransport (prior/vidick-value-port/MIPRE/Foundations/GameTransport.lean)
+Replaying MIPRE.HaltingGameValue (prior/vidick-value-port/MIPRE/HaltingGameValue.lean)
+prior/vidick-value-port/MIPRE/HaltingGameValue.lean:156:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+prior/vidick-value-port/MIPRE/HaltingGameValue.lean:163:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Replaying MIPRE.Foundations.GameDescription (prior/vidick-value-port/MIPRE/Foundations/GameDescription.lean)
+Replaying MIPRE.Foundations.ValueApprox.RawStrategy (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawStrategy.lean)
+Replaying MIPRE.Foundations.ValueApprox.RawSemantics (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawSemantics.lean)
+prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawSemantics.lean:62:6: warning: `div_left_inj'` has been deprecated: Use `div_left_inj₀` instead
+
+Hint: Replace the deprecated name:
+  div_left_inj'̵₀̲
+prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawSemantics.lean:224:18: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawSemantics.lean:226:18: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+Replaying MIPRE.Foundations.ValueApprox.RawComplete (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawComplete.lean)
+prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawComplete.lean:100:20: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Replaying MIPRE.Foundations.ValueApprox.RawPrimrec (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RawPrimrec.lean)
+Replaying MIPRE.Foundations.ValueApprox.RE (prior/vidick-value-port/MIPRE/Foundations/ValueApprox/RE.lean)
+Replaying NativeIndexedDataEncoding (native-code-producer/NativeIndexedDataEncoding.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.IndexedData.indexedAccepts_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying VidickGameValueBridge (prior/vidick-value-port/VidickGameValueBridge.lean)
+Replaying NativeIndexedDataSemidecision (native-code-producer/NativeIndexedDataSemidecision.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.IndexedData.value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeWireREComplete (native-code-producer/NativeWireREComplete.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.listed_wire_re_complete_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeTableInterpreterCodec (native-code-producer/NativeTableInterpreterCodec.lean)
+Replaying NativeGenericWireRecognition (native-code-producer/NativeGenericWireRecognition.lean)
+'HaltingLCS.GenericWire.rePred_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBitWireREComplete (native-code-producer/NativeBitWireREComplete.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.binary_wire_re_complete_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeMIPVerifierCode (native-code-producer/NativeMIPVerifierCode.lean)
+Replaying NativeTableSerializationPrimrec (native-code-producer/NativeTableSerializationPrimrec.lean)
+Replaying NativeMIPVerifierEffective (native-code-producer/NativeMIPVerifierEffective.lean)
+'HaltingLCS.NativeMIPVerifierCode.Verifier.accept_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptiveTranscriptCore (native-code-producer/NativeAdaptiveTranscriptCore.lean)
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.event_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.path_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptiveTranscript (native-code-producer/NativeAdaptiveTranscript.lean)
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.acceptedPaths_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeAdaptiveSparseEncoding (native-code-producer/NativeAdaptiveSparseEncoding.lean)
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.rawPaths_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.otherCoords_spec' depends on axioms: [propext, Quot.sound]
+Replaying NativeAdaptiveProgramData (native-code-producer/NativeAdaptiveProgramData.lean)
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.programData_comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.rawPaths_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeAdaptiveDataGeometry (native-code-producer/NativeAdaptiveDataGeometry.lean)
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.accepted_event_party' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.rawPath_step_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeMIPAdaptiveSyntax (native-code-producer/NativeMIPAdaptiveSyntax.lean)
+'HaltingLCS.NativeAdaptiveTranscript.ofOneRound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.ofOneRound_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMIPAdaptivePolynomial (native-code-producer/NativeMIPAdaptivePolynomial.lean)
+'HaltingLCS.NativeAdaptiveTranscript.ofOneRound_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialRawPath (native-code-producer/NativeSequentialRawPath.lean)
+'HaltingLCS.NativeSequentialRawPath.totalNumer_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialUnitaryDensity (native-code-producer/NativeSequentialUnitaryDensity.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.fixed_phase_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.strict_payoff_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeSequentialPathScore (native-code-producer/NativeSequentialPathScore.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.pathScore_rational_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeSequentialSparseLift (native-code-producer/NativeSequentialSparseLift.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.localLift_eq_projected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeSequentialRawPathSemantics (native-code-producer/NativeSequentialRawPathSemantics.lean)
+'HaltingLCS.NativeSequentialRawPath.runPath_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeSequentialRawPath.energy_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialRawUnitary (native-code-producer/NativeSequentialRawUnitary.lean)
+'HaltingLCS.NativeSequentialRawUnitary.isUnitaryRaw_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeSequentialRawUnitary.isUnitaryRaw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialRawCheck (native-code-producer/NativeSequentialRawCheck.lean)
+'HaltingLCS.NativeSequentialRawPath.check_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialRawWitness (native-code-producer/NativeSequentialRawWitness.lean)
+'HaltingLCS.NativeSequentialRawPath.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialRawScore (native-code-producer/NativeSequentialRawScore.lean)
+'HaltingLCS.NativeSequentialRawPath.pathScore_raw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialRawCertificate (native-code-producer/NativeSequentialRawCertificate.lean)
+'HaltingLCS.NativeSequentialRawPath.exists_check_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptiveRE (native-code-producer/NativeAdaptiveRE.lean)
+'HaltingLCS.NativeAdaptiveTranscript.adaptive_unitary_gap_subset_RE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeAdaptiveSparseSemantics (native-code-producer/NativeAdaptiveSparseSemantics.lean)
+'HaltingLCS.NativeAdaptiveTranscript.sparse_get' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptivePhysicalReindex (native-code-producer/NativeAdaptivePhysicalReindex.lean)
+'HaltingLCS.NativeAdaptiveTranscript.reindex_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.reindex_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.eventLift_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptivePhysicalPath (native-code-producer/NativeAdaptivePhysicalPath.lean)
+'HaltingLCS.NativeAdaptiveTranscript.physicalScore_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptivePhysicalRE (native-code-producer/NativeAdaptivePhysicalRE.lean)
+'HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptiveMIPClass (native-code-producer/NativeAdaptiveMIPClass.lean)
+'HaltingLCS.NativeAdaptiveTranscript.mipStar_subset_RE' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegister (native-code-producer/NativeFreshRegister.lean)
+'HaltingLCS.NativeFreshRegister.lift_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.fresh_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterLocal (native-code-producer/NativeFreshRegisterLocal.lean)
+'HaltingLCS.NativeFreshRegister.global_fresh_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterPath (native-code-producer/NativeFreshRegisterPath.lean)
+'HaltingLCS.NativeFreshRegister.refinedPath_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterCoarsen (native-code-producer/NativeFreshRegisterCoarsen.lean)
+'HaltingLCS.NativeFreshRegister.coarsen_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterLocalPath (native-code-producer/NativeFreshRegisterLocalPath.lean)
+'HaltingLCS.NativeFreshRegister.localPath_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterGlobalEnergy (native-code-producer/NativeFreshRegisterGlobalEnergy.lean)
+Replaying NativeFreshRegisterPublicPath (native-code-producer/NativeFreshRegisterPublicPath.lean)
+'HaltingLCS.NativeFreshRegister.publicPath_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialInstrumentDilation (native-code-producer/NativeSequentialInstrumentDilation.lean)
+'HaltingLCS.NativeSequentialInstrumentDilation.instrument_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialInstrumentDilation.instrument_unitary_vec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialInstrumentDilation.instrument_unitary_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeFreshRegisterPublicProbability (native-code-producer/NativeFreshRegisterPublicProbability.lean)
+'HaltingLCS.NativeFreshRegister.publicPath_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.publicPath_dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialReadoutFrame (native-code-producer/NativeSequentialReadoutFrame.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.unitary_submatrix_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.movedFramePath_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.movedFramePath_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeAdaptiveReadoutPacking (native-code-producer/NativeAdaptiveReadoutPacking.lean)
+'HaltingLCS.NativeFreshRegister.packedSwap_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterFixedReadout (native-code-producer/NativeFreshRegisterFixedReadout.lean)
+'HaltingLCS.NativeFreshRegister.fixedReadout_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterPhysicalPath (native-code-producer/NativeFreshRegisterPhysicalPath.lean)
+'HaltingLCS.NativeFreshRegister.packedGates_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.simulate_packed_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptiveHistorySlots (native-code-producer/NativeAdaptiveHistorySlots.lean)
+'HaltingLCS.NativeAdaptiveTranscript.Verifier.event_history_slot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeFreshRegisterTranscript (native-code-producer/NativeFreshRegisterTranscript.lean)
+'HaltingLCS.NativeFreshRegister.taggedPartial_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.taggedPartial_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterAcceptedScore (native-code-producer/NativeFreshRegisterAcceptedScore.lean)
+'HaltingLCS.NativeFreshRegister.accepted_tag_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.simulate_accepted_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialMixedWitness (native-code-producer/NativeSequentialMixedWitness.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.mixed_strict_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeFreshRegisterMixedScore (native-code-producer/NativeFreshRegisterMixedScore.lean)
+'HaltingLCS.NativeFreshRegister.mixed_instrument_physicalWinAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeSequentialLocalPadding (native-code-producer/NativeSequentialLocalPadding.lean)
+'HaltingLCS.NativeSequentialLocalPadding.extended_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeSequentialLocalPadding.extended_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeSequentialGlobalPadding (native-code-producer/NativeSequentialGlobalPadding.lean)
+'HaltingLCS.NativeSequentialLocalPadding.depLift_extended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeSequentialLocalPadding.depPath_extended_normSq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeSequentialCommonDimension (native-code-producer/NativeSequentialCommonDimension.lean)
+'HaltingLCS.NativeSequentialLocalPadding.common_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterHeterogeneous (native-code-producer/NativeFreshRegisterHeterogeneous.lean)
+'HaltingLCS.NativeFreshRegister.localOldPath_eq_dep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.refined_owner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.instrumentWinAbove_to_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeAdaptiveUnitaryLegal (native-code-producer/NativeAdaptiveUnitaryLegal.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.answerKraus_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeAdaptiveUnitaryLegalLift (native-code-producer/NativeAdaptiveUnitaryLegalLift.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.answerKraus_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterUnitaryFinOneCore (native-code-producer/NativeFreshRegisterUnitaryFinOneCore.lean)
+'HaltingLCS.NativeFreshRegister.refinements_finOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeFreshRegister.unitaryInstrumentFinOne_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeFreshRegister.unitaryInstrumentFinOne_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFreshRegisterUnitaryFinOne (native-code-producer/NativeFreshRegisterUnitaryFinOne.lean)
+'HaltingLCS.NativeFreshRegister.unitaryInstrumentFinOne_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeSequentialRankOne (native-code-producer/NativeSequentialRankOne.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.rankOneDensity_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.rankOneDensity_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.rankOne_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeAdaptiveInstrumentEquivalence (native-code-producer/NativeAdaptiveInstrumentEquivalence.lean)
+'HaltingLCS.NativeFreshRegister.instrumentWinAbove_iff_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeFreshRegister.instrumentWinAbove_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOrdinaryMIPClass (native-code-producer/NativeOrdinaryMIPClass.lean)
+'HaltingLCS.NativeAdaptiveTranscript.ordinaryMIPStar_subset_RE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeMIPFairGame (native-code-producer/NativeMIPFairGame.lean)
+Replaying NativeMIPVerifierTable (native-code-producer/NativeMIPVerifierTable.lean)
+Replaying NativeMIPVerifierPredicates (native-code-producer/NativeMIPVerifierPredicates.lean)
+Replaying NativeAdaptiveMIPClassJoin (native-code-producer/NativeAdaptiveMIPClassJoin.lean)
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_to_adaptive_of_score_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryVerifierCode (native-code-producer/NativeCorollaryVerifierCode.lean)
+'HaltingLCS.NativeCorollaryVerifierCode.seedBits_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryVerifierCode.questions_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryVerifierCode.accept_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeFinalLegalValue (native-code-producer/NativeFinalLegalValue.lean)
+'HaltingLCS.NativeFinalListGame.value_eq_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryModulo (native-code-producer/NativeCorollaryModulo.lean)
+'HaltingLCS.NativeCorollaryModulo.fiber_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryModulo.fairBits_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryModulo.fairBits_weighted_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollarySampler (native-code-producer/NativeCorollarySampler.lean)
+'HaltingLCS.NativeCorollarySampler.fairGame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollarySampler.weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollarySampler.compact_weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollarySampler.positive_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryVerifierExact (native-code-producer/NativeCorollaryVerifierExact.lean)
+'HaltingLCS.NativeCorollaryVerifierCode.questions_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryVerifierCode.accept_at_slot_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryVerifierCode.accept_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryVerifierAnswers (native-code-producer/NativeCorollaryVerifierAnswers.lean)
+'HaltingLCS.NativeCorollaryVerifierCode.numericAccept_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryAnswerEquiv (native-code-producer/NativeCorollaryAnswerEquiv.lean)
+'HaltingLCS.NativeCorollaryVerifierCode.decodeAlice_encodeAlice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeCorollaryVerifierCode.decodeBob_encodeBob' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMIPBaseMatch (native-code-producer/NativeMIPBaseMatch.lean)
+Replaying NativeCorollaryMIPWireSemantics (native-code-producer/NativeCorollaryMIPWireSemantics.lean)
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.branch_questions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.accept_on_wire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryMIPWireWeightBridge (native-code-producer/NativeCorollaryMIPWireWeightBridge.lean)
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.weight_on_wire_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryMIPWireMatch (native-code-producer/NativeCorollaryMIPWireMatch.lean)
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.matchOfWire' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryCompactBound (native-code-producer/NativeCorollaryCompactBound.lean)
+'HaltingLCS.NativeCorollaryCommunication.compileCompactBase_names_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeCorollaryCommunication.alphabetSize_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryCommunication (native-code-producer/NativeCorollaryCommunication.lean)
+'HaltingLCS.NativeCorollaryCommunication.verifier_communication_logarithmic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeBinaryRETransport (native-code-producer/NativeBinaryRETransport.lean)
+'HaltingLCS.NativeBinaryRETransport.bit_image_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryBinaryLanguage (native-code-producer/NativeCorollaryBinaryLanguage.lean)
+'HaltingLCS.NativeCorollaryCommunication.re_halts_fixed_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryCommunicationRuntime (native-code-producer/NativeCorollaryCommunicationRuntime.lean)
+'HaltingLCS.NativeCorollaryCommunication.runtime_verifier_logarithmic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeCorollaryCommunication.verifier_for_re_bits_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryQuestionWidth (native-code-producer/NativeCorollaryQuestionWidth.lean)
+'HaltingLCS.NativeCorollaryCommunication.qu_lt_two_pow_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryCommunication.runtime_language_questionWidth_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeCorollaryCommunication.runtime_language_width_logarithmic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryMIPLowerCode (native-code-producer/NativeCorollaryMIPLowerCode.lean)
+'HaltingLCS.NativeCorollaryVerifierCode.makeVerifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryMIPLowerVerifier (native-code-producer/NativeCorollaryMIPLowerVerifier.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier_logarithmic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryMIPRepeatedBaseMatch (native-code-producer/NativeCorollaryMIPRepeatedBaseMatch.lean)
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.concreteMatch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryExactAlphabet (native-code-producer/NativeCorollaryExactAlphabet.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.ExactAlphabet.unamplifiedCompiler_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeMIPFairMerge (native-code-producer/NativeMIPFairMerge.lean)
+'HaltingLCS.NativeMIPFairMerge.value_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMIPFairScoreBridge (native-code-producer/NativeMIPFairScoreBridge.lean)
+'HaltingLCS.NativeMIPFairGame.value_eq_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMIPFairBranch (native-code-producer/NativeMIPFairBranch.lean)
+Replaying NativeMIPFairPadding (native-code-producer/NativeMIPFairPadding.lean)
+'HaltingLCS.NativeMIPFairPadding.value_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeMIPFairPadding.perfect_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMIPFairPaddingLaw (native-code-producer/NativeMIPFairPaddingLaw.lean)
+'HaltingLCS.NativeMIPFairPadding.weight_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMIPBaseMatchValue (native-code-producer/NativeMIPBaseMatchValue.lean)
+'HaltingLCS.NativeMIPRepeatedCodec.Match.value_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryFairValue (native-code-producer/NativeCorollaryFairValue.lean)
+'HaltingLCS.NativeCorollaryFairValue.fair_value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeCorollaryFairValue.fair_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryShortPerfect (native-code-producer/NativeCorollaryShortPerfect.lean)
+'HaltingLCS.CompactAffineTransport.compact_perfect_of_operator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryFairShortGame (native-code-producer/NativeCorollaryFairShortGame.lean)
+'HaltingLCS.NativeCorollarySampler.fairGame_perfect_of_operator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeCorollarySampler.fairGame_gap_of_base_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryFairPacked (native-code-producer/NativeCorollaryFairPacked.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_fair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCorollaryFairRepetition (native-code-producer/NativeCorollaryFairRepetition.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_repeated_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeMIPRepeatedCodec (native-code-producer/NativeMIPRepeatedCodec.lean)
+'HaltingLCS.NativeMIPRepeatedCodec.repeatVerifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeMIPRepeatedCodec.seedEquiv_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMIPRepeatedMatch (native-code-producer/NativeMIPRepeatedMatch.lean)
+'HaltingLCS.NativeMIPRepeatedCodec.Match.repeat_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeMIPRepeatedCodec.Match.repeat_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeMIPRepeatedCodec.Match.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryMIPFixedGap (native-code-producer/NativeCorollaryMIPFixedGap.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundBranch (native-code-producer/NativeOneRoundBranch.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.ordered_branch_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeSequentialUnitaryDensity.tensor_branch_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundPhysicalBranch (native-code-producer/NativeOneRoundPhysicalBranch.lean)
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_physicalBranch_born' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeMIPAdaptiveScore (native-code-producer/NativeMIPAdaptiveScore.lean)
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_path_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOneRoundPhysicalScore (native-code-producer/NativeOneRoundPhysicalScore.lean)
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_physicalScore_eq_born' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundFairTags (native-code-producer/NativeOneRoundFairTags.lean)
+Replaying NativeOneRoundGateTable (native-code-producer/NativeOneRoundGateTable.lean)
+Replaying NativeFairCommonDimension (native-code-producer/NativeFairCommonDimension.lean)
+'HaltingLCS.NativeMIPFairGame.common_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativePackedPOVMDilation (native-code-producer/NativePackedPOVMDilation.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.exists_packed_unitary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativePackedBornCompression (native-code-producer/NativePackedBornCompression.lean)
+'HaltingLCS.NativeSequentialUnitaryDensity.packedState_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOneRoundFairReverseBorn (native-code-producer/NativeOneRoundFairReverseBorn.lean)
+'HaltingLCS.NativeAdaptiveTranscript.realizes_fair_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOneRoundFairReverseCore (native-code-producer/NativeOneRoundFairReverseCore.lean)
+'HaltingLCS.NativeAdaptiveTranscript.realizes_fair_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOneRoundFairPoint (native-code-producer/NativeOneRoundFairPoint.lean)
+Replaying NativeOneRoundFairExpand (native-code-producer/NativeOneRoundFairExpand.lean)
+Replaying NativeOneRoundFairFormula (native-code-producer/NativeOneRoundFairFormula.lean)
+Replaying NativeOneRoundFairSingle (native-code-producer/NativeOneRoundFairSingle.lean)
+Replaying NativeOneRoundFairSum (native-code-producer/NativeOneRoundFairSum.lean)
+'HaltingLCS.NativeMIPFairGame.fair_score_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOneRoundFairThreshold (native-code-producer/NativeOneRoundFairThreshold.lean)
+'HaltingLCS.NativeAdaptiveTranscript.fair_value_implies_physical_of_realizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundFairReverse (native-code-producer/NativeOneRoundFairReverse.lean)
+'HaltingLCS.NativeAdaptiveTranscript.realizes_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.fair_value_implies_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundFairForward (native-code-producer/NativeOneRoundFairForward.lean)
+'HaltingLCS.NativeAdaptiveTranscript.unitaryPVM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.normalizedVector_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.normalized_born' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOneRoundFairStrategy (native-code-producer/NativeOneRoundFairStrategy.lean)
+'HaltingLCS.NativeAdaptiveTranscript.fairStrategyOfPhysical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeOneRoundFairBorn (native-code-producer/NativeOneRoundFairBorn.lean)
+'HaltingLCS.NativeAdaptiveTranscript.fairPhysical_born_explicit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundFairValueCore (native-code-producer/NativeOneRoundFairValueCore.lean)
+'HaltingLCS.NativeAdaptiveTranscript.physical_to_fair_score_of_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundFairValueForward (native-code-producer/NativeOneRoundFairValueForward.lean)
+'HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_to_oneRound_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeOneRoundAdaptiveValue (native-code-producer/NativeOneRoundAdaptiveValue.lean)
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_value_iff_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeHaltingLCSMIPComplete (native-code-producer/NativeHaltingLCSMIPComplete.lean)
+'HaltingLCS.NativeAdaptiveTranscript.mipStar_eq_RE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.oneRound_mipStar_eq_RE' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryShortProtocol (native-code-producer/NativeCorollaryShortProtocol.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.cor_mip_short_protocol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeProofRouteAuditCore (native-code-producer/NativeProofRouteAuditCore.lean)
+Replaying NativeMIPProofRouteAudit (native-code-producer/NativeMIPProofRouteAudit.lean)
+Proof route HaltingLCS.NativeAdaptiveTranscript.mipStar_eq_RE: 101320 reachable kernel constants; 0 unresolved references.
+REQUIRED_DEPENDENCY HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRound
+REQUIRED_DEPENDENCY HaltingLCS.NativeAdaptiveTranscript.oneRound_value_iff_physical
+REQUIRED_DEPENDENCY HaltingLCS.NativeAdaptiveTranscript.ordinaryMIPStar_subset_RE
+REQUIRED_DEPENDENCY HaltingLCS.NativeHaltingLCSSpecification.Packed.ExactAlphabet.unamplifiedCompiler_correct
+REQUIRED_DEPENDENCY HaltingLCS.NativeHaltingLCSSpecification.Packed.fixed_half_repetition_for_short_games
+REQUIRED_DEPENDENCY HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.concreteMatch
+REQUIRED_DEPENDENCY HaltingLCS.NativeMIPRepeatedCodec.Match.value_eq
+REQUIRED_DEPENDENCY HaltingLCS.NativeFreshRegister.instrumentWinAbove_iff_physical
+REQUIRED_DEPENDENCY HaltingLCS.NativeAdaptiveTranscript.physicalWinAbove_re
+REQUIRED_DEPENDENCY HaltingLCS.NativeSequentialRawPath.exists_check_iff
+REQUIRED_DEPENDENCY HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence
+FORBIDDEN_DEPENDENCY_ABSENT HaltingGameValue.HaltingReducesToGameValue
+PROOF_ROUTE_AUDIT_PASS HaltingLCS.NativeAdaptiveTranscript.mipStar_eq_RE
+Proof route HaltingLCS.NativeHaltingLCSSpecification.Packed.cor_mip_short_protocol: 95620 reachable kernel constants; 0 unresolved references.
+REQUIRED_DEPENDENCY HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_fair
+REQUIRED_DEPENDENCY HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_correct
+REQUIRED_DEPENDENCY HaltingLCS.NativeHaltingLCSSpecification.Packed.unamplifiedCompiler_polytime
+REQUIRED_DEPENDENCY HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence
+FORBIDDEN_DEPENDENCY_ABSENT HaltingGameValue.HaltingReducesToGameValue
+PROOF_ROUTE_AUDIT_PASS HaltingLCS.NativeHaltingLCSSpecification.Packed.cor_mip_short_protocol
+Replaying NativeGridMatrixResidual (native-code-producer/NativeGridMatrixResidual.lean)
+'HaltingLCS.NativeGridFeasibility.MatrixExpr.eval_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.MatrixExpr.eval_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.MatrixExpr.eval_kron' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGridGameResidual (native-code-producer/NativeGridGameResidual.lean)
+'HaltingLCS.NativeGridFeasibility.GridGame.FixedGame.residual_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridFactorVariables (native-code-producer/NativeGridFactorVariables.lean)
+'HaltingLCS.NativeGridFeasibility.GridGame.FixedGame.eval_variablePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridGramBounds (native-code-producer/NativeGridGramBounds.lean)
+'HaltingLCS.NativeGridFeasibility.density_gram_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.povm_gram_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGridStrategyBridge (native-code-producer/NativeGridStrategyBridge.lean)
+'HaltingLCS.NativeGridFeasibility.GridGame.FixedGame.strategy_of_zero_score' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridStrategyRealization (native-code-producer/NativeGridStrategyRealization.lean)
+'HaltingLCS.NativeGridFeasibility.GridGame.FixedGame.strategy_has_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridFixedResidual (native-code-producer/NativeGridFixedResidual.lean)
+'HaltingLCS.NativeGridFeasibility.GridGame.FixedGame.fixed_iff_residual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridPostfix (native-code-producer/NativeGridPostfix.lean)
+Replaying NativeGridRightPostfix (native-code-producer/NativeGridRightPostfix.lean)
+Replaying NativeGridComplexPostfix (native-code-producer/NativeGridComplexPostfix.lean)
+Replaying NativeGridEffective (native-code-producer/NativeGridEffective.lean)
+'HaltingLCS.NativeGridFeasibility.fails_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGridFeasibility.infeasible_iff_compiled_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridNumericResidual (native-code-producer/NativeGridNumericResidual.lean)
+Replaying NativeGridNumericFactors (native-code-producer/NativeGridNumericFactors.lean)
+Replaying NativeGridBoardIndex (native-code-producer/NativeGridBoardIndex.lean)
+Replaying NativeGridBoundedResidual (native-code-producer/NativeGridBoundedResidual.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.boundedSuccess_iff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridNumericGameDefs (native-code-producer/NativeGridNumericGameDefs.lean)
+Replaying NativeGridNumericGame (native-code-producer/NativeGridNumericGame.lean)
+Replaying NativeGridNumericCorrespondence (native-code-producer/NativeGridNumericCorrespondence.lean)
+Replaying NativeGridLiteralProgram (native-code-producer/NativeGridLiteralProgram.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.emittedFails_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridLiteralValid (native-code-producer/NativeGridLiteralValid.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.validNonempty_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.validNonempty_iff' depends on axioms: [propext, Quot.sound]
+Replaying NativeGridREConjunction (native-code-producer/NativeGridREConjunction.lean)
+'HaltingLCS.NativeGridFeasibility.re_and_bool' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeHaltingPromiseCertificate (native-code-producer/NativeHaltingPromiseCertificate.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.no_computable_bound_of_gap_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGridSharedStateCorollary (native-code-producer/NativeGridSharedStateCorollary.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.shared_state_size_corollary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.verified_shared_state_size_corollary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGroupPromiseGap (native-code-producer/NativeGroupPromiseGap.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.uniform_relator_gap_of_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.erase_output_weights_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.group_promise_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGroupPromiseCode (native-code-producer/NativeGroupPromiseCode.lean)
+'HaltingLCS.NativeGroupPromiseCode.emittedCode_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeMarkedPresentationSyntax (native-code-producer/NativeMarkedPresentationSyntax.lean)
+Replaying NativeMarkedPermutationSearch (native-code-producer/NativeMarkedPermutationSearch.lean)
+Replaying NativeGroupPromiseDisjointGeneric (native-code-producer/NativeGroupPromiseDisjointGeneric.lean)
+'HaltingLCS.NativeGroupPromiseDisjointGeneric.group_promise_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGroupPromiseDisjointGeneric.finite_quotient_permutation_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGroupPromiseMembership (native-code-producer/NativeGroupPromiseMembership.lean)
+'HaltingLCS.NativeGroupPromiseCode.accepts_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGroupPromiseCode.accepts_emitted_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGroupPromiseComplete (native-code-producer/NativeGroupPromiseComplete.lean)
+'HaltingLCS.NativeGroupPromiseCode.actual_group_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeGroupPromiseCode.marked_group_re_complete_nat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGroupPromiseBits (native-code-producer/NativeGroupPromiseBits.lean)
+'HaltingLCS.NativeGroupPromiseCode.marked_group_re_complete_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeHaltingLCSDiagonal (native-code-producer/NativeHaltingLCSDiagonal.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.diagonal_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeHaltingLCSGroupWire (native-code-producer/NativeHaltingLCSGroupWire.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.groupRows_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeGroupGameSupport (native-code-producer/NativeGroupGameSupport.lean)
+Replaying NativeHaltingLCSGroupModel (native-code-producer/NativeHaltingLCSGroupModel.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.mark_survives_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeHaltingLCSNonhyperlinearCore (native-code-producer/NativeHaltingLCSNonhyperlinearCore.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.compiled_mark_survives_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGroupCommuting (native-code-producer/NativeGroupCommuting.lean)
+Replaying NativeGroupSV (native-code-producer/NativeGroupSV.lean)
+Replaying NativeHaltingLCSNonhyperlinear (native-code-producer/NativeHaltingLCSNonhyperlinear.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.nonhyperlinear_corollary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.not_hyperlinear_of_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeFixedInterpreterBridge (native-code-producer/NativeFixedInterpreterBridge.lean)
+'HaltingLCS.NativeFixedInterpreterBridge.theorem_for_fixed_interpreter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeTableInterpreterProgram (native-code-producer/NativeTableInterpreterProgram.lean)
+Replaying NativeExplicitTableHalting (native-code-producer/NativeExplicitTableHalting.lean)
+'HaltingLCS.NativeExplicitTableHalting.theorem_for_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeExplicitTablePresentation (native-code-producer/NativeExplicitTablePresentation.lean)
+'HaltingLCS.NativeExplicitTablePresentation.weighted_presentation_for_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeGroupPromiseTables (native-code-producer/NativeGroupPromiseTables.lean)
+'HaltingLCS.NativeGroupPromiseCode.marked_group_for_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeBinaryComparisonUnpadded (native-code-producer/NativeBinaryComparisonUnpadded.lean)
+'HaltingLCS.NativeBinaryComparison.unpadded_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBinaryComparisonPerfect (native-code-producer/NativeBinaryComparisonPerfect.lean)
+'HaltingLCS.NativeBinaryComparison.unpadded_reflections' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBinaryComparisonTickets (native-code-producer/NativeBinaryComparisonTickets.lean)
+'HaltingLCS.NativeBinaryComparison.ticket_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBinaryComparisonProposition (native-code-producer/NativeBinaryComparisonProposition.lean)
+'HaltingLCS.NativeBinaryComparison.binary_comparison_proposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBinaryComparison.binary_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativePromisePrimcodable (native-code-producer/NativePromisePrimcodable.lean)
+'HaltingLCS.re_wire_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeListedRECompleteness (native-code-producer/NativeListedRECompleteness.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.listed_three_variable_promise_re_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeWeightedConversionInput (native-code-producer/NativeWeightedConversionInput.lean)
+Replaying NativeBasisParametricJoint (native-code-producer/general-law/NativeBasisParametricJoint.lean)
+'HaltingLCS.NativeBasisParametricJoint.codeWord_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.jointWord_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.jointWord_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBasisParametricJointLaw (native-code-producer/general-law/NativeBasisParametricJointLaw.lean)
+'HaltingLCS.NativeBasisParametricJoint.rowLabel_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.rowPairRegistry_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.jointWeight_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.supportMass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBasisParametricCodeStability (native-code-producer/general-law/NativeBasisParametricCodeStability.lean)
+'HaltingLCS.NativeBasisParametricJoint.actual_pair_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.analysisRepr_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBasisParametricReplacement (native-code-producer/general-law/NativeBasisParametricReplacement.lean)
+'HaltingLCS.NativeBasisParametricJoint.parametric_rootMean_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.parametric_replacement' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.default_marker_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeBasisParametricRound (native-code-producer/general-law/NativeBasisParametricRound.lean)
+'HaltingLCS.NativeBasisParametricJoint.round_parametric_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeUniformSeparation (native-code-producer/general-law/NativeUniformSeparation.lean)
+'HaltingLCS.NativeBasisParametricJoint.rounded_native_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.no_native_sequence_of_rounded_periodic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.uniform_native_nonhalting_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeUniformSeparationIndex (native-code-producer/general-law/NativeUniformSeparationIndex.lean)
+'HaltingLCS.NativeBasisParametricJoint.native_jointMean_reindex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.uniform_native_nonhalting_on_finite_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativePackedSoundness (native-code-producer/general-law/NativePackedSoundness.lean)
+'HaltingLCS.NativeBasisParametricJoint.native_base_value_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.uniform_native_packed_soundness_9135' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativePackedActiveSoundness (native-code-producer/general-law/NativePackedActiveSoundness.lean)
+'HaltingLCS.NativePackedActive.layout_value_le_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeBasisParametricJoint.uniform_native_active_packed_soundness_9135' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCopiedRowFidelity (native-code-producer/general-law/NativeCopiedRowFidelity.lean)
+'HaltingLCS.NativePackedActive.copies_congr_realValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativePackedActive.WeightedActiveFidelity.copiedActive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativePackedActive.WeightedActiveFidelity.copied_positive_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCompactLiteralFidelity (native-code-producer/general-law/NativeCompactLiteralFidelity.lean)
+'HaltingLCS.NativeLocalTemplates.nativeCompactWeightedFidelity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeLocalTemplates.nativeCompactCopiedActiveFidelity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeLocalTemplates.nativeCompactCopiedPositiveFidelity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeLocalTemplates.compileCompactFinal_positive_from_operator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeLocalTemplates.compileCompactFinal_exact_with_active_fidelity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeCompactDigitization (native-code-producer/NativeCompactDigitization.lean)
+'HaltingLCS.NativeLocalTemplates.nativeEncodedCompactWeightedFidelity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeWeightedConversionFidelity (native-code-producer/NativeWeightedConversionFidelity.lean)
+'HaltingLCS.NativeWeightedConversion.run_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeWeightedConversion.fidelity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeWeightedConversionQuotient (native-code-producer/NativeWeightedConversionQuotient.lean)
+'HaltingLCS.NativeWeightedConversion.finiteWitness_of_quotient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeWeightedConversionVerified (native-code-producer/NativeWeightedConversionVerified.lean)
+'HaltingLCS.NativeWeightedConversion.weighted_conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVY (native-code-producer/NativeStandaloneCVY.lean)
+'HaltingLCS.NativeStandaloneCVY.compile_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.designated_get' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.points_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.exactLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVYQuantum (native-code-producer/NativeStandaloneCVYQuantum.lean)
+'HaltingLCS.NativeStandaloneCVY.reparam_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVYColumns (native-code-producer/NativeStandaloneCVYColumns.lean)
+'HaltingLCS.NativeStandaloneCVY.core_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVYRecovery (native-code-producer/NativeStandaloneCVYRecovery.lean)
+'HaltingLCS.NativeStandaloneCVY.emitted_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVYHonest (native-code-producer/NativeStandaloneCVYHonest.lean)
+'HaltingLCS.NativeStandaloneCVY.honest_linear_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVYPerfect (native-code-producer/NativeStandaloneCVYPerfect.lean)
+'HaltingLCS.NativeStandaloneCVY.emitted_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVYCounts (native-code-producer/NativeStandaloneCVYCounts.lean)
+CVY resources: list count
+CVY resources: polynomial count
+'HaltingLCS.NativeStandaloneCVY.tests_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCVYResources (native-code-producer/NativeStandaloneCVYResources.lean)
+CVY resources: widths
+'HaltingLCS.NativeStandaloneCVY.logs_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.catalogue_lengths' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.dimensions_logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryAlgorithmTables (native-code-producer/NativeCorollaryAlgorithmTables.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.cor_algorithm_explicit_tables' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeStandaloneLawSmoothing (native-code-producer/NativeStandaloneLawSmoothing.lean)
+'HaltingLCS.NativeStandaloneLawSmoothing.smoothInput_polytime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneLawSmoothing.smoothInput_labels' depends on axioms: [propext]
+'HaltingLCS.NativeStandaloneLawSmoothing.smoothInput_weights' depends on axioms: [propext]
+'HaltingLCS.NativeStandaloneLawSmoothing.smoothFraction_num_pos' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeStandaloneLawSmoothing.smoothFraction_den_pos' does not depend on any axioms
+'HaltingLCS.NativeStandaloneLawSmoothing.smooth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneLawSmoothing.expect_le_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCodeEmitter (native-code-producer/NativeStandaloneCodeEmitter.lean)
+'HaltingLCS.NativeStandaloneCodeEmitter.positive_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeEmitter.compile_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeEmitter.designatedNames_get' depends on axioms: [propext, Quot.sound]
+Replaying NativeStandaloneCodeInput (native-code-producer/NativeStandaloneCodeInput.lean)
+'HaltingLCS.NativeStandaloneCodeInput.selectedModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeInput.stability_for_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCodeMathematics (native-code-producer/NativeStandaloneCodeMathematics.lean)
+'HaltingLCS.NativeStandaloneCodeMathematics.exact_group_from_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeStandaloneCodeLaw (native-code-producer/NativeStandaloneCodeLaw.lean)
+'HaltingLCS.NativeStandaloneCodeLaw.identified_ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.fourier_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.completed_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.rows_mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeLaw.rows_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCodeLabels (native-code-producer/NativeStandaloneCodeLabels.lean)
+'HaltingLCS.NativeStandaloneCodeLabels.coordinate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeStandaloneCodeSelectedFidelity (native-code-producer/NativeStandaloneCodeSelectedFidelity.lean)
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_designated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encoded_label' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.emitted_expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_row_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.encodedGenerator_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.compiled_mass_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeSelectedFidelity.additive_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeNumericLegalGame (native-code-producer/NativeNumericLegalGame.lean)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_legal_value_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeGridFeasibility.LiteralWire.numeric_perfect_iff_legal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeStandaloneCodeResources (native-code-producer/NativeStandaloneCodeResources.lean)
+'HaltingLCS.NativeStandaloneCodeResources.bit_length_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeResources.relator_count_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeResources.original_name_count_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeStandaloneCodeOperational (native-code-producer/NativeStandaloneCodeOperational.lean)
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeOperational.wireLaw_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCodeOperational.compiled_word_honest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeStandaloneCodeWireStability (native-code-producer/NativeStandaloneCodeWireStability.lean)
+'HaltingLCS.NativeStandaloneCodeWireStability.defect_expectation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeWireStability.stability_on_wire' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying NativeMIPBaseMatchPerfect (native-code-producer/NativeMIPBaseMatchPerfect.lean)
+'HaltingLCS.NativeMIPRepeatedCodec.Match.perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying NativeCorollaryMIP (native-code-producer/NativeCorollaryMIP.lean)
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lower_gap_protocol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.re_subset_mipStarOneRoundConstantGap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

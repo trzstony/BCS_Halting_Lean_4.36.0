@@ -1,0 +1,9 @@
+'HaltingLCS.NativeStandaloneCodeResources.bit_length_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeResources.relator_count_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeStandaloneCodeResources.original_name_count_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

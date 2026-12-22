@@ -1,0 +1,6 @@
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.Packed.lowerVerifier_logarithmic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

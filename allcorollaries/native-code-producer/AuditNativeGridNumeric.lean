@@ -1,0 +1,7 @@
+import NativeGridNumericCorrespondence
+import NativeGridLiteralProgram
+
+#print axioms HaltingLCS.NativeGridFeasibility.numeric_residual_eq
+#print axioms HaltingLCS.NativeGridFeasibility.numericResidual_rec
+#print axioms HaltingLCS.NativeGridFeasibility.LiteralWire.emittedProgram_exact
+#print axioms HaltingLCS.NativeGridFeasibility.LiteralWire.emittedFails_re

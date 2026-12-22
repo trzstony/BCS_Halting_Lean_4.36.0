@@ -1,0 +1,26 @@
+Replay NativeHaltingLCSDiagonal
+'HaltingLCS.NativeHaltingLCSSpecification.diagonal_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replay NativeHaltingLCSGroupWire
+'HaltingLCS.NativeHaltingLCSSpecification.groupRows_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replay NativeHaltingLCSGroupModel
+'HaltingLCS.NativeHaltingLCSSpecification.mark_survives_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replay NativeHaltingLCSComputability
+'HaltingLCS.NativeHaltingLCSSpecification.compiler_computable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replay NativeHaltingLCSNonhyperlinearCore
+'HaltingLCS.NativeHaltingLCSSpecification.compiled_mark_survives_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replay NativeGroupGameSupport
+Replay NativeGroupCommuting
+Replay NativeGroupSV
+Replay NativeHaltingLCSNonhyperlinear
+'HaltingLCS.NativeHaltingLCSSpecification.nonhyperlinear_corollary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeHaltingLCSSpecification.not_hyperlinear_of_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

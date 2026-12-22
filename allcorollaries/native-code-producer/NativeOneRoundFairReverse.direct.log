@@ -1,0 +1,4 @@
+'HaltingLCS.NativeAdaptiveTranscript.realizes_fair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeAdaptiveTranscript.fair_value_implies_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

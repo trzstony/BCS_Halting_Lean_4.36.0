@@ -1,0 +1,3 @@
+'HaltingLCS.NativeCorollaryMIPRepeatedBaseMatch.weight_on_wire_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

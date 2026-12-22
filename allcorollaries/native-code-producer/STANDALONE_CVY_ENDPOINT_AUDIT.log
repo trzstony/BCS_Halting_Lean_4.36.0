@@ -1,0 +1,8 @@
+'HaltingLCS.NativeStandaloneCVY.compile_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.designated_get' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.emitted_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.emitted_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.numericBit_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.tests_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.catalogue_lengths' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.dimensions_logarithmic' depends on axioms: [propext, Classical.choice, Quot.sound]

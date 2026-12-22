@@ -1,0 +1,4 @@
+'HaltingLCS.NativeStandaloneCVY.compile_polytime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.designated_get' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.points_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeStandaloneCVY.exactLaw' depends on axioms: [propext, Classical.choice, Quot.sound]

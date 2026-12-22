@@ -1,0 +1,6 @@
+NativeCorollaryAnswerEquiv.lean:38:14: error: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+NativeCorollaryAnswerEquiv.lean:39:94: error: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

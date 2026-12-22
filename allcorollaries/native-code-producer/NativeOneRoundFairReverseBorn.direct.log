@@ -1,0 +1,1 @@
+'HaltingLCS.NativeAdaptiveTranscript.realizes_fair_born' depends on axioms: [propext, Classical.choice, Quot.sound]

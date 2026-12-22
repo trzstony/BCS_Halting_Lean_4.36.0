@@ -1,0 +1,3 @@
+'HaltingLCS.NativeGroupPromiseCode.marked_group_re_complete_bits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

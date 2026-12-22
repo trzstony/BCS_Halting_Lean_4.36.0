@@ -1,0 +1,4 @@
+'HaltingLCS.NativeBinaryComparison.binary_comparison_proposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeBinaryComparison.binary_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
