@@ -1,4 +1,4 @@
-# Halting–LCS: the AllCorollaries formalization
+# Halting–LCS: Lean 4.36.0 formalization
 
 A Lean 4.36.0 formalization of the manuscript *The halting problem and binary linear-system
 games* (`Halting-LCS.tex`). The manuscript gives a polynomial-time reduction from the halting
@@ -9,10 +9,12 @@ finite-dimensional entangled strategy in the associated game succeeds with proba
 the corollaries of Section 10; Lemmas 4, 5, 7 and 8 are each represented by several theorems.
 
 This folder holds the contents of the archive `Halting-LCS_Lean_4.36.0_AllCorollaries.zip`
-unchanged (every file verifies against `SOURCE-SHA256SUMS`), plus a Lake configuration that
-builds every Lean file in place, this README and `scripts/gen_lakefile.py`. All paths below are
-relative to this folder. The other top-level folders of the repository hold the earlier
-release for the December 17 manuscript (`../VERIFY.md`).
+unchanged (every file verifies against `SOURCE-SHA256SUMS`). Despite its name, that archive is
+the complete formalization: it contains everything in the earlier `…_Verified.zip` (Theorem 1
+and Proposition 6) and adds the remaining results through Corollary 20. Added here are a Lake
+configuration that builds every Lean file in place, this README and `scripts/gen_lakefile.py`.
+All paths below are relative to this folder. The other top-level folders of the repository
+hold the earlier release for the December 17 manuscript (`../VERIFY.md`).
 
 ## Building
 
