@@ -515,6 +515,10 @@ name = "NativeCodeProducerLib"
 srcDir = "native-code-producer"
 allowNonModules = true
 roots = [
+  "NativeStandalone2Decision",
+  "NativeStandalone2Dimension",
+  "NativeStandalone2GroupFive",
+  "NativeStandalone2Nonhyperlinear",
   "NativeRevisionAffineBarrier",
   "NativeRevisionArbitraryRepetition",
   "NativeRevisionCompilerAssembly",
@@ -1164,6 +1168,7 @@ roots = [
   "NativeQuadraticDense",
   "NativeQuadraticDenseCorrect",
   "NativeQuadraticDenseKernel",
+  "NativeStandalone2QuadraticAudit",
   "NativeQuadraticDimensions",
   "NativeQuadraticEmissionWeights",
   "NativeQuadraticEncodedFidelity",

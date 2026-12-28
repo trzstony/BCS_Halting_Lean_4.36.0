@@ -1,0 +1,40 @@
+Lean 4.36.0; canonical build: 15152 jobs; exit 0.
+Independent imports with -DwarningAsError=true:
+
+PASS NativeStandalone2Decision (1 named checks)
+'HaltingLCS.NativeGridFeasibility.LiteralWire.standalone2_binary_wire_re_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PASS NativeStandalone2Dimension (1 named checks)
+'HaltingLCS.NativeRevisionConsequencesActualGrowth.standalone2_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PASS NativeStandalone2GroupFive (1 named checks)
+'HaltingLCS.NativeRevisionGroupQuadratic.standalone2_marked_group_re_complete_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PASS NativeStandalone2Nonhyperlinear (3 named checks)
+'HaltingLCS.NativeRevisionConsequencesActualQC.standalone2_every_nonhalting_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeRevisionConsequencesActualQC.no_hyperlinear_embedding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HaltingLCS.NativeRevisionConsequencesActualQC.standalone2_group_corollary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+PASS NativeStandalone2QuadraticAudit (8 named checks)
+'HaltingLCS.NativeQuadratic.standalone2_auxiliary_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeQuadratic.standalone2_emitted_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeQuadratic.standalone2_actual_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeQuadratic.unique_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeQuadratic.relators_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeQuadratic.marker_degree' depends on axioms: [propext, Quot.sound]
+'HaltingLCS.NativeQuadratic.degree_four_product_detecting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HaltingLCS.NativeQuadraticPrefix.denseOutput_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS all 14 named checks.

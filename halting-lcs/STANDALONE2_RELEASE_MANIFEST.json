@@ -1,0 +1,68 @@
+{
+  "verified": true,
+  "base_commit": "0b53a3d9a068dbdce6031eed37b1692f3fe69f08",
+  "manuscript": "LIN_MIP_standalone2.tex",
+  "manuscript_sha256": "7370c2cac43c6237f0d7418b8d525025295f8ac03ac376bcec79e6520dec2a2d",
+  "lean": "4.36.0",
+  "new_targets": 5,
+  "canonical_build_jobs": 15152,
+  "endpoint_audit_checks": 14,
+  "new_theorems": 9,
+  "source_files": 5,
+  "files": [
+    {
+      "path": "halting-lcs/lakefile.toml",
+      "bytes": 42014,
+      "sha256": "1512ec98de434ee2696838ccbd1ddc0239a2300006de3710a72cb727ded3ce0c",
+      "git_blob_sha": "53745931565128df281840000f917fbacc75a7cd"
+    },
+    {
+      "path": "halting-lcs/STANDALONE2_VERIFICATION.md",
+      "bytes": 10727,
+      "sha256": "9abdf75d0dc222f5062ab15bf24a06dbfaab7d783461d9539ab8bbbb7859d3ba",
+      "git_blob_sha": "f383d670ea8f649f6a13d0572d3da104775a845d"
+    },
+    {
+      "path": "halting-lcs/STANDALONE2_AXIOMS.log",
+      "bytes": 2094,
+      "sha256": "b4383dd044551b971e26734aa39c8a127e5bda9b01483679df22446ec694c3d1",
+      "git_blob_sha": "6936778b77bb4249fde0bc9dc84a2395df90266e"
+    },
+    {
+      "path": "halting-lcs/STANDALONE2_SOURCE_SHA256SUMS",
+      "bytes": 603,
+      "sha256": "928bce1d72d3bce8a35c2e4305af598e7168efabded27a89dd6fae5fece7ba5b",
+      "git_blob_sha": "49d942242e3ce4529f9c91ab516a6a07860be40f"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeStandalone2Decision.lean",
+      "bytes": 2316,
+      "sha256": "38118f07bec9c3ee8b5c9c65b1132c53a986985929e231e9a17315d204aa9e9e",
+      "git_blob_sha": "2dc4d0946c0b6061dcf4b7a58ae786e78b67a633"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeStandalone2Dimension.lean",
+      "bytes": 1364,
+      "sha256": "4bc4461848580f024fb61f3d55f8472f30e34d1cd10dedc19882c48d09a3e52e",
+      "git_blob_sha": "b7fc30cf998baa040735dbd2d1095510151ce461"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeStandalone2GroupFive.lean",
+      "bytes": 1759,
+      "sha256": "a1427b885b28b273d724c2cf68c218f6e521318211d3f3c0c87ba3278f326d33",
+      "git_blob_sha": "c4d5a50c7db2cbd410b1133971b325a4f78cf914"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeStandalone2Nonhyperlinear.lean",
+      "bytes": 6545,
+      "sha256": "fce348e5119a31e6280b19258e807bb536a9091781245d521448470cb61ca012",
+      "git_blob_sha": "7654c5c21c9e651d512f76054cb0954b7a1ac8f5"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeStandalone2QuadraticAudit.lean",
+      "bytes": 2107,
+      "sha256": "592aeeeb15cc60324469e1d8bc9eb0b0c1db22464952787a8bc124a36f6962ad",
+      "git_blob_sha": "02489c85dc321b5646f98a432648d3c7acaaf98f"
+    }
+  ]
+}
