@@ -56,10 +56,10 @@ theorem exact_regular_hamming {Q : Type} [Fintype Q] [Group Q] (J : Q) (hJ : J �
   have hn : (Fintype.card Q : ℝ) ≠ 0 := by positivity
   simp [hamming,hfix,hn]
 
-theorem no_group_from_hamming (L : List FinalWord) (hv : ∀ r ∈ L, ValidEncodedRow r)
-    (_hε : (1/4 : ℝ) < 1/2)
+theorem no_group_from_hamming_general (L : List FinalWord) (hv : ∀ r ∈ L, ValidEncodedRow r)
+    (ε : ℝ) (hε : ε < 1/2)
     (hNo : ∀ {N : Type} [Fintype N] [Nonempty N] (P : Name → Equiv.Perm N) (J : Equiv.Perm N),
-      hamming 1 J / 2 - (1/4 : ℝ) ≤
+      hamming 1 J / 2 - ε ≤
         ∑ i : Fin (Decoded L).length, ((Decoded L).length : ℝ)⁻¹ *
           hamming (P ((Decoded L)[i.val]'i.isLt).a *
             (P ((Decoded L)[i.val]'i.isLt).b * P ((Decoded L)[i.val]'i.isLt).c))
@@ -95,6 +95,17 @@ theorem no_group_from_hamming (L : List FinalWord) (hv : ∀ r ∈ L, ValidEncod
     simp [hamming]
   simp_rw [hzero,mul_zero,Finset.sum_const_zero] at hh
   linarith
+
+theorem no_group_from_hamming (L : List FinalWord) (hv : ∀ r ∈ L, ValidEncodedRow r)
+    (_hε : (1/4 : ℝ) < 1/2)
+    (hNo : ∀ {N : Type} [Fintype N] [Nonempty N] (P : Name → Equiv.Perm N) (J : Equiv.Perm N),
+      hamming 1 J / 2 - (1/4 : ℝ) ≤
+        ∑ i : Fin (Decoded L).length, ((Decoded L).length : ℝ)⁻¹ *
+          hamming (P ((Decoded L)[i.val]'i.isLt).a *
+            (P ((Decoded L)[i.val]'i.isLt).b * P ((Decoded L)[i.val]'i.isLt).c))
+            (if ((Decoded L)[i.val]'i.isLt).rhs then J else 1)) :
+    ¬ AcceptsRaw (wire L) := by
+  exact no_group_from_hamming_general L hv (1/4) _hε hNo
 
 /-- Any exact group solution of the decoded rows gives a relator
 assignment of the computable ordinary solution presentation. -/
@@ -152,6 +163,7 @@ theorem positive_wire (L : List FinalWord) {N : Type} [Fintype N] [Nonempty N]
   exact hfree (Classical.choice (inferInstance : Nonempty N)) (by rw [he]; rfl)
 
 
+#print axioms no_group_from_hamming_general
 #print axioms no_group_from_hamming
 #print axioms exact_solution_wire
 #print axioms positive_wire

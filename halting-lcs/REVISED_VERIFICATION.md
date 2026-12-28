@@ -1,6 +1,6 @@
 # December 28 revised Halting–LCS verification
 
-**Status:** all 39 revised target modules passed canonical Lean 4.36.0 compilation and the main/MIP* proof-route audits. The independent endpoint axiom audit passed all 82 checks; no nonstandard axiom is used.
+**Status:** all 42 revised target modules passed the final pinned canonical build, including the general RE upper inclusions for both trace and Hamming promises. All 94 independent named endpoint axiom checks passed.
 
 ## Scope and pinned sources
 
@@ -10,7 +10,7 @@ The LIN-MIP standalone2 manuscript has SHA-256
 `7370c2cac43c6237f0d7418b8d525025295f8ac03ac376bcec79e6520dec2a2d`.
 The checked code uses Lean 4.36.0 (commit
 `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`) and the pinned Lake manifest.
-The preceding repository revision is
+The repository baseline before the December 28 updates is
 `2ad11ba15e6e9008250746b20f9417140a547566`.
 No previous source file is replaced by the new quadratic proof.
 
@@ -69,7 +69,7 @@ Every named main endpoint reports only
 
 ## Remaining revised corollaries and reproducibility
 
-The full pinned build completed with exit 0 (15,480 Lake jobs).
+The initial full pinned build completed with exit 0 (15,480 Lake jobs); the follow-up adds the explicit general-input RE upper inclusions.
 It checked the revised manuscript's remaining reduction and consequence
 endpoints on the same actual quadratic output (or its stated polynomial
 self-code/same-packet unamplified specialization). All following endpoints
@@ -90,8 +90,10 @@ were checked in the full canonical build.
 | Fixed-gap and ordinary MIP* = RE | `NativeAdaptiveTranscript.quadratic_mipStar_eq_RE`, `quadratic_oneRound_mipStar_eq_RE` |
 | Marked finite-group length-three decision promise RE-completeness | `NativeRevisionGroupQuadratic.finite_marked_group_re_complete_three`, `marked_group_re_complete_three` |
 | Signed-permutation completeness and arbitrary contraction trilinear trace gap | `NativeRevisionConsequencesActualTrace.actual_quadratic_trilinear` |
+| Full trilinear trace promise RE-completeness on valid nonempty explicit input lists | `NativeRevisionTraceREComplete.trace_re_complete`, `recognize_re`, `recognize_yes`, `recognize_no`, `accepted_exact_trace` |
 | No complete enumerable sound upper-trace certificates for all negative outputs | `NativeRevisionNoUpperCertificates.no_complete_trace_upper_certificates` |
 | Marked permutation Hamming inequality | `NativeRevisionConsequencesActualHamming.actual_quadratic_hamming` |
+| Full Hamming promise RE-completeness and whole-group failure fraction | `NativeRevisionHammingREComplete.hamming_re_complete`, `whole_group_failure` |
 | Every-output perfect commuting strategy with finite-dimensional halting promise (LIN-MIP standalone) | `NativeRevisionConsequencesActualQC.actual_quadratic_every_output_commuting` |
 | Eventual shared-state witness growth for any computable bound and sufficiently large output bit length | `NativeRevisionConsequencesActualGrowth.actual_quadratic_eventual_growth` |
 | Eventual growth of original group order and marked permutation degree | `NativeRevisionGroupActualGrowth.actual_group_and_permutation_growth`, `actual_group_order_growth`, `actual_permutation_degree_growth` |
@@ -99,9 +101,15 @@ were checked in the full canonical build.
 
 Names not beginning with `Papers.` in this table are under the
 `HaltingLCS.` namespace. The complete checked declaration list is in
-the release endpoint-audit manifest. This is not a claim of a separate
-RE-membership theorem for arbitrary signed-matrix trace-promise inputs;
-the trace reduction and no-complete-upper-certificate result are checked.
+the release endpoint-audit manifest. The trace and Hamming upper inclusions
+apply to arbitrary valid explicit input rows, not just the image of the
+compiler. Both use the primitive-recursive finite marked-group certificate
+recognizer. For the trace soundness direction the central fixed-point-free
+marker in a finite regular action is paired into a signed basis; the reverse
+lift preserves exact products and the contraction norm. The Hamming upper
+inclusion uses exact regular-action distances, including the whole-group
+failure bound. The unnumbered fixed infinite-group, universal ultraproduct
+and quadratic-form discussion is not asserted to be separately formalized.
 
 The actual MIP* = RE proof-route audit traversed 101,292 kernel constants,
 with zero unresolved references. The actual unrepeated short-protocol
@@ -111,21 +119,23 @@ quadratic evidence and reject the prior old-compiler correctness shortcut
 and Vidick halting reduction. Fixed parallel repetition is used for the
 standard 2/3 vs 1/2 MIP* gap; recursive compression is not used.
 
-**Final release verification.** The all-target canonical build completed
-with exit 0 (15,480 Lake jobs). The final minimal configuration (original
-pinned dependency manifest, only new dependency-closure roots registered)
-was then replayed successfully, exit 0. Independent Lean processes imported
-the 39 actual target modules separately with warnings-as-errors for the
-axiom queries and verified all 82 named checks: 79 report exactly the three
+**Final release verification.** The initial all-target canonical build
+completed with exit 0 (15,480 Lake jobs); its minimal configuration replay
+also exited 0. The final combined minimal-configuration build, including
+the three general promise-recognition/reverse-lift modules, completed
+with exit 0 (15,485 Lake jobs). Independent Lean processes imported all
+42 actual target modules separately, with warnings-as-errors for the
+axiom queries, and verified all 94 named checks: 91 report exactly the three
 standard axioms, and 3 report only `propext` and `Quot.sound`.
-A lexical scan of the 226 new Lean source files found no explicit
-`sorry`, `admit`, `sorryAx`, or new axiom declarations. The user-facing
-endpoint audit and source checksum manifest accompany this report.
-The canonical source build admits cosmetic linter warnings in some files;
-none are proof gaps or nonstandard axioms. This is a canonical incremental
-build/replay plus a separate endpoint-import axiom audit, not a claim that
-every dependency was independently checked with a second kernel.
+A lexical scan of all 229 new Lean source files found no explicit
+`sorry`, `admit`, `sorryAx`, or new axiom declarations.
+The endpoint audit and source checksum manifest accompany this report.
+Some source files emit cosmetic linter warnings in the canonical build;
+none are proof gaps or nonstandard axioms. This is a pinned canonical
+incremental build and separate endpoint-import axiom audit, not a claim
+that every imported dependency has been independently rechecked by a second
+kernel.
 
 Reproduce with `REVISED_REPLAY.md`. Compare versions in
-`REVISION_COMPARISON.md`, and see `OPTIMIZATION_LOG.md` for mathematical
+`REVISION_COMPARISON.md`, and see `OPTIMIZATION_LOG.md` for the mathematical
 simplifications.

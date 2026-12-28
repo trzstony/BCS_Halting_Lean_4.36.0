@@ -1,42 +1,45 @@
-Revised canonical target build: exit 0, 15480 jobs.
-Minimal final configuration replay: exit 0, 15480 jobs.
-Independent strict endpoint import audits: exit 0, 39 modules, 82 checks.
-Full canonical log SHA-256: 556119da356875af0350f4c4c1eb8accf7e4ccd36fa0a1666f04db9eb0ef491b
+Initial revised canonical target build and minimal configuration replay: exit 0, 15480 jobs.
+Final combined minimal configuration build: exit 0, 15485 jobs.
+Independent strict endpoint import audits: exit 0, 42 modules, 94 checks.
+Final canonical log SHA-256: c2ad1c69aa8376413ffcefe41e1f6b3579ccf3a5b7bd92d5e9ea69ee939dd78c
 
-ℹ [11701/11755] Replayed NativeQuadraticFiniteModel
-ℹ [12055/12243] Replayed NativeQuadraticJoinedCompiler
-ℹ [14069/14141] Replayed NativeQuadraticAnalyticSeparation
-ℹ [14125/14385] Replayed NativeRevisionTighterGap
-ℹ [14127/14385] Replayed NativeRevisionArbitraryRepetition
-ℹ [14803/15012] Replayed NativeQuadraticEndToEndEvidence
-ℹ [14805/15012] Replayed NativeRevisionQuadraticCore
-ℹ [14917/15012] Replayed NativeRevisionProgramSyntax
-ℹ [15009/15303] Replayed NativeRevisionQuadraticFinal
-ℹ [15011/15303] Replayed NativeRevisionQuadraticDecision
-ℹ [15132/15303] Replayed NativeRevisionUnamplified
-ℹ [15196/15303] Replayed NativeRevisionQuadraticMIP
-ℹ [15274/15303] Replayed NativeRevisionGroupQuadratic
-ℹ [15287/15303] Replayed NativeRevisionOperatorActive
-ℹ [15289/15303] Replayed NativeRevisionOperatorQuadratic
-ℹ [15324/15451] Replayed NativeRevisionConsequencesActualTrace
-ℹ [15365/15451] Replayed NativeRevisionConsequencesActualQC
-ℹ [15416/15451] Replayed NativeRevisionConsequencesActualGrowth
-ℹ [15421/15451] Replayed NativeRevisionConsequencesTraceEmitHamming
-ℹ [15426/15451] Replayed NativeRevisionAffineBarrier
-⚠ [15427/15451] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracial
-⚠ [15431/15451] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVector
-⚠ [15432/15451] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialWeightedBit
-⚠ [15433/15451] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelCorrection
-⚠ [15435/15451] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelLineWiring
-⚠ [15437/15451] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelConcrete
-ℹ [15440/15451] Replayed NativeRevisionConsequencesActualTraceNegative
-ℹ [15444/15451] Replayed NativeRevisionConsequencesActualHamming
-⚠ [15447/15455] Built Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelCompleteness (4.5s)
-ℹ [15448/15463] Built NativeRevisionQuadraticMIPComplete (6.6s)
-ℹ [15449/15463] Built NativeRevisionConsequencesTraceCompactSigned (6.5s)
-ℹ [15452/15463] Built NativeRevisionGroupGrowthCore (3.5s)
-ℹ [15455/15473] Built NativeRevisionNoUpperCertificates (5.8s)
-ℹ [15461/15477] Replayed NativeRevisionCoreProofRouteAudit
+ℹ [11701/12011] Replayed NativeQuadraticFiniteModel
+ℹ [12017/12219] Replayed NativeQuadraticJoinedCompiler
+ℹ [14069/14329] Replayed NativeQuadraticAnalyticSeparation
+ℹ [14123/14329] Replayed NativeRevisionTighterGap
+ℹ [14125/14329] Replayed NativeRevisionArbitraryRepetition
+ℹ [14803/14921] Replayed NativeQuadraticEndToEndEvidence
+ℹ [14805/14921] Replayed NativeRevisionQuadraticCore
+ℹ [14917/14921] Replayed NativeRevisionProgramSyntax
+ℹ [15009/15158] Replayed NativeRevisionQuadraticFinal
+ℹ [15011/15158] Replayed NativeRevisionQuadraticDecision
+ℹ [15132/15158] Replayed NativeRevisionUnamplified
+ℹ [15196/15409] Replayed NativeRevisionQuadraticMIP
+ℹ [15246/15409] Replayed NativeRevisionQuadraticMIPComplete
+ℹ [15275/15409] Replayed NativeRevisionGroupQuadratic
+ℹ [15288/15409] Replayed NativeRevisionOperatorActive
+ℹ [15290/15409] Replayed NativeRevisionOperatorQuadratic
+ℹ [15325/15409] Replayed NativeRevisionConsequencesActualTrace
+ℹ [15366/15409] Replayed NativeRevisionConsequencesActualQC
+ℹ [15418/15485] Replayed NativeRevisionConsequencesActualGrowth
+ℹ [15423/15485] Replayed NativeRevisionConsequencesTraceEmitHamming
+ℹ [15428/15485] Replayed NativeRevisionConsequencesTraceCompactSigned
+ℹ [15429/15485] Replayed NativeRevisionAffineBarrier
+⚠ [15430/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracial
+⚠ [15434/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVector
+⚠ [15435/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialWeightedBit
+⚠ [15436/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelCorrection
+⚠ [15438/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelLineWiring
+⚠ [15440/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelConcrete
+⚠ [15442/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelCompleteness
+ℹ [15444/15485] Replayed NativeRevisionConsequencesActualTraceNegative
+ℹ [15448/15485] Replayed NativeRevisionConsequencesActualHamming
+ℹ [15451/15485] Replayed NativeRevisionNoUpperCertificates
+ℹ [15454/15485] Replayed NativeRevisionGroupGrowthCore
+ℹ [15458/15485] Replayed NativeRevisionConsequencesActualHammingNegative
+ℹ [15460/15485] Replayed NativeRevisionGroupActualGrowthBridge
+⚠ [15463/15485] Replayed Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral
+ℹ [15467/15485] Replayed NativeRevisionCoreProofRouteAudit
 info: native-code-producer/NativeRevisionCoreProofRouteAudit.lean:9:0: Proof route HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised: 100257 reachable kernel constants; 0 unresolved references.
 info: native-code-producer/NativeRevisionCoreProofRouteAudit.lean:9:0: REQUIRED_DEPENDENCY HaltingLCS.NativeRevisionQuadraticCompiler.correct_from_actual_evidence
 info: native-code-producer/NativeRevisionCoreProofRouteAudit.lean:9:0: REQUIRED_DEPENDENCY HaltingLCS.NativeQuadraticEndToEndEvidence.evidence
@@ -50,12 +53,7 @@ info: native-code-producer/NativeRevisionCoreProofRouteAudit.lean:9:0: FORBIDDEN
 info: native-code-producer/NativeRevisionCoreProofRouteAudit.lean:9:0: FORBIDDEN_DEPENDENCY_ABSENT HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence
 info: native-code-producer/NativeRevisionCoreProofRouteAudit.lean:9:0: FORBIDDEN_DEPENDENCY_ABSENT HaltingGameValue.HaltingReducesToGameValue
 info: native-code-producer/NativeRevisionCoreProofRouteAudit.lean:9:0: PROOF_ROUTE_AUDIT_PASS HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised
-ℹ [15463/15477] Built NativeRevisionTracialField (2.4s)
-⚠ [15465/15479] Built Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral (5.8s)
-ℹ [15469/15480] Built NativeRevisionTracialKernelFieldSetup (5.1s)
-ℹ [15473/15480] Built NativeRevisionGroupActualGrowth (8.6s)
-ℹ [15474/15480] Built NativeRevisionTracialFieldSetup (30s)
-ℹ [15476/15480] Built NativeRevisionProofRouteAudit (36s)
+ℹ [15469/15485] Replayed NativeRevisionProofRouteAudit
 info: native-code-producer/NativeRevisionProofRouteAudit.lean:12:0: Proof route HaltingLCS.NativeAdaptiveTranscript.quadratic_mipStar_eq_RE: 101292 reachable kernel constants; 0 unresolved references.
 info: native-code-producer/NativeRevisionProofRouteAudit.lean:12:0: REQUIRED_DEPENDENCY HaltingLCS.NativeRevisionQuadraticMIP.re_subset_mipStarOneRound
 info: native-code-producer/NativeRevisionProofRouteAudit.lean:12:0: REQUIRED_DEPENDENCY HaltingLCS.NativeRevisionUnamplified.unamplifiedCompiler_correct
@@ -76,9 +74,16 @@ info: native-code-producer/NativeRevisionProofRouteAudit.lean:25:0: FORBIDDEN_DE
 info: native-code-producer/NativeRevisionProofRouteAudit.lean:25:0: FORBIDDEN_DEPENDENCY_ABSENT HaltingLCS.NativeActualAllRootEvidence.runtimeEvidence
 info: native-code-producer/NativeRevisionProofRouteAudit.lean:25:0: FORBIDDEN_DEPENDENCY_ABSENT HaltingGameValue.HaltingReducesToGameValue
 info: native-code-producer/NativeRevisionProofRouteAudit.lean:25:0: PROOF_ROUTE_AUDIT_PASS HaltingLCS.NativeRevisionQuadraticMIP.cor_mip_short_protocol
-ℹ [15477/15480] Built NativeRevisionTracialLineInventory (5.4s)
-ℹ [15479/15480] Built NativeRevisionTracialCVYDenseLocations (9.1s)
-ℹ [15480/15480] Built NativeRevisionTracialCVYInventory (53s)
+ℹ [15470/15485] Replayed NativeRevisionTracialField
+ℹ [15472/15485] Replayed NativeRevisionTracialKernelFieldSetup
+ℹ [15474/15485] Replayed NativeRevisionTracialFieldSetup
+ℹ [15476/15485] Replayed NativeRevisionTracialLineInventory
+ℹ [15478/15485] Replayed NativeRevisionTracialCVYInventory
+ℹ [15479/15485] Replayed NativeRevisionTracialCVYDenseLocations
+ℹ [15480/15485] Replayed NativeRevisionConsequencesTraceReverseLift
+ℹ [15482/15485] Built NativeRevisionGroupActualGrowth (7.3s)
+ℹ [15483/15485] Built NativeRevisionHammingREComplete (7.0s)
+ℹ [15485/15485] Built NativeRevisionTraceREComplete (14s)
 
 Independent endpoint axiom results:
 HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised: [propext, Classical.choice, Quot.sound]
@@ -163,3 +168,15 @@ HaltingLCS.NativeRevisionTracialLineInventory.lineList_polytime: [propext, Class
 HaltingLCS.NativeRevisionTracialLineInventory.lineList_exact: [propext, Classical.choice, Quot.sound]
 HaltingLCS.NativeRevisionTracialCVYInventory.geometry_polytime: [propext, Classical.choice, Quot.sound]
 HaltingLCS.NativeRevisionTracialCVYDenseLocations.nativeLocations_exact: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionHammingREComplete.regular_hamming_ite: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionHammingREComplete.whole_group_failure: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionHammingREComplete.recognize_re: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionHammingREComplete.recognize_yes: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionHammingREComplete.recognize_no: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionHammingREComplete.hamming_re_complete: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionConsequencesTraceReverseLift.reverse_family: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionTraceREComplete.recognize_re: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionTraceREComplete.recognize_yes: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionTraceREComplete.accepted_exact_trace: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionTraceREComplete.recognize_no: [propext, Classical.choice, Quot.sound]
+HaltingLCS.NativeRevisionTraceREComplete.trace_re_complete: [propext, Classical.choice, Quot.sound]

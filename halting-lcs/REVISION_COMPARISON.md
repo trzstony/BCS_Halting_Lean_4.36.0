@@ -29,3 +29,13 @@ Record exact manuscript hashes/title, check theorem statements and same construc
 
 ## Revised field-size proof and executable specialization
 The standalone revised field setup and mathematical decoder are checked in Lean 4.36.0: the original-space tracial decoder uses both allowed field inequalities; the predictable-vector statement uses arbitrary positive beta and q >= 2d+1. The revised executable smaller-field CVY selection satisfies target (b+1)^2 <= q < 2(b+1)^2, exact width and field-word enumeration, line inventory, geometry and dense location indexing, with polynomial running time. The kernel-field specialization selects at least L(2d+1). These are separate checked components, not a claim that the full revised packet emitter uses the smaller fields. The actual quadratic joined emitter uses the earlier verified, larger-field concrete packet runtime; this specialization satisfies the mathematical field hypotheses and preserves the exact degree-two coefficient width and all final polynomial-time/gap theorem conclusions. Do not claim the entire smaller-field packet/compiler chain has been verified unless its actual integrated replacement is constructed and audited.
+
+## General-input promise recognition (final follow-up)
+The trace and permutation/Hamming theorems now each include the full RE
+upper inclusion on valid explicit input lists, not only hardness on the
+actual compiler image. They use the same exact finite marked-group wire
+recognizer; the signed central-pair reverse construction supplies trace-one
+contractions on accepted group certificates. The regular-action identity
+also gives the whole-group equation failure fraction. See the exact
+NativeRevisionTraceREComplete and NativeRevisionHammingREComplete endpoints
+and the final audit inventory.

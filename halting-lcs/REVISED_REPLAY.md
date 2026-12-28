@@ -15,7 +15,7 @@ sha256sum -c REVISED_SOURCE_SHA256SUMS
 ```
 
 On a clean checkout, the build may take substantial time; the actual
-release validation also replays the same 39 target roots using the
+release validation also replays the same 42 target roots using the
 minimal Lake configuration. The proof-route audit modules listed in
 `REVISED_TARGETS.txt` check the actual dependency graph, including
 forbidden older-emitter and halting-reduction shortcuts. `lake build`

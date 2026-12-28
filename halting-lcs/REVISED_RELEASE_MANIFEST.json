@@ -1,10 +1,11 @@
 {
   "verified": true,
   "base_commit": "2ad11ba15e6e9008250746b20f9417140a547566",
+  "previous_revision_commit": "105453b65d186f49655619a6500a7f3a00168a07",
   "lean": "4.36.0",
-  "canonical_targets": 39,
-  "endpoint_audit_checks": 82,
-  "source_files": 226,
+  "canonical_targets": 42,
+  "endpoint_audit_checks": 94,
+  "source_files": 229,
   "source_sha256_manifest": "REVISED_SOURCE_SHA256SUMS",
   "files": [
     {
@@ -806,6 +807,13 @@
       "git_blob_sha": "351ea1d32211c0bbe31445f95b14c6b4e92ac8a7"
     },
     {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceReverseLift.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceReverseLift.lean",
+      "bytes": 8761,
+      "sha256": "e980372b57ab88a29172668558ae7cb4f296c56c3c4ef47a3afa2fac7f47dae8",
+      "git_blob_sha": "16b3707e8dd16f8006f8d5cbeea3b202345d8eaa"
+    },
+    {
       "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceSignedPermutation.lean",
       "local": "native-code-producer/NativeRevisionConsequencesTraceSignedPermutation.lean",
       "bytes": 5310,
@@ -857,9 +865,9 @@
     {
       "path": "halting-lcs/native-code-producer/NativeRevisionGroupActualGrowthBridge.lean",
       "local": "native-code-producer/NativeRevisionGroupActualGrowthBridge.lean",
-      "bytes": 7375,
-      "sha256": "8cad7990777d6c1380b8ce891f2e2bd60ae07b98af70dbf2fae9c37602c15d37",
-      "git_blob_sha": "1fb8b72289d56f1abbb490750fd53fc65854935c"
+      "bytes": 8044,
+      "sha256": "39cc9ee6ad08a011c36bf960245b8496a63c12edeb3424236f7f6c82f451cdf5",
+      "git_blob_sha": "f87e4709b4f20cc92182c5ea8f292a676088d50f"
     },
     {
       "path": "halting-lcs/native-code-producer/NativeRevisionGroupBoundedSearch.lean",
@@ -986,6 +994,13 @@
       "bytes": 1446,
       "sha256": "1418142e5511b1c43428874a8888007b624ae6b29d73158b1bf78c6b8b333dbc",
       "git_blob_sha": "c88a2f84e90b8576c6f5aee74563e2c2e60234b9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionHammingREComplete.lean",
+      "local": "native-code-producer/NativeRevisionHammingREComplete.lean",
+      "bytes": 6762,
+      "sha256": "bb49d8e60073a9fb7777df7f1ef045500e9fdcd38b2a4acd8ee6fffa0976d02e",
+      "git_blob_sha": "981ef2646d2983820e472cda1a12f2add0f4c3bf"
     },
     {
       "path": "halting-lcs/native-code-producer/NativeRevisionNoNegativeCertCore.lean",
@@ -1147,6 +1162,13 @@
       "bytes": 1893,
       "sha256": "bd22515c9d9e5a66516ba2da0a0f9d9c59882fe735eecdfd68f88d7f14fc6be6",
       "git_blob_sha": "f3be32512536cac5e777d3fe55131562ca0f0f6e"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTraceREComplete.lean",
+      "local": "native-code-producer/NativeRevisionTraceREComplete.lean",
+      "bytes": 11388,
+      "sha256": "1f9bce84203f5ad1ee5a003c4cd805c4070547aeed13b47d5453ca8266be07ef",
+      "git_blob_sha": "a22bc4820bb715b2b33a3888c370988dc25efd2a"
     },
     {
       "path": "halting-lcs/native-code-producer/NativeRevisionTracialCVYDenseLocations.lean",
@@ -1592,9 +1614,9 @@
     {
       "path": "halting-lcs/lakefile.toml",
       "local": "lakefile.toml",
-      "bytes": 41725,
-      "sha256": "55eea3552c1f0882e05cdfd399029cafc36c5a6ef60e6159e9ce19fa32e93602",
-      "git_blob_sha": "465fd6f9392b81059faa0980c344f4216471d614"
+      "bytes": 41845,
+      "sha256": "442695a90600012028b11fa0336e0a29322feb018df51e1ec31f7c1427d8c9bc",
+      "git_blob_sha": "e2077609cd971f42a2878c6af964b830428068ef"
     },
     {
       "path": "halting-lcs/README.md",
@@ -1606,65 +1628,65 @@
     {
       "path": "halting-lcs/OPTIMIZATION_LOG.md",
       "local": "OPTIMIZATION_LOG.md",
-      "bytes": 49668,
-      "sha256": "3fc3a0261d5e9c022b8af103ab07427c814cf2e6493e842f4fdbbcc4da21e879",
-      "git_blob_sha": "67535fb0c61da28f6adca671d012d2c8cd472d87"
+      "bytes": 50379,
+      "sha256": "07f62f4e06f545030b326bfc8ce3c2017aa6b31e3c2fc36097bd57628d285719",
+      "git_blob_sha": "463588d729d91550cdd95fba1f595bb96fe249ea"
     },
     {
       "path": "halting-lcs/REVISED_VERIFICATION.md",
       "local": "REVISED_VERIFICATION.md",
-      "bytes": 9950,
-      "sha256": "221eba0f9d83f5ebeee9ca782a74fe1fc104ecf899d5be3f8da2415cd1d7a881",
-      "git_blob_sha": "5116860bfd2c4d8171a031c7fc122703a2cc30fd"
+      "bytes": 10937,
+      "sha256": "4dc6c03fb11b38d3a83727435c9486bdd920b23b527d004b139780d5c2d40148",
+      "git_blob_sha": "94e7315e5a689086996bd9c9562797b4f10182ea"
     },
     {
       "path": "halting-lcs/REVISION_COMPARISON.md",
       "local": "REVISION_COMPARISON.md",
-      "bytes": 10646,
-      "sha256": "a1af735f4bc6fbaaff1361f244e72633abbf87e2a478155339b95c31cb714aa1",
-      "git_blob_sha": "e8ad5e578275d792b842746e3432501d0d2b83d2"
+      "bytes": 11242,
+      "sha256": "6b05b87969dc6a19c23358c9bb0d4b9d96bba476c3f4ecdfaeac3fc06344edf6",
+      "git_blob_sha": "1da1d289f50ca78f760e4812fdc6053bf283c404"
     },
     {
       "path": "halting-lcs/REVISED_REPLAY.md",
       "local": "REVISED_REPLAY.md",
       "bytes": 2809,
-      "sha256": "76a2c78e42b6704f9423b8eb2ac2b52bf1f2183da49cafc603f24f62e5669481",
-      "git_blob_sha": "289802dcf04d9ee3ab0c213c78715fe94d065efa"
+      "sha256": "30a11a09533bc42e584461f653a857ad91d89e892a48a76761273a54b527a63a",
+      "git_blob_sha": "5b9c54bc7f6083f23e1c229690a42f05cae62481"
     },
     {
       "path": "halting-lcs/REVISED_TARGETS.txt",
       "local": "REVISED_TARGETS.txt",
-      "bytes": 1448,
-      "sha256": "c2432155a3572f9ab971acf5c7504c1eff99f79a19fc5faf5eee4ac6e009e400",
-      "git_blob_sha": "019f2e9a0e6e271316fbf6101196a1fee20bab69"
+      "bytes": 1553,
+      "sha256": "c8fc48a76cdae9c2fb9508fbb07ede618c16f59465172bb67b90b4197132a097",
+      "git_blob_sha": "37c467be22f82ace1131d2a25d6b92184300ed58"
     },
     {
       "path": "halting-lcs/REVISED_ENDPOINTS.json",
       "local": "REVISED_ENDPOINTS.json",
-      "bytes": 7749,
-      "sha256": "6ac1e908e5cbe60060097128208e86461a03e9b66ce30fff759974cb67c6d3b4",
-      "git_blob_sha": "317f31a231c286f43466cce8c2ddcca54cd0977f"
+      "bytes": 8682,
+      "sha256": "73a6fa687221ed547d5dd98dbaf13dd7879bbf7d180c83e0fc50c4349a2f5858",
+      "git_blob_sha": "fd55b96015402be8da66cdc2b6d48304d71d77c6"
     },
     {
       "path": "halting-lcs/REVISED_ENDPOINT_AXIOMS.json",
       "local": "REVISED_ENDPOINT_AXIOMS.json",
-      "bytes": 29459,
-      "sha256": "762dba06ca858eb2b197b9fe9a5b5253690e8c7f996e495e05849b74e6335523",
-      "git_blob_sha": "99dd516c4c5e126af574a9ce198c1f8b1d6d2aac"
+      "bytes": 32942,
+      "sha256": "d3c232ed770059e4bf67cc291a03162e4f55acd5ec1ba38ad0d668a3fc5b7b8f",
+      "git_blob_sha": "498b4e56008eca8b3d8b69c67020dad772664e76"
     },
     {
       "path": "halting-lcs/REVISED_BUILD_AND_AXIOMS.log",
       "local": "REVISED_BUILD_AND_AXIOMS.log",
-      "bytes": 16950,
-      "sha256": "1d9b71cbf6cb42833f153baa9b91eba285888a1ad1ec52ee95f35a48a42c4884",
-      "git_blob_sha": "5e1a89f0505a21f92e3a4d4acfe045c936c70d36"
+      "bytes": 18487,
+      "sha256": "c5c0a6ed8838621f1defc814d87f11594759e97ea7e8a800a063f7647ade249f",
+      "git_blob_sha": "3aac7ee26eb666239b0f73b7a90708056233508e"
     },
     {
       "path": "halting-lcs/REVISED_SOURCE_SHA256SUMS",
       "local": "REVISED_SOURCE_SHA256SUMS",
-      "bytes": 29172,
-      "sha256": "d96e89c08ab0ad7b2cdbe765ed876e9e6a382567c26f154cc5ab7ad6ecd53927",
-      "git_blob_sha": "0cd2acaa4f467d2801f101582caa9c9f6a9b0591"
+      "bytes": 29553,
+      "sha256": "e76180f05c580c1b377d3e3a67608706fc6587d792cbad9094b5bdd9a76ec328",
+      "git_blob_sha": "51a345c9f05605d6c8d60637d34d606bef267d03"
     }
   ]
 }

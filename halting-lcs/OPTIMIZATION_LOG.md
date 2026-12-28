@@ -725,3 +725,14 @@ is assembled from these identities and the fixed-ancilla dilation.
   and trace backends. The same concrete evidence now proves all of these
   endpoints; the separation prevents accidental use of an unrelated older
   emitter or a second rounding of an arbitrary reflection assignment.
+
+- To recognize the arbitrary-input trace promise, reuse one finite
+  ordinary solution-group certificate checker for both trace and Hamming.
+  In the reverse direction, the central fixed-point-free marker pairs the
+  regular-action points; one representative per pair yields a signed
+  permutation action on the antisymmetric pair basis. This supplies an
+  exact trace-one witness, excluding every arbitrary-contraction
+  trace-small negative input. This avoids enumerating continuous matrices.
+- The regular action distance is exactly the inequality indicator of two
+  group elements, so the Hamming lower bound gives the whole-equation
+  failure fraction for arbitrary finite groups with nonidentity marker.

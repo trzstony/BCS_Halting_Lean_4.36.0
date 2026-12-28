@@ -918,7 +918,112 @@
       "missing": [],
       "unexpected": {},
       "log": "NativeRevisionTracialCVYDenseLocations.log"
+    },
+    "NativeRevisionHammingREComplete": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionHammingREComplete.regular_hamming_ite",
+        "HaltingLCS.NativeRevisionHammingREComplete.whole_group_failure",
+        "HaltingLCS.NativeRevisionHammingREComplete.recognize_re",
+        "HaltingLCS.NativeRevisionHammingREComplete.recognize_yes",
+        "HaltingLCS.NativeRevisionHammingREComplete.recognize_no",
+        "HaltingLCS.NativeRevisionHammingREComplete.hamming_re_complete"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionHammingREComplete.regular_hamming_ite": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionHammingREComplete.whole_group_failure": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionHammingREComplete.recognize_re": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionHammingREComplete.recognize_yes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionHammingREComplete.recognize_no": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionHammingREComplete.hamming_re_complete": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionHammingREComplete.log"
+    },
+    "NativeRevisionConsequencesTraceReverseLift": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionConsequencesTraceReverseLift.reverse_family"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionConsequencesTraceReverseLift.reverse_family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionConsequencesTraceReverseLift.log"
+    },
+    "NativeRevisionTraceREComplete": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTraceREComplete.recognize_re",
+        "HaltingLCS.NativeRevisionTraceREComplete.recognize_yes",
+        "HaltingLCS.NativeRevisionTraceREComplete.accepted_exact_trace",
+        "HaltingLCS.NativeRevisionTraceREComplete.recognize_no",
+        "HaltingLCS.NativeRevisionTraceREComplete.trace_re_complete"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTraceREComplete.recognize_re": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTraceREComplete.recognize_yes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTraceREComplete.accepted_exact_trace": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTraceREComplete.recognize_no": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTraceREComplete.trace_re_complete": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTraceREComplete.log"
     }
   },
-  "endpoint_count": 82
+  "endpoint_count": 94
 }
