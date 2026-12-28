@@ -1,0 +1,162 @@
+{
+  "NativeRevisionQuadraticFinal": [
+    "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised",
+    "HaltingLCS.NativeRevisionQuadraticFinal.linmip_halting",
+    "HaltingLCS.NativeRevisionQuadraticFinal.all_counts_completeness",
+    "HaltingLCS.NativeRevisionQuadraticFinal.exact_output_count",
+    "HaltingLCS.NativeRevisionQuadraticFinal.weighted_presentation_revised",
+    "HaltingLCS.NativeRevisionQuadraticFinal.recognizable_words",
+    "HaltingLCS.NativeRevisionQuadraticFinal.syntax_pairs",
+    "HaltingLCS.NativeRevisionQuadraticFinal.explicit_machine_tables"
+  ],
+  "NativeRevisionQuadraticDecision": [
+    "HaltingLCS.NativeGridFeasibility.LiteralWire.quadratic_binary_wire_re_complete_poly"
+  ],
+  "NativeRevisionQuadraticMIPComplete": [
+    "HaltingLCS.NativeAdaptiveTranscript.quadratic_mipStar_eq_RE",
+    "HaltingLCS.NativeAdaptiveTranscript.quadratic_oneRound_mipStar_eq_RE"
+  ],
+  "NativeRevisionGroupQuadratic": [
+    "HaltingLCS.NativeRevisionGroupQuadratic.marked_group_re_complete_three",
+    "HaltingLCS.NativeRevisionGroupQuadratic.finite_marked_group_re_complete_three"
+  ],
+  "NativeRevisionOperatorQuadratic": [
+    "HaltingLCS.NativeRevisionOperator.operator_of_witness",
+    "HaltingLCS.NativeRevisionOperator.quadratic_operator_correct",
+    "HaltingLCS.NativeRevisionOperator.quadratic_operators_polytime",
+    "HaltingLCS.NativeRevisionOperator.quadratic_operators_explicit_tables"
+  ],
+  "NativeRevisionConsequencesActualTrace": [
+    "HaltingLCS.NativeRevisionConsequencesActualTrace.actual_quadratic_trilinear"
+  ],
+  "NativeRevisionConsequencesActualQC": [
+    "HaltingLCS.NativeRevisionConsequencesActualQC.actual_quadratic_every_output_commuting"
+  ],
+  "NativeRevisionConsequencesActualGrowth": [
+    "HaltingLCS.NativeRevisionConsequencesActualGrowth.actual_quadratic_eventual_growth"
+  ],
+  "NativeRevisionConsequencesTraceEmitHamming": [
+    "HaltingLCS.NativeRevisionConsequencesTraceEmitHamming.emitted_permutation_hamming"
+  ],
+  "NativeRevisionConsequencesTraceCompactSigned": [
+    "HaltingLCS.NativeRevisionConsequencesTraceCompactSigned.compileCompactFinal_positive_signed"
+  ],
+  "NativeRevisionAffineBarrier": [
+    "HaltingLCS.NativeRevisionAffineBarrier.scalar_iff",
+    "HaltingLCS.NativeRevisionAffineBarrier.decidable_feasibility",
+    "HaltingLCS.NativeRevisionAffineBarrier.no_affine_reduction"
+  ],
+  "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracial": [
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracial.polynomial_decoder"
+  ],
+  "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVector": [
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVector.predictable_vector_parameterized"
+  ],
+  "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialWeightedBit": [
+    "Papers.LowTotalDegree.BCSHalting.CVY.Weighted.Revised.soundness"
+  ],
+  "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelCompleteness": [
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernel.honest_legal"
+  ],
+  "NativeRevisionConsequencesActualHamming": [
+    "HaltingLCS.NativeRevisionConsequencesActualHamming.actual_quadratic_hamming"
+  ],
+  "NativeRevisionNoUpperCertificates": [
+    "HaltingLCS.NativeRevisionNoUpperCertificates.no_complete_trace_upper_certificates"
+  ],
+  "NativeRevisionGroupActualGrowth": [
+    "HaltingLCS.NativeRevisionGroupActualGrowth.actual_group_and_permutation_growth",
+    "HaltingLCS.NativeRevisionGroupActualGrowth.actual_group_order_growth",
+    "HaltingLCS.NativeRevisionGroupActualGrowth.actual_permutation_degree_growth"
+  ],
+  "NativeRevisionQuadraticMIP": [
+    "HaltingLCS.NativeRevisionQuadraticMIP.cor_mip_short_protocol",
+    "HaltingLCS.NativeRevisionQuadraticMIP.lower_gap_protocol",
+    "HaltingLCS.NativeRevisionQuadraticMIP.re_subset_mipStarOneRoundConstantGap",
+    "HaltingLCS.NativeRevisionQuadraticMIP.re_subset_mipStarOneRound"
+  ],
+  "NativeRevisionUnamplified": [
+    "HaltingLCS.NativeRevisionUnamplified.base_of_witness",
+    "HaltingLCS.NativeRevisionUnamplified.cor_algorithm"
+  ],
+  "NativeRevisionTighterGap": [
+    "HaltingLCS.NativeRevisionTighterGap.value_le_9134",
+    "HaltingLCS.NativeRevisionTighterGap.all_large_repetitions",
+    "HaltingLCS.NativeRevisionTighterGap.all_large_literal_comparison"
+  ],
+  "NativeRevisionArbitraryRepetition": [
+    "HaltingLCS.NativeRevisionArbitraryRepetition.all_large_repetitions_below",
+    "HaltingLCS.NativeRevisionArbitraryRepetition.all_large_simultaneous"
+  ],
+  "NativeRevisionProgramSyntax": [
+    "HaltingLCS.NativeRevisionProgramSyntax.binaryHALT_re",
+    "HaltingLCS.NativeRevisionProgramSyntax.exact_at",
+    "HaltingLCS.NativeRevisionProgramSyntax.malformed"
+  ],
+  "NativeQuadraticFiniteModel": [
+    "HaltingLCS.NativeQuadratic.marker_wordEval_agrees",
+    "HaltingLCS.NativeQuadratic.finite_model"
+  ],
+  "NativeQuadraticEndToEndEvidence": [
+    "HaltingLCS.NativeQuadraticEndToEndEvidence.evidence"
+  ],
+  "NativeQuadraticJoinedCompiler": [
+    "HaltingLCS.NativeQuadraticJoinedCompiler.outputData_polytime",
+    "HaltingLCS.NativeQuadraticJoinedCompiler.outputData_exact"
+  ],
+  "NativeQuadraticAnalyticSeparation": [
+    "HaltingLCS.NativeQuadraticAnalytic.uniform_quadratic_separation",
+    "HaltingLCS.NativeQuadraticAnalytic.quadratic_joint_positive"
+  ],
+  "NativeRevisionOperatorActive": [
+    "HaltingLCS.NativeRevisionOperator.active_operator_gap",
+    "HaltingLCS.NativeRevisionOperator.operator_gap_pos",
+    "HaltingLCS.NativeRevisionOperator.active_operator_promise"
+  ],
+  "NativeRevisionGroupGrowthCore": [
+    "HaltingLCS.NativeRevisionGroupSplit.positive_fixedpointfree_permutation",
+    "HaltingLCS.NativeRevisionGroupSplit.eventual_group_and_perm_growth"
+  ],
+  "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral": [
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral.predictable_table",
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral.predictable_vector_parameterized"
+  ],
+  "NativeRevisionProofRouteAudit": [
+    "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised",
+    "HaltingLCS.NativeAdaptiveTranscript.quadratic_mipStar_eq_RE",
+    "HaltingLCS.NativeRevisionQuadraticMIP.cor_mip_short_protocol"
+  ],
+  "NativeRevisionQuadraticCore": [
+    "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised",
+    "HaltingLCS.NativeRevisionQuadraticFinal.linmip_halting",
+    "HaltingLCS.NativeRevisionQuadraticFinal.all_counts_completeness",
+    "HaltingLCS.NativeRevisionQuadraticFinal.exact_output_count",
+    "HaltingLCS.NativeRevisionQuadraticFinal.weighted_presentation_revised"
+  ],
+  "NativeRevisionCoreProofRouteAudit": [
+    "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised"
+  ],
+  "NativeRevisionTracialField": [
+    "HaltingLCS.NativeRevisionTracialField.cvy_field",
+    "HaltingLCS.NativeRevisionTracialField.kernel_field"
+  ],
+  "NativeRevisionTracialKernelFieldSetup": [
+    "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.selected",
+    "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.setup_polytime",
+    "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.field_condition"
+  ],
+  "NativeRevisionTracialFieldSetup": [
+    "HaltingLCS.NativeRevisionTracialFieldSetup.Bit.selected",
+    "HaltingLCS.NativeRevisionTracialFieldSetup.Bit.modulus_polytime"
+  ],
+  "NativeRevisionTracialLineInventory": [
+    "HaltingLCS.NativeRevisionTracialLineInventory.lineList_polytime",
+    "HaltingLCS.NativeRevisionTracialLineInventory.lineList_exact"
+  ],
+  "NativeRevisionTracialCVYInventory": [
+    "HaltingLCS.NativeRevisionTracialCVYInventory.geometry_polytime"
+  ],
+  "NativeRevisionTracialCVYDenseLocations": [
+    "HaltingLCS.NativeRevisionTracialCVYDenseLocations.nativeLocations_exact"
+  ]
+}

@@ -85,3 +85,12 @@ uses standalone copies of some of the bundle's sections, both define
   one in the table above.
 * `COROLLARY_CORRESPONDENCE.md` and `MANUSCRIPT_LABEL_AUDIT.md` are working documents that still
   describe Corollary 17 as pending; the final list of endpoints is `COROLLARY_ENDPOINTS.json`.
+
+## December 28 quadratic revision
+
+The revised degree-two Halting–LCS construction and its revised corollaries
+have now been checked end to end in Lean 4.36.0. See
+[REVISED_VERIFICATION.md](REVISED_VERIFICATION.md) for the manuscript-to-Lean
+mapping, exact axiom and dependency audits, and the distinction between the
+actual quadratic compiler and the earlier construction documented above.
+[REVISED_REPLAY.md](REVISED_REPLAY.md) gives the pinned replay instructions.

@@ -647,3 +647,81 @@ that would leak the first answer or identify duplicate private seeds.
 The syntax, polynomial-time routines, path enumeration and local
 tensor/Born identity have been checked. The two-way score transport
 is assembled from these identities and the fixed-ancilla dilation.
+
+## December 28 revision work (checked in Lean 4.36.0)
+
+- The scalar gap proof does not need new Fourier estimates for 0.9134: the existing
+  28-exponent amplification count in the exact occurrence compiler is enough to
+  make the repeated value < 1/4,000,000 (and hence its square root ≤ 1/2000).
+  The quadratic certificate then excludes correlation ≥ 8268/10000. Preserve
+  the quantifier over every fixed k≥k₀ rather than only one chosen k.
+- Quadratic presentation: replace corner compression and long forbidden products
+  by exposed corner projections and transition conjugates with unique
+  extension even when the marker is zero; degree-two products span the
+  degree-four space. This may shrink both sampled widths and generator count,
+  but the actual finite-table and emitter bridges must use the new indexed spaces.
+- The new commuting-promise lower bound can use a parameterized recursion
+  theorem with a parallel semidecision (language membership or formal
+  certificate that the marker dies). This must be tied to each emitted list,
+  not merely a single diagonal counterexample.
+- The exact three-bit program syntax recognizes precisely encoded halting pairs
+  by computably decoding the preorder representation and applying RE evaluation.
+  For malformed strings, strict injectivity lets the generic RE-image lemma
+  handle the negative case. Pass original bits plus sentinel to one fixed
+  recognizing program; this avoids exponential Nat.Partrec.Code structural
+  index expansion.
+- A general all-large-repetitions lemma now chooses a single integer threshold
+  via the logarithm of the required positive target and the absolute
+  exponential decay rate. It specializes to 1/4,000,000 or
+  min(1/4,000,000, ε²), serving both 0.9134 and trilinear gap simultaneously.
+  The abstract analytic threshold replay passes; the actual repetition theorem
+  is discharged by the earlier port, never assumed by public end-to-end claims.
+- Affine optimality: a linear functional on the binary algebra can send both
+  the unit and the nonzero marker to 1; reducing to a finite scalar search
+  proves decidability even for repeated indices. This avoids relying on a
+  Gaussian-elimination implementation or on an unproved computational claim.
+- The revised small-field classical decoder uses incidence counting for a
+  nonzero point-line defect and the exact characterization only at zero
+  defect. The two-arm decoder has now been checked against the actual
+  previous tracial framework (Lean 4.36.0, three standard axioms), without
+  requiring the general literature formulation in fields outside the
+  paper's range. The standalone predictable-vector under only 2d+1 ≤ q is supplied
+  by the sharper direct argument for arbitrary β below.
+- For arbitrary reflections, the row's four squared relation defects
+  equal the stated residual and three commutators exactly. Apply the
+  finite local normal-closure certificate directly, then retain its mean
+  under ceiling copies and occurrence-wise compact-name transport. This
+  avoids converting arbitrary reflection tuples to game strategies and
+  re-rounding them; the generic compact-array promise is checked.
+- Shorten length-four/five group words by introducing actual prefix
+  values. The exact finite quotient extension works in either direction;
+  the sum-of-three errors gives factor nine after squaring. The raw
+  active-name inventory provides a finite alphabet and polynomial
+  serialization without inflating an arbitrary Encodable index.
+- The unamplified game, arbitrary operator gap and final repeated
+  comparison must share one row-fidelity certificate. Certify exact
+  weighted occurrence transport before any analytic argument. The
+  source-level revised joins reuse the same finite quotient and mean
+  separation. These joins now pass the actual revised canonical build.
+- **Checked Dec 28:** the standalone predictable-vector lemma requires no
+  new beta-dependent minimax argument and no stronger global polynomial
+  decoding hypothesis. Use the existing sharp arbitrary-table legal
+  predictor with linear defect factor 2^122, then separate the trace score
+  for the square roots of its POVM effects to extract a unit vector.
+  Taking κ=β/2^122 establishes the exact q≥2d+1 range and arbitrary β
+  prediction (explicit table and pointwise maximum). The new
+  HaltingLCSRevisedTracialVectorGeneral module passed strict Lean 4.36.0
+  replay and both endpoint axiom audits use only the standard three.
+- Expose the exact joined-language negative transport in arbitrary
+  nonempty finite dimensions as one assignment-gap theorem; the
+  finite-subset version used by the local compiler is then a direct
+  specialization. The weighted-presentation endpoint also states the
+  polynomial-time emitted raw list, exact full-support rational weights,
+  and the positive single-generator marker together, on one actual output.
+  This stronger statement passed the canonical quadratic core build
+  and exact endpoint/dependency audit.
+
+- Separate exact compiled presentation law from generic operator, game,
+  and trace backends. The same concrete evidence now proves all of these
+  endpoints; the separation prevents accidental use of an unrelated older
+  emitter or a second rounding of an arbitrary reflection assignment.

@@ -1,0 +1,1670 @@
+{
+  "verified": true,
+  "base_commit": "2ad11ba15e6e9008250746b20f9417140a547566",
+  "lean": "4.36.0",
+  "canonical_targets": 39,
+  "endpoint_audit_checks": 82,
+  "source_files": 226,
+  "source_sha256_manifest": "REVISED_SOURCE_SHA256SUMS",
+  "files": [
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticFiniteTransfer.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticFiniteTransfer.lean",
+      "bytes": 6318,
+      "sha256": "5be6fb707ffa65862e14b02ce804a6794222a6c28310bb988cbcba36df87cea9",
+      "git_blob_sha": "257989c85226c9b8775d29b3982876a069dd965c"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticFive.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticFive.lean",
+      "bytes": 7017,
+      "sha256": "05c364cb7815e4eb74cd46642d23808ddaba94d288175100f1acfc73bc25322f",
+      "git_blob_sha": "7c8e3729e09a48594aeda5ad0759f7410c9869d2"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticFull.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticFull.lean",
+      "bytes": 15517,
+      "sha256": "7cba2a3afc1cbf13fa08fbc3ca9ed29801e6374ae8d334df954cd4e0ac486b03",
+      "git_blob_sha": "9406319f8814b8529d2b95b4f289c091ffb5be9b"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticGates.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticGates.lean",
+      "bytes": 5647,
+      "sha256": "94c9d35fb26c067952b3b7934a9939d1443a93896c40cfaf6c2d9b7d0330b2c9",
+      "git_blob_sha": "0bdce2f0723d029def3114c4df49e77a374f3b9a"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticJoint.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticJoint.lean",
+      "bytes": 9794,
+      "sha256": "84da8ef323f7127e4a91d6cd45bb1823f8413e22202f01f3eaadb4ee1de8ca02",
+      "git_blob_sha": "18e0e4cd8bf717e60434288ffb9c529cf6313e5c"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticMarkedModel.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticMarkedModel.lean",
+      "bytes": 1117,
+      "sha256": "dcda837bdf8d82b75eb920a79af2ac17f76daf07ee1164fd04c22e0cbed53087",
+      "git_blob_sha": "7d678667d9df0b68997f8ceda0f3f1c5bb54fab7"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticRootGate.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticRootGate.lean",
+      "bytes": 4067,
+      "sha256": "9f9af2d58f583491155def52c4e1bbc5c7650d2e5f54c9880275122918483aec",
+      "git_blob_sha": "2748ebc12b96af7ff6f2ca8ad93aef5f84ff5036"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticRound.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticRound.lean",
+      "bytes": 15014,
+      "sha256": "2887e52e86dddcae02446f14a7fa11d5a6bc44c1a8741fb2ec2631ca31ea3bcc",
+      "git_blob_sha": "089f834eb324e9a6cd9c9aa36767b79b1378ec60"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedAtoms.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedAtoms.lean",
+      "bytes": 1370,
+      "sha256": "5ccbdec1e5160ec29e52107541e29f6f0118aac7c51679690d6f73c313460124",
+      "git_blob_sha": "6da0f97d96411f0d2ee4e5a016079b83b9f3aa0b"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedLocalControls.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedLocalControls.lean",
+      "bytes": 3663,
+      "sha256": "21212c970a7e541a057f89282df203a82584b02b1d4024e9f1fef2adf7892ae4",
+      "git_blob_sha": "12f627de6930c7a1b5166bbb2cb3fc0d2afc7668"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedRootOperations.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedRootOperations.lean",
+      "bytes": 3270,
+      "sha256": "b629762f8af89567972210e8ab3f9091e78dd72ee16a8ed3bb7a9d1b37b99b49",
+      "git_blob_sha": "4981389310fab93303ab526d1ff534fe2bcda347"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedV1Boundary.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedV1Boundary.lean",
+      "bytes": 9252,
+      "sha256": "40a3dc917c65f7d6d8df8665081bd0974f52e6c4eec4fe3faaa29471f2a7d4eb",
+      "git_blob_sha": "7ede0851caeee2b1540abdae59dcf13a414b41fe"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedValues.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedValues.lean",
+      "bytes": 3891,
+      "sha256": "ff99eea46ca6079cb1f0630bd3d067d501e80707eb4c1fbb4f0410c3533b271c",
+      "git_blob_sha": "6be4b529fb2e3a5b9f3fb996ecca9a6f12e7b96f"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedWalk.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualAmplifiedWalk.lean",
+      "bytes": 1820,
+      "sha256": "060075475ddb42e60685d45755609118cc107ed0c8a9f8f64509c2123f6bfd65",
+      "git_blob_sha": "8fd57b8f6a216c2a18ff28944f49c0996ca30712"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualApproxRoots.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualApproxRoots.lean",
+      "bytes": 4119,
+      "sha256": "cb5d0f037068ae3be393416533cd7ff934e2811d263cf4f63132666b942e3707",
+      "git_blob_sha": "e9972a88d9a8987cef3426144473aa5907d27d2d"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualAuxiliaryAliases.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualAuxiliaryAliases.lean",
+      "bytes": 6704,
+      "sha256": "9e11943c2aaf8d2dbd1a86694d8964cd435d4ea3eb0522c7c9b376a500ef53de",
+      "git_blob_sha": "6ac562d5d2bb12a7445e9ee02386b89c4baff97a"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualBinaryAcross.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualBinaryAcross.lean",
+      "bytes": 3503,
+      "sha256": "aae7e6d4272b35255964f8ec6c203a461c96f7e53c3e2ca0a9a018de459d8b62",
+      "git_blob_sha": "7f272c7cbe6a0ff520e42e9d8a95683f282bbe80"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCenterModelLive.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCenterModelLive.lean",
+      "bytes": 1879,
+      "sha256": "129f7edad63787db1c791a8cd09b6304470d4c55064187bf9be984de7bb21af1",
+      "git_blob_sha": "d696d0eac9fad3af244a21a858362fab3dc286e6"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCenterPartition.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCenterPartition.lean",
+      "bytes": 1627,
+      "sha256": "478e785bb99f3a7a3dc043276750f4721b2e10df35b81d1a86fa7a763bf67108",
+      "git_blob_sha": "bf9bd51a1db340493d210ae845374a27923068e0"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualChosenFirstBoundary.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualChosenFirstBoundary.lean",
+      "bytes": 4834,
+      "sha256": "3156c89e3b7def7de21b20c20b6f95f0b9e0f966b76088a956d2035f8f14e551",
+      "git_blob_sha": "f796c6c0b38ba5cb902b0e570f91dabc933e6a33"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCoefficientGates.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCoefficientGates.lean",
+      "bytes": 4109,
+      "sha256": "1586ba05299df017e166ee329fb030cf453f0c5ffb53fa8acede5ac2ec7f58eb",
+      "git_blob_sha": "766616bba8322df9db9f678e7a6af677a92b465a"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrors.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrors.lean",
+      "bytes": 6387,
+      "sha256": "639631f2ad556348437f55751faaede3414eb11c7a99282146af5dd330401ea8",
+      "git_blob_sha": "8ddec0af5bdabbc9ded56cbf30763ad0d3b89cfa"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrorsChain.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrorsChain.lean",
+      "bytes": 5396,
+      "sha256": "d9bf796828fc58a5ee52ad51081ba4ba6b5fbcfe1c6b6f8a1046be4bbd507105",
+      "git_blob_sha": "c18ee323bd100c6a8cf4fc93078203f3c8da3ea3"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrorsComposition.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrorsComposition.lean",
+      "bytes": 4297,
+      "sha256": "d4f51104e71972890ec170f85be4e6c23825295c06c1b594d59d2ec58cf226ab",
+      "git_blob_sha": "05c220fc9d5f68fba2edc09ac967af6b8196c92a"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrorsProducts.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCornerErrorsProducts.lean",
+      "bytes": 3890,
+      "sha256": "0c71a5e6949839a5f467e79360afab123aeb593698a7583bad60ffc7027174d5",
+      "git_blob_sha": "59d72619a5c89837fa95f1e77d40b5a3849621fd"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCornerIdentities.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCornerIdentities.lean",
+      "bytes": 5539,
+      "sha256": "0751e71189272d91b0a38faefa2c82f3ffb4e3b168b763c0efaafe068d7c9edb",
+      "git_blob_sha": "1769a16e5971c055b55f7bb33d329c22b7545729"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualCornerMarker.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualCornerMarker.lean",
+      "bytes": 2810,
+      "sha256": "c1e1a2ea798433eab40eb56f6ffea443dce97f8391dd23360e0a9ac628370a98",
+      "git_blob_sha": "ed1a07d7fc999961ff7c6a95f622481b2a8adb90"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualDiagonalCoordinates.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualDiagonalCoordinates.lean",
+      "bytes": 2448,
+      "sha256": "e90a5305a4c78f786d5ca244809aaa8ea6f45e646efb62edfc601e217301e222",
+      "git_blob_sha": "6f28dab54a0ce84edf133b01264f3cbf94a338c3"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualFiberMask.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualFiberMask.lean",
+      "bytes": 1092,
+      "sha256": "0fa13d4d33aeb22438da960566f5cc44c044b4f7e96d09077d3231d7feddaa88",
+      "git_blob_sha": "3dc6d6fe30ce67b6c1758e0b477d07fb7d9d1960"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualFiniteCodeSpec.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualFiniteCodeSpec.lean",
+      "bytes": 4794,
+      "sha256": "b4800c5e4b08f52e5ac8e25a54c299c066910c7e62317c96d3008a76f04e8b3c",
+      "git_blob_sha": "b8ca9ec1bda693c3dd2dcfd41e53ca5d37932137"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualFiniteRootTests.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualFiniteRootTests.lean",
+      "bytes": 4505,
+      "sha256": "888f4edbcfea599b751905c0ffd335edd4d8edb96edb7fd578b2ec01464a3b64",
+      "git_blob_sha": "ff6a49e4673be73beac19931506aa06978a10294"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualFirstIdentities.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualFirstIdentities.lean",
+      "bytes": 3421,
+      "sha256": "9a01388b0e4bdf1858504975bc861f7579d61d851dc4dafb2d66832e83024b72",
+      "git_blob_sha": "756dbd3f7e3abd8ca9deac11540d73f3fec5935e"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualFirstStage.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualFirstStage.lean",
+      "bytes": 2116,
+      "sha256": "6a9dde5cc92fdf0927d10714c83b87a829fd8dedb9be4097efa95308ed180a6c",
+      "git_blob_sha": "6116ccfc06e3b3698558e36e7c8f9de64e447d5f"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualGateQuotient.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualGateQuotient.lean",
+      "bytes": 8563,
+      "sha256": "be41192596b1c164ac88ed9e01c5729a019f881f4a685baa93a49e8d19f7ad7b",
+      "git_blob_sha": "444f3700daf3fd220b88dcec97c8b1e99bcb1eac"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualLiveMeanControls.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualLiveMeanControls.lean",
+      "bytes": 4166,
+      "sha256": "9daa3536bac9f3e49e1000957a7cc5fb483651089c3664d4161a21d18ec87abc",
+      "git_blob_sha": "56bee850e232c1efaee1f19631076c3a0e57bf20"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualMeanSelectedControls.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualMeanSelectedControls.lean",
+      "bytes": 4323,
+      "sha256": "b69f72fc646590887d2dde6f00cad3904f2f7ce8204b6391fbf1177ebdcfd419",
+      "git_blob_sha": "30df978ab842e8f9ed6fe16d815229768e231c54"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualMixedCommutant.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualMixedCommutant.lean",
+      "bytes": 5415,
+      "sha256": "cd556564ec0889d274529ef44b1f993c3576f3a408caec517de32c983c5c5ce0",
+      "git_blob_sha": "6db2a584c850c8f48bdb2eb0913c92d297279263"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualMixedGroupJoin.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualMixedGroupJoin.lean",
+      "bytes": 6431,
+      "sha256": "75e7140280987ee2ee097a3bee8b6525d53e6a26b4a394cdfc95277cf8cf0555",
+      "git_blob_sha": "8b234e1e073e8e4e27ec1e43dcb40d8ae193a539"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualMixedQuotientGlue.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualMixedQuotientGlue.lean",
+      "bytes": 4592,
+      "sha256": "1120f1d1ed5d10a442bc14b6a777961a1c64dad357d1f2ac7fae8b478fe65d40",
+      "git_blob_sha": "9c885f8ad5e8379ec72bad0c19a570dc105afb28"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualPermutationAcross.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualPermutationAcross.lean",
+      "bytes": 1737,
+      "sha256": "abe9ef91cf65c3fbf6b58337e3475f6a537a22d772c5c3b23ac815d666e2c61a",
+      "git_blob_sha": "ddc140043bda87960d080daea2eb2324c7615df7"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualPermutationLocalize.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualPermutationLocalize.lean",
+      "bytes": 4511,
+      "sha256": "a7ddf22273106f066a41d795c82d052ccc1fddc28d50275c6ed3b690c474f4f4",
+      "git_blob_sha": "27c329df942ed6ed3bb36b9e72cb36e38f239980"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualPermutationUniform.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualPermutationUniform.lean",
+      "bytes": 6153,
+      "sha256": "e64fab44494cbe78c74f1fe17dd3d64dbe8b0bc8e096302e32b4cd9f0bcda623",
+      "git_blob_sha": "789adfdab6223b0bdce894cf0ec02fea9014f2cc"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualPickedActionConclusion.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualPickedActionConclusion.lean",
+      "bytes": 9631,
+      "sha256": "480cc177b93b8e92e952e288f8ca7e79617897d4110a99488b0a0012a2d2f4b5",
+      "git_blob_sha": "34c9d6c7c2842f9a6db5ad24d6b57e09aa65adeb"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualPickedBinary.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualPickedBinary.lean",
+      "bytes": 6648,
+      "sha256": "586d6e17d1f9b3e422fda1a76f55a2b3e26e167fc8c2548bfc2ad47683fc9413",
+      "git_blob_sha": "162a600f78609de2ac4b150dba72b635ee3d9921"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualPickedData.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualPickedData.lean",
+      "bytes": 11772,
+      "sha256": "9eab8ad43dc40fbecb56584fab1993bec1cb1ea03828e84ba3a541f6dc7d90b1",
+      "git_blob_sha": "3c58e3ced160622273e855c912d43aea9d5c5f0c"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualPickedPeriodic.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualPickedPeriodic.lean",
+      "bytes": 6671,
+      "sha256": "41bd88d1e7188abf4daf8a86811f6fb113bab1010c84949accb05bd63e1a3e45",
+      "git_blob_sha": "67cfb0ab632a010125f2711001218099753aa101"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualProductSide.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualProductSide.lean",
+      "bytes": 2489,
+      "sha256": "9c5cfa779a2be36e9c480b56b4d73ef5918a99735b8789d624055e40a9ff4323",
+      "git_blob_sha": "2d6822acea6a4ad4b76980acd7aebd725bf0f999"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualRoundedPeriodic.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualRoundedPeriodic.lean",
+      "bytes": 6519,
+      "sha256": "d54c4ac88b357a257c8fc89698bf09145563a5e27e749e9fdad9ccddc3b462a2",
+      "git_blob_sha": "f6c837c0fa35ca5629f5597f7c1e477336417c68"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSecondBoundaryUpgrade.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSecondBoundaryUpgrade.lean",
+      "bytes": 3750,
+      "sha256": "4abec7c8883755beb90be2a0bc4a87427f5472ee9a39e254772e62d177460fd0",
+      "git_blob_sha": "c19f178aac31153d68f9916a86259e4b33b8af40"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSecondPermutation.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSecondPermutation.lean",
+      "bytes": 3332,
+      "sha256": "7eb664aa0734e61af370d3df09ccc221cac5c918c056f9595947eeb4010c1539",
+      "git_blob_sha": "aadd786290c5f3c3f3f63294669cf66b46e75926"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSecondRootUpgrade.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSecondRootUpgrade.lean",
+      "bytes": 4280,
+      "sha256": "4fc5c5f8ea415178806af82bd494c79eebaa3bf9ed519f4bd903178654dafaf7",
+      "git_blob_sha": "a0e2d58ea4a4419058e270d1be9a30fad9133656"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSecondRoots.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSecondRoots.lean",
+      "bytes": 8415,
+      "sha256": "17ca35edd536d453bf6bfcb96ac762c693b7dea5439bc0b2e1e7b29ac2e0998b",
+      "git_blob_sha": "e5229267df91808c124ed432665aba20fd5e6443"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSecondTable.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSecondTable.lean",
+      "bytes": 5665,
+      "sha256": "251146d7ad0fe120b3b85a70256efbb7bae2b3f5440a56a44a04855792e50c69",
+      "git_blob_sha": "85d46b1784e809c5a9b86a33559b81056a58518b"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSecondTableGerm.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSecondTableGerm.lean",
+      "bytes": 5135,
+      "sha256": "0b23bb461a2b7cbe1ee6b553b8a1c9f36c32154c2e3fe35207e323b2dafa72d6",
+      "git_blob_sha": "ecbb4c696af7578ee98868725ef3918fe69cf752"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectWithLiveControls.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectWithLiveControls.lean",
+      "bytes": 5265,
+      "sha256": "98a7a49f6a0f07b7928c0fb83112de53b44a03ac3db0a418bbdc02893b62744b",
+      "git_blob_sha": "ba90bfcb6bc3260ff267fa5f67e2ebeadc21b81a"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedBlock.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedBlock.lean",
+      "bytes": 7525,
+      "sha256": "8f641953ad21c9f0382bfda9b2ba7ad61e13703dc6e87030d6ea5d73783ab0b0",
+      "git_blob_sha": "1ba7a7ab2feb5572e4c0ede3030e3947f86c4c25"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedBlockCenter.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedBlockCenter.lean",
+      "bytes": 11291,
+      "sha256": "9e6cd73cc54380b37040650865dcd911a33bbaaf4fc365fb7a06edf3b77f6653",
+      "git_blob_sha": "387d2b2c113ab8a0c8fbe2d69bd8df9e11b00503"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedBlockLimit.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedBlockLimit.lean",
+      "bytes": 8376,
+      "sha256": "7d9d707ff4065a8f9325bc2a425620602460ab8123c59ce4b354d53ec2a45977",
+      "git_blob_sha": "0555f881939ef4f47f9d151727c368399a4faa81"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedCoordinateMask.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedCoordinateMask.lean",
+      "bytes": 1790,
+      "sha256": "71e952c4aec86b384ad7b49f026c6f8ef80760d5ba5c195560a3ef71bb7b76a7",
+      "git_blob_sha": "c8a74591598cd9785d9364e7f9da343401e44f33"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedFiniteConclusion.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedFiniteConclusion.lean",
+      "bytes": 5019,
+      "sha256": "c47c6775616dd881abff1e1ce18ca442841e70887b8a1b163880b47778bf831d",
+      "git_blob_sha": "d195423565398b7067d3e990b90e51c9ebf29b35"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedRelations.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedRelations.lean",
+      "bytes": 4960,
+      "sha256": "8581eabaa1f458735b657347a90d763ed686eb919a4891e67f7728aea050bc5e",
+      "git_blob_sha": "5ba4c4d2ea1cf95bf64e090edfa3f225dce58560"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedSampleResiduals.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedSampleResiduals.lean",
+      "bytes": 6474,
+      "sha256": "c50aa81bbf6d3de0abe262f995b8d08acc3e843b21d6a30100c41a75ed4eda79",
+      "git_blob_sha": "a70e19f26794de2a009306317fc0d8eb831f2d7d"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedUniformResiduals.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedUniformResiduals.lean",
+      "bytes": 4404,
+      "sha256": "75a70f6e11adf3c123b4b83609d0d62e8893755d4d24167f1944fc9884c1bc0c",
+      "git_blob_sha": "21ff9bf83e30684c9f25346bdd8365025e7d119a"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWalkEdit.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWalkEdit.lean",
+      "bytes": 2564,
+      "sha256": "851733a8a457abba100a36b84700c956563a41862baa1e83b0dab8113faf1faf",
+      "git_blob_sha": "54811323afbdd99dfe2106b6ccd92304b8062eac"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWalkTable.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWalkTable.lean",
+      "bytes": 4526,
+      "sha256": "3864201718d79fe53297be52fa408cc5d1da3e29d85ceedda0a6c4deee217473",
+      "git_blob_sha": "d11d0b5fd3dede2d9547070fb43a0403248c3844"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWithPermutation.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWithPermutation.lean",
+      "bytes": 4489,
+      "sha256": "28e940d62954bcd51c9d4e443aa6652c57045a4a294cf07518294c0e7c11491f",
+      "git_blob_sha": "4ed0e30c30bc393951f3416a0590ed70db979917"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWithTable.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectedWithTable.lean",
+      "bytes": 4137,
+      "sha256": "0795bddfd59fe2a8d44a2c84ec05dde309423424d5ceef3630d0438c1d5b8536",
+      "git_blob_sha": "2104c7dbe894711474dcbfef2175d2637b031889"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualSelectionInput.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualSelectionInput.lean",
+      "bytes": 3284,
+      "sha256": "0146806756c5e20e88760c91fbb2e21c7b71b1f03a76a4fd3605a644d6b7a08b",
+      "git_blob_sha": "4b6ad583c0287991be23dd0ff78523d524b3c577"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualTableAcross.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualTableAcross.lean",
+      "bytes": 1921,
+      "sha256": "0282688bbe5eb429ebd4300bfb6765bdf3df3ad4c610974e15b0fc2d76b796d6",
+      "git_blob_sha": "ab9e19a4ccafb1876a87a5bf4aca077b88ffd5f4"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualTableLocalize.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualTableLocalize.lean",
+      "bytes": 4005,
+      "sha256": "9f2262cda6b06bbffb95ce01ab83acf411634e1d552bc82b0b53d6d4d27d36f5",
+      "git_blob_sha": "310e01f38a8ae7c15c436112e1ae57f94fe03b31"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualTableSelected.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualTableSelected.lean",
+      "bytes": 4050,
+      "sha256": "036fc5f6dcd6550eb1c768008c5b9ebfd443cbfca154b27cb2b2b8a5c82bbe18",
+      "git_blob_sha": "fad9563be7b7f56968a73f271e1c69e84bec6f7a"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualTableTransfer.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualTableTransfer.lean",
+      "bytes": 4191,
+      "sha256": "171373d53e969baf90eb0b41406c21c050bd7524167209dc0e7da0bce5cbd7a6",
+      "git_blob_sha": "59fdaea6991b16658853a5b8df26ce6b2a59b2ca"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedActualV1BoundaryCore.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedActualV1BoundaryCore.lean",
+      "bytes": 3793,
+      "sha256": "11ea16021f3c675fa1d99de81b4b8909e6d2be26f0fc78543c8e91f8846dc5ad",
+      "git_blob_sha": "23457aae8409585b6c1f05893677c278e2daebe0"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedMarkerTransfer.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedMarkerTransfer.lean",
+      "bytes": 3575,
+      "sha256": "7ad32c61c5f2f1ff093291f24bba9652c0596d8cf2f4f07ae4e0bb57d4eca4d0",
+      "git_blob_sha": "2d9ad9c22e1654f61b67a74646ccfa8697252ee9"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedQuadraticEndpoint.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedQuadraticEndpoint.lean",
+      "bytes": 3156,
+      "sha256": "482439867ccbbc733329e50f4288d15c4503b6f12f81a04f005ea78f90ef119d",
+      "git_blob_sha": "93e0ec4b41868c0d5ed2337ef917f8463512ec83"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSelectedSpec.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSelectedSpec.lean",
+      "bytes": 9951,
+      "sha256": "fee86256eb6576dfa9567e78cdde97712e43bbe3eb2a1e46288c2f1a0db342bb",
+      "git_blob_sha": "01898ea59bf47d5ef21e4faf38d5af4ea0f891bf"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSeparation.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSeparation.lean",
+      "bytes": 7697,
+      "sha256": "afa9601b083fc999b9c8897edcbf962a20e93b94fb619da84749c98190e992cf",
+      "git_blob_sha": "100768eb02c5d06001195034f8624f9b5277130e"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticSequence.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticSequence.lean",
+      "bytes": 4996,
+      "sha256": "e49008dd6a7684635be3b18fd58291ccb448fd427ecc512b1a6b9debd1bc8e80",
+      "git_blob_sha": "3ba58722e45b6f0e03fe42993748ee4ce30c27ac"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticTable.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticTable.lean",
+      "bytes": 7774,
+      "sha256": "4b7c9cc457af687e04dd160a7859ebe87c79659de2d2fed6eaa89c58a9f1ab38",
+      "git_blob_sha": "c3b215254147c7ab952e7a71c72c9380ff645c0b"
+    },
+    {
+      "path": "halting-lcs/literal-tests/NativeQuadraticAnalyticWireTransport.lean",
+      "local": "literal-tests/NativeQuadraticAnalyticWireTransport.lean",
+      "bytes": 7203,
+      "sha256": "10ecf53d244e440eba16596ac2e7fe1d3dbf508103c256c767c763645ad2d731",
+      "git_blob_sha": "8822f311426373d63f9ecd90a62fec509bd76a10"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionAffineBarrier.lean",
+      "local": "native-code-producer/NativeRevisionAffineBarrier.lean",
+      "bytes": 7549,
+      "sha256": "e714b183a30743a4d8cb163abcc4fb00d404a92f1f863be74a5d99bb1d73476c",
+      "git_blob_sha": "637dc4c78747d6ca65e9fe84799d7653d67cb00d"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionArbitraryRepetition.lean",
+      "local": "native-code-producer/NativeRevisionArbitraryRepetition.lean",
+      "bytes": 2216,
+      "sha256": "18ed8b4ea018ab1ca35d15b516127d62da313e7ae7e22b659744b7db0a579f0d",
+      "git_blob_sha": "24ce4eaa3f388a23ea12754af1983245271eb821"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionCompilerAssembly.lean",
+      "local": "native-code-producer/NativeRevisionCompilerAssembly.lean",
+      "bytes": 3415,
+      "sha256": "4aa176a9729976e124675b736ef3837d402f2a0f8110fdc5b122354c1fb0b4dd",
+      "git_blob_sha": "71625384e1ef6f91b750364f0039efa2f6ea69bb"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesActualGrowth.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesActualGrowth.lean",
+      "bytes": 3099,
+      "sha256": "1d93cd4bde809cccb7cd8c9170f8ab6b63d1e4fbc9daf70defe2130c2e7d51a3",
+      "git_blob_sha": "acd895c32211091ff014244b260e9d3353dc559a"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesActualHamming.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesActualHamming.lean",
+      "bytes": 4211,
+      "sha256": "cd9e804561dfb260d7a82dee41031114938782b0c880c3c9b30d7dc6e609fa3d",
+      "git_blob_sha": "004330684bb25a55f535ec5eeca8705167bec2b8"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesActualHammingNegative.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesActualHammingNegative.lean",
+      "bytes": 1914,
+      "sha256": "23ae24ebc3fe56543ac8d4a20fb6efcebfb4e605f7c9bfeac07f69807c56687a",
+      "git_blob_sha": "3f138014ceb6452d897a20218895e4680620af3a"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesActualQC.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesActualQC.lean",
+      "bytes": 3109,
+      "sha256": "95445838110001ff299e7820880934c6415f064b1346d347642360da2f3d7ee5",
+      "git_blob_sha": "89f0c19b982ebd22047c85a00569aafc336b9db4"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesActualTrace.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesActualTrace.lean",
+      "bytes": 2491,
+      "sha256": "b35290d93eb0e7edc224a9a32420d318f6a33247341df2c8bc9e61b7cbf7a199",
+      "git_blob_sha": "c67baf8679a86ace570d317b453f0554bc70ea47"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesActualTraceNegative.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesActualTraceNegative.lean",
+      "bytes": 2216,
+      "sha256": "f562bd5ee7bb382809abddff3e630d29881ec3b542db38235e718bb994d0eae7",
+      "git_blob_sha": "b3e6b006c77d90de39c20222da75c4843d35d443"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesDiagonalCore.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesDiagonalCore.lean",
+      "bytes": 1949,
+      "sha256": "1cb1376cdf5c222153ac1a43f317d54b25384b2692655eb590efae3bd0c6e4b3",
+      "git_blob_sha": "cebf7d261def84b5697dd842a9386cfcb5f1df3c"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesGrowth.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesGrowth.lean",
+      "bytes": 2513,
+      "sha256": "1f56273aac5e5aedcb77010bad8aeb924f96e9d4315d354736978906807f0801",
+      "git_blob_sha": "a27e92a8365bfde85fa50cb01b3861a83509168f"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesGrowthCore.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesGrowthCore.lean",
+      "bytes": 4671,
+      "sha256": "92a837bb3cf2e8ff26746c8a1e651dd0859faf596fd052067daabddcaea3c587",
+      "git_blob_sha": "0f2b7d4e9076cb6332490e82814821af6790a74b"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesHamming.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesHamming.lean",
+      "bytes": 1875,
+      "sha256": "f7e193e652a51f14023b31d48b60b36c84faddb126e1d1a593f00a7fc36ddd0a",
+      "git_blob_sha": "8fa6ea5c207757d96191c86eb8f95ae909098105"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesQC.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesQC.lean",
+      "bytes": 6556,
+      "sha256": "a42026efe9ea8a5775a93b29e43eb099b097b786eae3b170827aab9e3796d18a",
+      "git_blob_sha": "6f33934f3b6791f53380000608f164f82e49f1de"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTrace.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTrace.lean",
+      "bytes": 11000,
+      "sha256": "2289d62cb6d4fc6159a2b9521081b2e62590266e42ea2bc69bc7afb9e1a28d43",
+      "git_blob_sha": "de207b9f2899411c27b426f5d16401ccaa0dacb5"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceAffineSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceAffineSigned.lean",
+      "bytes": 6364,
+      "sha256": "ab3d5fd3eb93c0bcc5d46dee89f2c86f3a5e3c016b445fd82fc43295f34b9439",
+      "git_blob_sha": "21b268b290b19a48a0d70a7dc10f0c4ad211807f"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceBackend.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceBackend.lean",
+      "bytes": 7158,
+      "sha256": "4f4d2532c30c542319522f8ae1a694a810c1ecef17cf6216636d1b3ebe040ff8",
+      "git_blob_sha": "6b0eb165936eddfed200d352586e1340da7a4870"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceBaseSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceBaseSigned.lean",
+      "bytes": 9578,
+      "sha256": "e1a6dba0bc98a296567d81d5df723319976195bafdeb124a8f8b78d6c2125eda",
+      "git_blob_sha": "2977d700a50fb514f8bedc44de137d10404420ff"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceBlocks.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceBlocks.lean",
+      "bytes": 2156,
+      "sha256": "141bfb77ae14996f7c32b133efe1844552d300bd4f2796eb18876ff4e4a86115",
+      "git_blob_sha": "eae82f0227c12685a82ce1fda950318e50209028"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceCompactSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceCompactSigned.lean",
+      "bytes": 2512,
+      "sha256": "976d32863c3e071fd6ceac107b2c61b1611ae560827b8b01f9097d7dca9edba1",
+      "git_blob_sha": "390362b0dc5465121fcac5cd2922343eb479e3f4"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceCore.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceCore.lean",
+      "bytes": 6924,
+      "sha256": "b6dbe94d3e1d798fbbccc1792f0f524325c133dcc5feca6d966fd75dc0e941b2",
+      "git_blob_sha": "41e82705f6d2becb932b2f86d9077bdf8e9bcf0d"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceEmit.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceEmit.lean",
+      "bytes": 9822,
+      "sha256": "d3aba5c5bce4bb6364bb9b9cc40953111fa82215bf81a83324cbc158849c2a55",
+      "git_blob_sha": "c8671a908bc8aa2cee0b63a517347c5df2103464"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceEmitHamming.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceEmitHamming.lean",
+      "bytes": 4592,
+      "sha256": "80d65b31a009a1d518323ec3ae779660960bc15a6fc8017e4d13fa7ebb959ffd",
+      "git_blob_sha": "5fab64c85756ae354332648c3d5264eeec297b48"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceGadgetNumericSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceGadgetNumericSigned.lean",
+      "bytes": 2103,
+      "sha256": "d06eed1d65977d6dad2de75c5cc760d73f258cdca0f3f2464293b824c15c4a80",
+      "git_blob_sha": "1515d2c7b07565549279fd0b4ad326ce1cea16b7"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceGadgetSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceGadgetSigned.lean",
+      "bytes": 5845,
+      "sha256": "473b6966f9102eed3b769bbce92e4934bdc3a70bf203992369f41c3be145125a",
+      "git_blob_sha": "9e2a81538873cd73684e1fe760392fb4530247eb"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceHammingList.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceHammingList.lean",
+      "bytes": 4480,
+      "sha256": "645f91cd5d440ba19b183654c7909117d748a44b9d5db2591d2c9bf975a2253f",
+      "git_blob_sha": "5a2b25ef32d4c58c7f4c6a47cc1dafd5957ca940"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceHammingMatrix.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceHammingMatrix.lean",
+      "bytes": 4831,
+      "sha256": "1b176fcefe22e21891b932e577bf6a21b6ddcbbd430330a0813054ce13f5b41b",
+      "git_blob_sha": "d3bae6bc9e6e4ceb5c5af51cfc5fd9e8f8f8d9f9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceLiteralSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceLiteralSigned.lean",
+      "bytes": 2619,
+      "sha256": "605670868bdea5e7906ce17284560f63cbfb1622939afc6e391684af1d02c6cb",
+      "git_blob_sha": "e1af033e74ebda2e7f5aae10022a485f86893321"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceLocalSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceLocalSigned.lean",
+      "bytes": 9427,
+      "sha256": "88327e07c370c3fdd450a6a727fae231c3ca36a8d3bfa29bd1197ce089e473ca",
+      "git_blob_sha": "daf17d1b6e4b44cdeee7757649eb3c117012183a"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceNegative.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceNegative.lean",
+      "bytes": 4597,
+      "sha256": "ded09d9f23b962e687029162d8ed5890e9957ce5033cb3a727a7fc6c2c15fdb5",
+      "git_blob_sha": "e32e5c7bd46b10078a6f3f8acc5fbe65f08c3777"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceParity.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceParity.lean",
+      "bytes": 2843,
+      "sha256": "93df2999af27a0bee2ff5ad9e15c8e2d8f6a68cd4e7e003bc752f3cb777180e9",
+      "git_blob_sha": "ca8710489392e784d714ad6295a888fd7166c0c9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTracePermutationFamily.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTracePermutationFamily.lean",
+      "bytes": 2529,
+      "sha256": "c8bed3919453b015541ec50b3bb09890a0c6c28c0831955a446b07a153e2a841",
+      "git_blob_sha": "43718cf0b77c5b79372c9be80550ee283650bbe0"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTracePermutationLift.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTracePermutationLift.lean",
+      "bytes": 5339,
+      "sha256": "c1f6f1abc415c4b16a96de6d2fe846c342d1a1f5fa30d6e6649bb6bc8fe5cb6e",
+      "git_blob_sha": "e981663ad95e304dda0d14b95b3ebe4d19c2acfe"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceRepeatedSigned.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceRepeatedSigned.lean",
+      "bytes": 6382,
+      "sha256": "685ba0a7a9317af8f6a27524d239c32fb11db13976b9aa34e2fb4e5d526bb205",
+      "git_blob_sha": "351ea1d32211c0bbe31445f95b14c6b4e92ac8a7"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceSignedPermutation.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceSignedPermutation.lean",
+      "bytes": 5310,
+      "sha256": "6f5f82b5b0b050e554f3fc9a9624e3f87bf51fff4b242efb073bb64f51174a63",
+      "git_blob_sha": "439330cd81f9bfb2933fb24641b10334e405ea01"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceState.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceState.lean",
+      "bytes": 2456,
+      "sha256": "5c7d7cdfdc8c469e457192cda1e29bfad9d4c67c60dfbb536276a0900dffa402",
+      "git_blob_sha": "42ebd037fe969bb9b035816fee1db615b5e43aa7"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionConsequencesTraceSupport.lean",
+      "local": "native-code-producer/NativeRevisionConsequencesTraceSupport.lean",
+      "bytes": 1726,
+      "sha256": "17617de8449ae40e048d495c87d02904604f418691e35b53c3fdc4b1956e50fa",
+      "git_blob_sha": "4d2d089b00f143dd39ca7f7d07c2d7e08e4469a8"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionCoreProofRouteAudit.lean",
+      "local": "native-code-producer/NativeRevisionCoreProofRouteAudit.lean",
+      "bytes": 1125,
+      "sha256": "59311c540afa1f055320cdee2db2694cf8a55f43641da1cfc50869a8cd1470eb",
+      "git_blob_sha": "0ca7ea2217b5f083d6b47252556034a2f9bb201a"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionExactCounts.lean",
+      "local": "native-code-producer/NativeRevisionExactCounts.lean",
+      "bytes": 978,
+      "sha256": "2ffa58a1a24bd8b5fcc7af08306cf91f2fa695537bc2e65f224a5a0042a14b40",
+      "git_blob_sha": "09b9e40573f8789806e279b9a602d39d587f8751"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGenericBackend.lean",
+      "local": "native-code-producer/NativeRevisionGenericBackend.lean",
+      "bytes": 8423,
+      "sha256": "ebcbcd09dd690036924edae03fafd3f8d5ea96b5f30fd96e0882589fe571d795",
+      "git_blob_sha": "270b33c840c1986169201cce6e239226060fee20"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupActualGrowth.lean",
+      "local": "native-code-producer/NativeRevisionGroupActualGrowth.lean",
+      "bytes": 7005,
+      "sha256": "0b2bc86e0448173b051393b05e298e0da8fa124f24c03dec6132419ad403eceb",
+      "git_blob_sha": "28841b193c31bf28ea9d3ecf0e159f82ef2518fc"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupActualGrowthBridge.lean",
+      "local": "native-code-producer/NativeRevisionGroupActualGrowthBridge.lean",
+      "bytes": 7375,
+      "sha256": "8cad7990777d6c1380b8ce891f2e2bd60ae07b98af70dbf2fae9c37602c15d37",
+      "git_blob_sha": "1fb8b72289d56f1abbb490750fd53fc65854935c"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupBoundedSearch.lean",
+      "local": "native-code-producer/NativeRevisionGroupBoundedSearch.lean",
+      "bytes": 8586,
+      "sha256": "20d52876ac820829ca848023bd17ef7b0835b7bcd6e61d483a788e4e7b8500e9",
+      "git_blob_sha": "7cc900705d9df71c5f6ddb302fdd644b25dfaca8"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupCompactSemantics.lean",
+      "local": "native-code-producer/NativeRevisionGroupCompactSemantics.lean",
+      "bytes": 2562,
+      "sha256": "42dee9dac2955b8f8ad532ee9e606e4107b87adcda2874f25b5df02215fe9722",
+      "git_blob_sha": "28ee52f54f1d596659343339f0c8422d292d70f3"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupCompactWire.lean",
+      "local": "native-code-producer/NativeRevisionGroupCompactWire.lean",
+      "bytes": 3226,
+      "sha256": "91102a44d08067c571f9f883f0ceefae89bc6ad0fef40751a6b24030c0b4282e",
+      "git_blob_sha": "1ddc0520e61cdc35a0566d9995ff0b0fff1de9ca"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupDenseBridge.lean",
+      "local": "native-code-producer/NativeRevisionGroupDenseBridge.lean",
+      "bytes": 4745,
+      "sha256": "f6a74ae0b5d68ec031eea166f176990be2403f6d880a2da479a78713510af94c",
+      "git_blob_sha": "25dd1c7b1b7f1f832ec848853562ee5e04d6f65e"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupFin.lean",
+      "local": "native-code-producer/NativeRevisionGroupFin.lean",
+      "bytes": 3406,
+      "sha256": "a4e1bb51184b60259946e83a55524a20340f9aa021c90173f92df186840c5bfd",
+      "git_blob_sha": "d383cd6c5ff778bf4db59ead026594c0a363f01c"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupFinalWire.lean",
+      "local": "native-code-producer/NativeRevisionGroupFinalWire.lean",
+      "bytes": 9077,
+      "sha256": "cc68cb81d505d2061cc51cb485b76b93d4aa8670152ba4fb2478883b0b60d521",
+      "git_blob_sha": "b42fac517ad94ce85ec2734ffb3ba9cc898c7553"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupGrowthCore.lean",
+      "local": "native-code-producer/NativeRevisionGroupGrowthCore.lean",
+      "bytes": 3662,
+      "sha256": "6d30d619b0dd095ac1ef2619d96243c28ce6f3a978a49efc254438dc903d0999",
+      "git_blob_sha": "86d7eff3f0729d37f198a8ea3025df9d37170730"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupQuadratic.lean",
+      "local": "native-code-producer/NativeRevisionGroupQuadratic.lean",
+      "bytes": 7437,
+      "sha256": "61e1d744f1ed117029176eae09b8ca2885b523c36787c99eab29840f6ff735be",
+      "git_blob_sha": "421225390f754c259885cfefafc2673ca6cf266f"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupQuotient.lean",
+      "local": "native-code-producer/NativeRevisionGroupQuotient.lean",
+      "bytes": 3217,
+      "sha256": "c1804679a25c0d536a7fe52621a9715bf88cedc3299a2fd58d3221c6ef6130aa",
+      "git_blob_sha": "59e633548521709d7b15add094c77d9cfbcfc2a7"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupRE.lean",
+      "local": "native-code-producer/NativeRevisionGroupRE.lean",
+      "bytes": 6733,
+      "sha256": "bd8aee76fad2ad92555e64cb5a2330dd811f6f37a5a6215f60a976a1d10567e1",
+      "git_blob_sha": "931dacec80b565b5d41c1cd96caa3366a277c0c8"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupRawPromise.lean",
+      "local": "native-code-producer/NativeRevisionGroupRawPromise.lean",
+      "bytes": 3510,
+      "sha256": "77f3a13bbf70c5c460a6a63cf6bf6d9b970f142f595b21fa7e3cfb98f4b0d3b0",
+      "git_blob_sha": "2a26a925f59d58093fafb788207f5ea34361297f"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupSearch.lean",
+      "local": "native-code-producer/NativeRevisionGroupSearch.lean",
+      "bytes": 18727,
+      "sha256": "bb70b0914f96712f7c6d701da2eb0f589f22e3af69cd3eeee602bbd71d9b7fc7",
+      "git_blob_sha": "07e67852b5a7dcb380ba858d63471af9fefd999a"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupSplit.lean",
+      "local": "native-code-producer/NativeRevisionGroupSplit.lean",
+      "bytes": 8515,
+      "sha256": "b5d430bfb326c5b879107f89f6c04b46186f8b99e2fccf046b54f65a0e6cd7ab",
+      "git_blob_sha": "19940004ebae7257d468d16714eb48e2d0e5c7b1"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupTypedPromise.lean",
+      "local": "native-code-producer/NativeRevisionGroupTypedPromise.lean",
+      "bytes": 5205,
+      "sha256": "b57fb007ad990e27552e1b59f7bfe5288377e12adad26e4b53978e7aa4bbf607",
+      "git_blob_sha": "08ec695813decda5b2eea3458832bff6d4441cd9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupWeighted.lean",
+      "local": "native-code-producer/NativeRevisionGroupWeighted.lean",
+      "bytes": 1127,
+      "sha256": "0fdd6c0e5abae95ddc234a46d8c3f8ed4ae00472cc2ef75182743c2361af9778",
+      "git_blob_sha": "99ebaea31a293be8c81ad329c78e9e01c3d0ba92"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupWire.lean",
+      "local": "native-code-producer/NativeRevisionGroupWire.lean",
+      "bytes": 4803,
+      "sha256": "70af938b2a75596ff63e197b69b3803ddaebb9ed633ddcf29ad9de368f0a7960",
+      "git_blob_sha": "5780a6756aa72bd764a06cededa98da1897ba6a3"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupWireSemantics.lean",
+      "local": "native-code-producer/NativeRevisionGroupWireSemantics.lean",
+      "bytes": 5576,
+      "sha256": "2a2f3d5d93fbe25bd0fd84b0332a5e4b2a5334bc3f25e654e7a1a17854921faa",
+      "git_blob_sha": "40cca80926f0c1189b34cd24aad9f22504fd48e1"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionGroupWireValidity.lean",
+      "local": "native-code-producer/NativeRevisionGroupWireValidity.lean",
+      "bytes": 1446,
+      "sha256": "1418142e5511b1c43428874a8888007b624ae6b29d73158b1bf78c6b8b333dbc",
+      "git_blob_sha": "c88a2f84e90b8576c6f5aee74563e2c2e60234b9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionNoNegativeCertCore.lean",
+      "local": "native-code-producer/NativeRevisionNoNegativeCertCore.lean",
+      "bytes": 1025,
+      "sha256": "871bf812f3c4e4a7109a550061f035af868f6c911da645f35c288ccc0a28c736",
+      "git_blob_sha": "eeb42296f4534ba3567e31d3e7937dea44ac4a2e"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionNoUpperCertificates.lean",
+      "local": "native-code-producer/NativeRevisionNoUpperCertificates.lean",
+      "bytes": 2869,
+      "sha256": "82f0fb37c6eb5d57b339850c4c67c8753fe1171f62f90df28d1a46a5ea8b7e31",
+      "git_blob_sha": "4dc4b4544bd7e1970e798c56f292a5c04c37155f"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorActive.lean",
+      "local": "native-code-producer/NativeRevisionOperatorActive.lean",
+      "bytes": 5383,
+      "sha256": "e69a688c8ff3f6c1252b3dca811823f0c83e08508b8cbd006f7da6f0a8c8d863",
+      "git_blob_sha": "587934fde403fbd7fe0021a252db8d3d9d83fcf3"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorCeiling.lean",
+      "local": "native-code-producer/NativeRevisionOperatorCeiling.lean",
+      "bytes": 1639,
+      "sha256": "78a40a058e468737d42ce8f4977891f05654a4f2eceb1a452dd469bd696a8783",
+      "git_blob_sha": "c86220ab9258aff03821d7213cdc7e9cfe6afbe3"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorCertificate.lean",
+      "local": "native-code-producer/NativeRevisionOperatorCertificate.lean",
+      "bytes": 1051,
+      "sha256": "f1b49c1b0fe18024a8aa322cff95deb8aa8b5abfafa940cc8d7a830a7d1a2d9f",
+      "git_blob_sha": "80dde02c1d57fcf7b91b92cdfa6235a7c18a87e9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorLocal.lean",
+      "local": "native-code-producer/NativeRevisionOperatorLocal.lean",
+      "bytes": 9226,
+      "sha256": "08a2d502ac908cc0e83984ffc66e3f2cd01c7d4f6516052f17e623e55e7f1150",
+      "git_blob_sha": "eb4d62a90df16688a096de71245deac5dd4ea10e"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorMetric.lean",
+      "local": "native-code-producer/NativeRevisionOperatorMetric.lean",
+      "bytes": 3115,
+      "sha256": "fcaf76fc6333ea603c634664880e243b488dede6437f097d5ae0f2180dbc1aaf",
+      "git_blob_sha": "f9cef3ab7b9fdb802d4e8cabd5883bcb734b9113"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorQuadratic.lean",
+      "local": "native-code-producer/NativeRevisionOperatorQuadratic.lean",
+      "bytes": 6096,
+      "sha256": "02df17f79549d9117c0104f2616fa5b549d096b7619f139d8e273c6a6c13a3c5",
+      "git_blob_sha": "5170315f13f9b1bef2b95dee104a3bacf97170f5"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorRowRelator.lean",
+      "local": "native-code-producer/NativeRevisionOperatorRowRelator.lean",
+      "bytes": 2728,
+      "sha256": "2f406356e76ffc9b3fcea7a9e63e9abac04df32208f96dd7d3a41c90a417d727",
+      "git_blob_sha": "38a94c27fc54f0af8423ae2626a610e07031a4da"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionOperatorTransport.lean",
+      "local": "native-code-producer/NativeRevisionOperatorTransport.lean",
+      "bytes": 3780,
+      "sha256": "c09e4cb07b6a06bfbf66a00bb11f4cf388a6556ec809cf4660bd4fa9be8cd22a",
+      "git_blob_sha": "1f89851de07401197157211461c755eaa9b7f1dd"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionProgramSyntax.lean",
+      "local": "native-code-producer/NativeRevisionProgramSyntax.lean",
+      "bytes": 4916,
+      "sha256": "e9ba28503a9418e83c56317ae5e4a39558d8d8fc6a354a776f2bf7c8e4467689",
+      "git_blob_sha": "18bdcefde487dff81745c728edc02031462756f9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionProofRouteAudit.lean",
+      "local": "native-code-producer/NativeRevisionProofRouteAudit.lean",
+      "bytes": 1878,
+      "sha256": "0f37ea6d0124c7bd55920c3459aab08ae6af6eb1a016e1aade565f6f7ebcb1d5",
+      "git_blob_sha": "3b80d8909e7873273666344440f58d3873364c6f"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionQuadraticCompiler.lean",
+      "local": "native-code-producer/NativeRevisionQuadraticCompiler.lean",
+      "bytes": 6646,
+      "sha256": "338ba41948ecd144ca087e224253cdeb53ab813f6648ad1e7e6c524f5d8f9e61",
+      "git_blob_sha": "69d0c2a2610767dbfd6acb3d89baff46b5b6267e"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionQuadraticCore.lean",
+      "local": "native-code-producer/NativeRevisionQuadraticCore.lean",
+      "bytes": 7069,
+      "sha256": "81f621d583683c11b0866082434867e7f36104eac0c02f64753c50e8b64d3890",
+      "git_blob_sha": "fd69d7ec2111178b0fedc75b30e6af9ac2b1ad1e"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionQuadraticDecision.lean",
+      "local": "native-code-producer/NativeRevisionQuadraticDecision.lean",
+      "bytes": 4105,
+      "sha256": "58a7a4ef78c6e5c0c7d7e1c36d916cb56f2803c34a54c53e96f7c44842edbc6e",
+      "git_blob_sha": "54c69865d17b28e13197655eb80d3273b8a221e8"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionQuadraticFinal.lean",
+      "local": "native-code-producer/NativeRevisionQuadraticFinal.lean",
+      "bytes": 4563,
+      "sha256": "0a86353b6f00fb8a419926b3d2c6458906f4672638a97e80905284bf887963ad",
+      "git_blob_sha": "018896d02dfd807a0695414a25dee70b6a2f59c0"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionQuadraticMIP.lean",
+      "local": "native-code-producer/NativeRevisionQuadraticMIP.lean",
+      "bytes": 12796,
+      "sha256": "f00ed9f67a03db0beaf6dd654da6ce49a8d4b0ee8dc3f868c5e2cfa69c9fee8c",
+      "git_blob_sha": "6b4c75a60e53882aa054ac9c5c18e104782d7d65"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionQuadraticMIPComplete.lean",
+      "local": "native-code-producer/NativeRevisionQuadraticMIPComplete.lean",
+      "bytes": 1430,
+      "sha256": "d48444c4b094af8fa8c7262b6d5235c6a23c6ceeb9fdd3de9cab3fd905c41478",
+      "git_blob_sha": "5c61fdc88b72ea318753c8ae8dc14ea3df243d4b"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionRepetitionCore.lean",
+      "local": "native-code-producer/NativeRevisionRepetitionCore.lean",
+      "bytes": 3448,
+      "sha256": "4a63cb2446247bee34fc20a2b1a4a742ddcf16726a04cb3ed5ef6e6e3de3cc3a",
+      "git_blob_sha": "12aa97bcd735aa548ccaa154c8ab2bd2d649e483"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTighterGap.lean",
+      "local": "native-code-producer/NativeRevisionTighterGap.lean",
+      "bytes": 5489,
+      "sha256": "3dba51e1c3b087782a025c3a8618113fc2c33202c7e36c42b64b71c32e011056",
+      "git_blob_sha": "ab17899252883ee53a6a3b0f16a3bd00bcb961d9"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTighterRE.lean",
+      "local": "native-code-producer/NativeRevisionTighterRE.lean",
+      "bytes": 2389,
+      "sha256": "aee9097736784d6c98d29c606002060c96d7a484ef9508424fb9470dfc4e6b3c",
+      "git_blob_sha": "6323ac1434cc8a01a37190c60c82e69f233ec3a6"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTighterRuntime.lean",
+      "local": "native-code-producer/NativeRevisionTighterRuntime.lean",
+      "bytes": 437,
+      "sha256": "b8bf5523fa460a180e325dec0795cc8bb2dab589947c96d9dfdad6f26cd95255",
+      "git_blob_sha": "541f74c61df9d2772b9e33d56e9edad8250a977d"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTighterTables.lean",
+      "local": "native-code-producer/NativeRevisionTighterTables.lean",
+      "bytes": 1893,
+      "sha256": "bd22515c9d9e5a66516ba2da0a0f9d9c59882fe735eecdfd68f88d7f14fc6be6",
+      "git_blob_sha": "f3be32512536cac5e777d3fe55131562ca0f0f6e"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTracialCVYDenseLocations.lean",
+      "local": "native-code-producer/NativeRevisionTracialCVYDenseLocations.lean",
+      "bytes": 3644,
+      "sha256": "445564386970a4c4b712ae29f07caa851f775f362eac56b20823cced718e4376",
+      "git_blob_sha": "a1bf5f6cbcd86ca2e5ccf4a00ce1328d05d71548"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTracialCVYInventory.lean",
+      "local": "native-code-producer/NativeRevisionTracialCVYInventory.lean",
+      "bytes": 3563,
+      "sha256": "723e67c23cfc2b4243b6b03d77ceff078da15767048e86f1ce9d85fd1edd3a7e",
+      "git_blob_sha": "594fc5ff9939c706dd6736e1394b6edb3620ce74"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTracialField.lean",
+      "local": "native-code-producer/NativeRevisionTracialField.lean",
+      "bytes": 1622,
+      "sha256": "5e82c424e5b8c15142b4e56f83040a7aad66814eb5a6ddfbee1e6901143f1c3d",
+      "git_blob_sha": "b83fe80aa53e30d39269ed42d50895123de62650"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTracialFieldSetup.lean",
+      "local": "native-code-producer/NativeRevisionTracialFieldSetup.lean",
+      "bytes": 6272,
+      "sha256": "4660a52ff33b70ed814a4e97e4f2d24cbad33bff48909a1ff75b371a121ae511",
+      "git_blob_sha": "42a09338f641472b948a76886e392f59e5b8c6d2"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTracialKernelFieldSetup.lean",
+      "local": "native-code-producer/NativeRevisionTracialKernelFieldSetup.lean",
+      "bytes": 3058,
+      "sha256": "d6b815963cc54a5e75fd56e111fdd7518135b7f22d2e5e884826241c074da2b6",
+      "git_blob_sha": "805cb4c62daf97f27bcc3c069fd64e7dc1794c7b"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionTracialLineInventory.lean",
+      "local": "native-code-producer/NativeRevisionTracialLineInventory.lean",
+      "bytes": 3224,
+      "sha256": "ffeec8e0da6d0da2ef3699bfc892b080abbc888f99128ce29a91eed8e4b89008",
+      "git_blob_sha": "23bb9ac0eb7c75b834021a68f232d1bf96a52257"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionUnamplified.lean",
+      "local": "native-code-producer/NativeRevisionUnamplified.lean",
+      "bytes": 4935,
+      "sha256": "930d35aefbb831a55204416d703f995ed6b16422963f5fdbbb1b335358726912",
+      "git_blob_sha": "795f536d326e55b1f570f9638e670e1836ae0540"
+    },
+    {
+      "path": "halting-lcs/native-code-producer/NativeRevisionWireTransportCore.lean",
+      "local": "native-code-producer/NativeRevisionWireTransportCore.lean",
+      "bytes": 4356,
+      "sha256": "7b732d416531ffeb909e583938d7da52e482673b762b923de05365b784674fe1",
+      "git_blob_sha": "3a5caaf7e634f9ebc85554065cb8e154df5c20d0"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticActualLiteralLaw.lean",
+      "local": "native-weighted-law/NativeQuadraticActualLiteralLaw.lean",
+      "bytes": 6761,
+      "sha256": "7bfb6ef093c2e9ea2802dbc853845df93241a9679975548f8a751e7de9908a63",
+      "git_blob_sha": "cdedb690586e969a492987e3f65f4c26c168bb05"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticActualPrefixSpecification.lean",
+      "local": "native-weighted-law/NativeQuadraticActualPrefixSpecification.lean",
+      "bytes": 4896,
+      "sha256": "a89500e5f3f1bf137e455c53bef0bbab1d500d5e301cf53cdcef7936811e47a1",
+      "git_blob_sha": "8198326ac102a622971361099a240c8402a99b26"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticActualRowRegistry.lean",
+      "local": "native-weighted-law/NativeQuadraticActualRowRegistry.lean",
+      "bytes": 6149,
+      "sha256": "b78fe4815917fa047fca787ed551f37c67da8dc58959cf27657b1fc905af5f68",
+      "git_blob_sha": "f83e7ffbc2f5287ad6965dca67ec9364ca66f799"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticBasisBridge.lean",
+      "local": "native-weighted-law/NativeQuadraticBasisBridge.lean",
+      "bytes": 5050,
+      "sha256": "0ddd8b52bdcd39489e84b6fa26123663db458c003cf89a6866750854e88c71ea",
+      "git_blob_sha": "d20c5f5dd1fab3bcbb9bf812dfb247685809b6c3"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticCompilerBridge.lean",
+      "local": "native-weighted-law/NativeQuadraticCompilerBridge.lean",
+      "bytes": 5475,
+      "sha256": "3c94775e47df2eec28fc4ba09be28cea293e1cbd1f98cc84d67f2a0810a66ef5",
+      "git_blob_sha": "1964945c6b3f1ed32ae91c3735669c956adc51a2"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticDense.lean",
+      "local": "native-weighted-law/NativeQuadraticDense.lean",
+      "bytes": 12146,
+      "sha256": "034325b3cdf847f408e5a007fee5ec666a4b15368e8264b0da6a8ca487ff8986",
+      "git_blob_sha": "e6753df333824f05f6a864d9353307c67b2e247c"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticDenseCorrect.lean",
+      "local": "native-weighted-law/NativeQuadraticDenseCorrect.lean",
+      "bytes": 4211,
+      "sha256": "60d917e116592fe12e03c6139093b27f7bb47e42856fa5c63a18bfd0ffa34bd1",
+      "git_blob_sha": "f23caa037f7a6058c21ef8189e60165ad3018dd1"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticDenseKernel.lean",
+      "local": "native-weighted-law/NativeQuadraticDenseKernel.lean",
+      "bytes": 7691,
+      "sha256": "60dcb73f0fd90d39801b69372dafca5e95d9c239e39ba53776af3a66834f5acb",
+      "git_blob_sha": "15fcbb2ed501a1c57e3006b550ad03f53d2ee979"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticDimensions.lean",
+      "local": "native-weighted-law/NativeQuadraticDimensions.lean",
+      "bytes": 3422,
+      "sha256": "96cf96ee6aa587b42075f9016d46ca9f2030823a5406f1972cd8764d00ac0c92",
+      "git_blob_sha": "77bedd7852ce3462d309677180b72fc279f62269"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticEmissionWeights.lean",
+      "local": "native-weighted-law/NativeQuadraticEmissionWeights.lean",
+      "bytes": 5445,
+      "sha256": "d52e00b7b890497eef6622abc0f0588477d711a35181d4a87d31dff8e9c5d305",
+      "git_blob_sha": "029aa070c857f32841e58eb4e1db53f94ae0ea74"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticEncodedFidelity.lean",
+      "local": "native-weighted-law/NativeQuadraticEncodedFidelity.lean",
+      "bytes": 3033,
+      "sha256": "2266af519660543a552e0b4de0236bbf390ab5579a0872bda26b30d4e7410409",
+      "git_blob_sha": "28844e8997ace5e2e446ceabcd6f6b903a006b49"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticEndToEndEvidence.lean",
+      "local": "native-weighted-law/NativeQuadraticEndToEndEvidence.lean",
+      "bytes": 7829,
+      "sha256": "cc95ffa1935a58418929fff581ba4f382e2667206a5a63fbaa609e5769823fb3",
+      "git_blob_sha": "2e5f6ef97b96b01cfe4a400cea66e57efb84d662"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticEndToEndPrefix.lean",
+      "local": "native-weighted-law/NativeQuadraticEndToEndPrefix.lean",
+      "bytes": 3676,
+      "sha256": "ba26f3ad583b99bd5cf85797ddb6cd5b2ca104e0c4d7d51bc4db181faf3770d3",
+      "git_blob_sha": "9781c2fb7bd8bf55bd1542123e8b6ea3c271c2e4"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticExpectationTransport.lean",
+      "local": "native-weighted-law/NativeQuadraticExpectationTransport.lean",
+      "bytes": 2438,
+      "sha256": "84e0dbf0f8b030a78578465806b554f8703f7d8ffc18f36216fd6f25e43a2b37",
+      "git_blob_sha": "358ed0eb7d20bb76849570ebfc9e99af5d484181"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticFiniteModel.lean",
+      "local": "native-weighted-law/NativeQuadraticFiniteModel.lean",
+      "bytes": 5095,
+      "sha256": "8fc4a719a6ab8b5c1fe7843abb57e8a4172627e251592c09abfcc77161b82ec6",
+      "git_blob_sha": "04ef0c2dc20503cb079c8ed0e23fdfbd67433455"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticFiveCompiler.lean",
+      "local": "native-weighted-law/NativeQuadraticFiveCompiler.lean",
+      "bytes": 3839,
+      "sha256": "26af733fdbdea9cc1214319502a2470a49abd64339125b68c66b0c63ed799ca6",
+      "git_blob_sha": "f279b8333cb0aab0f3e00d99f813b7421d52dceb"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticFiveEmission.lean",
+      "local": "native-weighted-law/NativeQuadraticFiveEmission.lean",
+      "bytes": 9656,
+      "sha256": "809a98b84e593e11246887f56e5f18fbee991b7bf3820145056e9b082e7de947",
+      "git_blob_sha": "885add17cc1d5fefb15a28ff660b0e565b17237d"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticFiveExpectedCost.lean",
+      "local": "native-weighted-law/NativeQuadraticFiveExpectedCost.lean",
+      "bytes": 3210,
+      "sha256": "cbc27be626485b5d6074bf178bb5079333674214b516ab1edc8c3fb8fb1b9403",
+      "git_blob_sha": "f2942d58fce9bbe8832e233743bbe395b6bb6179"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticFiveFidelity.lean",
+      "local": "native-weighted-law/NativeQuadraticFiveFidelity.lean",
+      "bytes": 7691,
+      "sha256": "cb069eb434567860dc9432b958b6b4450383278dbb017905c6a923968e95cfcc",
+      "git_blob_sha": "a4f136be913744d476b5da371f5a425f100b8ce8"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticFiveOccurrenceLaw.lean",
+      "local": "native-weighted-law/NativeQuadraticFiveOccurrenceLaw.lean",
+      "bytes": 12703,
+      "sha256": "64d0d7f93bd99b2032445dda410e8c890bd4946e63b1ccf54d2817da4b30b354",
+      "git_blob_sha": "a032b8ce059b4d8335b2421dd176562f28885c81"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticFiveTemplates.lean",
+      "local": "native-weighted-law/NativeQuadraticFiveTemplates.lean",
+      "bytes": 3791,
+      "sha256": "b53a81edba2c6c9a36a40b16c14523ea2356e2847fc144ebb8decf2d10dbf9cf",
+      "git_blob_sha": "930b5d654fb106282675f501272d5b84fe66564b"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticJoinedCompiler.lean",
+      "local": "native-weighted-law/NativeQuadraticJoinedCompiler.lean",
+      "bytes": 6992,
+      "sha256": "fa8520a956e751b60f9f0cfeb96f728a075f959c900b218b960239cc8ebd5a17",
+      "git_blob_sha": "293a2eadf3b6380b743f7ba6b1ebf39cafda9254"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticLabels.lean",
+      "local": "native-weighted-law/NativeQuadraticLabels.lean",
+      "bytes": 3687,
+      "sha256": "5e9abc0020d6e9fb253d1c34cdadef2ace8d636351cb42951bda8fddf7d1239b",
+      "git_blob_sha": "e33fae48e62f9a6ea82590ef8ef5974c4514e5df"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticLiteralBranch.lean",
+      "local": "native-weighted-law/NativeQuadraticLiteralBranch.lean",
+      "bytes": 6663,
+      "sha256": "dbaee6de743d120beb9cc14af9762a38566ec0d83e85a8908cfdc6ae5a45acd5",
+      "git_blob_sha": "66df8203b76f97f619f29092791553d1cd7d4b14"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticLiteralReindex.lean",
+      "local": "native-weighted-law/NativeQuadraticLiteralReindex.lean",
+      "bytes": 6893,
+      "sha256": "71cca6bd3b8493721a0c50e84a8e97a32e2d37377543a536f682fcd1fcbbf0f1",
+      "git_blob_sha": "552449229bb1ae948b13b51bb10dfdf3e80e6d6a"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticNativeBridge.lean",
+      "local": "native-weighted-law/NativeQuadraticNativeBridge.lean",
+      "bytes": 7293,
+      "sha256": "b459b770d5eb0c74a093a268ee5954d8b18f9d96780b74f6aeb2275401e4fe5f",
+      "git_blob_sha": "c2a33220c0ec58193e70a6e81f100bdb07440464"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticNumericComponents.lean",
+      "local": "native-weighted-law/NativeQuadraticNumericComponents.lean",
+      "bytes": 4971,
+      "sha256": "3a43c2d83e52493524e1ec5a7c2779799d4a45e64df4a45618ec1480f889a2f5",
+      "git_blob_sha": "f7094800b0f1efd878f9631034a307e729873a51"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticOutputEvidence.lean",
+      "local": "native-weighted-law/NativeQuadraticOutputEvidence.lean",
+      "bytes": 4822,
+      "sha256": "332e8920dcecd5aa2167a78b31b3503889ec66211f81e1ce86387088b8ca5a22",
+      "git_blob_sha": "d35d5c549f8180cb57d20d8e146a8f74dc174206"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticPrefix.lean",
+      "local": "native-weighted-law/NativeQuadraticPrefix.lean",
+      "bytes": 7557,
+      "sha256": "0a4c74b6eec5fcc93c4675a215b5e866d9b88e247b273c6dc0b2f3f44bd1ae1a",
+      "git_blob_sha": "f25cbed8073c6287dc0437b06c9d5d3d52c180bd"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticPrefixEncoding.lean",
+      "local": "native-weighted-law/NativeQuadraticPrefixEncoding.lean",
+      "bytes": 6231,
+      "sha256": "a5d8f008a4059c60531025e7751619eac0644601deeacafa674cebbd93232a44",
+      "git_blob_sha": "44de2a67e1235ef764e829fe1ee695f10e85efeb"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticPrefixFidelity.lean",
+      "local": "native-weighted-law/NativeQuadraticPrefixFidelity.lean",
+      "bytes": 1262,
+      "sha256": "482c7bc15ec49b787ea14e50cfb0d5732be0d14dc1fa832813c2146fc15151fb",
+      "git_blob_sha": "ca18e05a428d1f1d564b3111b20da68baed66408"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticPublicWire.lean",
+      "local": "native-weighted-law/NativeQuadraticPublicWire.lean",
+      "bytes": 3732,
+      "sha256": "3f89bdbba34dc4f3850e752d85bd387cba3d39ccf963298bab7914f76f1d4f1e",
+      "git_blob_sha": "f631f302fe83b705fb05577a5cf572651e255eac"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRegistry.lean",
+      "local": "native-weighted-law/NativeQuadraticRegistry.lean",
+      "bytes": 5269,
+      "sha256": "9f714a112ec85450701663f1ba25d32d47804269fc96fac8c973d1759b67a0bb",
+      "git_blob_sha": "26c4982637afde3f21fbb53fde0c09bdc660b97b"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRegistryAdapter.lean",
+      "local": "native-weighted-law/NativeQuadraticRegistryAdapter.lean",
+      "bytes": 4297,
+      "sha256": "f6109bb28feef05b9897b076665b53243a0e469031c8b0b21a26f5e380a32ff9",
+      "git_blob_sha": "0df39615aa67f28c4bafa63e678c00f6d34d658e"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRegistryCompiler.lean",
+      "local": "native-weighted-law/NativeQuadraticRegistryCompiler.lean",
+      "bytes": 3759,
+      "sha256": "088cfdd4676d3d56506d0ea3697b3c9e1b7617ede21f42006e3cd83db2d63d1e",
+      "git_blob_sha": "2ec8508ddffac227a17379b95c35fb10d6cdd5d5"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRegistryModel.lean",
+      "local": "native-weighted-law/NativeQuadraticRegistryModel.lean",
+      "bytes": 7538,
+      "sha256": "5e216dd9920163323d0b901d0f3c3d1788f2b6014e84ad8dcca504c13364f003",
+      "git_blob_sha": "28dfc576df3afaef1a581ad57e9626284ebd5785"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRegistryNormalization.lean",
+      "local": "native-weighted-law/NativeQuadraticRegistryNormalization.lean",
+      "bytes": 16447,
+      "sha256": "4f85f1f720c5e7d85c74c5978304e25519f1b4e7e20875f9c0021bf16f1ab4f6",
+      "git_blob_sha": "098816be4b0b2d9ec54542f5f90f5cb130ab7220"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRootCode.lean",
+      "local": "native-weighted-law/NativeQuadraticRootCode.lean",
+      "bytes": 11425,
+      "sha256": "02a7847f5761d7c369145ac0095b9238d7837643bd38b3d46b3ca94d4a462877",
+      "git_blob_sha": "bd04343bfa3071fff803daa8d62de0a0fd23faf3"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRootCoordinates.lean",
+      "local": "native-weighted-law/NativeQuadraticRootCoordinates.lean",
+      "bytes": 5307,
+      "sha256": "f264f38bbf826f72113c834208bcae0c4ed2309bba8a8c816905746745ff8dea",
+      "git_blob_sha": "9b9b8e250aa1d65cb67d785aab89a350433ab8c8"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRootReady.lean",
+      "local": "native-weighted-law/NativeQuadraticRootReady.lean",
+      "bytes": 3132,
+      "sha256": "e2337ed03b45e10abfbc343f9ddf88a4b4b4c53becfd0a7bcf64fca4154549ec",
+      "git_blob_sha": "4c46bed8ce18b205f7c8dc9d8bcf05386e77a267"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRootRuntime.lean",
+      "local": "native-weighted-law/NativeQuadraticRootRuntime.lean",
+      "bytes": 5998,
+      "sha256": "58882df930e1506bc9682814dabab7b3e6e73138cecef3a39bdc469dc2904f93",
+      "git_blob_sha": "084483edf66441815fbcf59df254726c86faaebd"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticRowRegistry.lean",
+      "local": "native-weighted-law/NativeQuadraticRowRegistry.lean",
+      "bytes": 4002,
+      "sha256": "b230b0ebd034b194bf45030b73c4b2e0a1272f5a5f41a6413ad70fe748fef543",
+      "git_blob_sha": "1f564a2766735aff7233914a17326efb089102d9"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticSampleOccurrences.lean",
+      "local": "native-weighted-law/NativeQuadraticSampleOccurrences.lean",
+      "bytes": 7506,
+      "sha256": "429436bd489c8e033514b63228cd7be49fa30749448a9d60511bfd95684e2e95",
+      "git_blob_sha": "bf287800f4e32e3cfd66a0ebdb4257710daa5ca9"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticScopedWire.lean",
+      "local": "native-weighted-law/NativeQuadraticScopedWire.lean",
+      "bytes": 1750,
+      "sha256": "56f13c738e2892a9d167819c3f40191e6c23bf3fe1bb7264a9bcc5117a72787b",
+      "git_blob_sha": "d4e6f06a382feccd8619b584759c54c1e7154901"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticSyntax.lean",
+      "local": "native-weighted-law/NativeQuadraticSyntax.lean",
+      "bytes": 11487,
+      "sha256": "ddba2b7b9b24fbbde07fb58f83ce8a8db71b718fbf9c77ea38c98599d4e9495e",
+      "git_blob_sha": "2504d2385b3151a2bd5763cee12ecd91f6d09633"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticTile.lean",
+      "local": "native-weighted-law/NativeQuadraticTile.lean",
+      "bytes": 14161,
+      "sha256": "1e1c9e6c0f253a080bb96b17a199b58ae6524827c2824561f3f94144fd7e8f0a",
+      "git_blob_sha": "cc2e54d4402404c92fd8c0a2155fa40758a4cd5f"
+    },
+    {
+      "path": "halting-lcs/native-weighted-law/NativeQuadraticWire.lean",
+      "local": "native-weighted-law/NativeQuadraticWire.lean",
+      "bytes": 3021,
+      "sha256": "dfb1d7e8636cd88e363020939fe78c2bdf0a54af1a92405590f375dd6282c7b5",
+      "git_blob_sha": "f496b12ae718df8b740dc73b5fb8d82a0e184935"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracial.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracial.lean",
+      "bytes": 11663,
+      "sha256": "7c864d40660768c57bbb4cced8824920e29a3bb15f967a64c816755d212dde65",
+      "git_blob_sha": "7ec2d578c0a62a9f99cec47d4a0f1cc838948076"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelCompleteness.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelCompleteness.lean",
+      "bytes": 7040,
+      "sha256": "c087c6084595a75c45f37b1c558760994bc6e788d88a943d0e1e25fbb94657c5",
+      "git_blob_sha": "b79d1857ee99bcdbba0af3f22d8592f0f2442c56"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelConcrete.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelConcrete.lean",
+      "bytes": 8642,
+      "sha256": "472ce71449289c01cca8f069ba2dc7ab1c03197993eb035c45e0eaa1af51ab04",
+      "git_blob_sha": "8a944f371bb23564345d6191a17dd77926f44ad0"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelCorrection.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelCorrection.lean",
+      "bytes": 5514,
+      "sha256": "139f560ef5f8de9157d4d2a14356652df6d85093e50c9c7432a7f6b53cf1825b",
+      "git_blob_sha": "4d434ee29fff4f409cb64b96ad9efdd0900af80b"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelLineWiring.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialKernelLineWiring.lean",
+      "bytes": 2292,
+      "sha256": "cf13d2571950f2aba6a4dbe12713e8b4eba3cd5d3f241f6bbbf068887da37377",
+      "git_blob_sha": "2f35fcf019f7705ee462607c0338260408373b20"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialVector.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialVector.lean",
+      "bytes": 5685,
+      "sha256": "cd908b02ceece1320dd5b96cd2ef49b5e50065456996096563244b42c0213b78",
+      "git_blob_sha": "5e2c3c8233edcde6247f26420d6bbad525c027d5"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialVectorGeneral.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialVectorGeneral.lean",
+      "bytes": 8336,
+      "sha256": "6e836eae840d66532966fac09582e23f259c49b03a0bf90ac0fa03fd9c69b7b1",
+      "git_blob_sha": "0b7040502dc256755562a5a85ddf29fc3893080c"
+    },
+    {
+      "path": "halting-lcs/prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialWeightedBit.lean",
+      "local": "prior/formal/Papers/LowTotalDegree/BCSHalting/HaltingLCSRevisedTracialWeightedBit.lean",
+      "bytes": 10587,
+      "sha256": "961c99188bf239dd6ea24be695264b80a4f03c3bfa2e6b4ac3b485669fd1510f",
+      "git_blob_sha": "73e210ecfa0bdca93c885459a0299ca6f767a2c5"
+    },
+    {
+      "path": "halting-lcs/lakefile.toml",
+      "local": "lakefile.toml",
+      "bytes": 41725,
+      "sha256": "55eea3552c1f0882e05cdfd399029cafc36c5a6ef60e6159e9ce19fa32e93602",
+      "git_blob_sha": "465fd6f9392b81059faa0980c344f4216471d614"
+    },
+    {
+      "path": "halting-lcs/README.md",
+      "local": "README.md",
+      "bytes": 6621,
+      "sha256": "fc076c26c9d8fa4160de85db7bee6d3eaab13e221b31bf91e3ec8b25ff07ff3d",
+      "git_blob_sha": "5131aea7ff72164a2cc65c535e1d36139e17f057"
+    },
+    {
+      "path": "halting-lcs/OPTIMIZATION_LOG.md",
+      "local": "OPTIMIZATION_LOG.md",
+      "bytes": 49668,
+      "sha256": "3fc3a0261d5e9c022b8af103ab07427c814cf2e6493e842f4fdbbcc4da21e879",
+      "git_blob_sha": "67535fb0c61da28f6adca671d012d2c8cd472d87"
+    },
+    {
+      "path": "halting-lcs/REVISED_VERIFICATION.md",
+      "local": "REVISED_VERIFICATION.md",
+      "bytes": 9950,
+      "sha256": "221eba0f9d83f5ebeee9ca782a74fe1fc104ecf899d5be3f8da2415cd1d7a881",
+      "git_blob_sha": "5116860bfd2c4d8171a031c7fc122703a2cc30fd"
+    },
+    {
+      "path": "halting-lcs/REVISION_COMPARISON.md",
+      "local": "REVISION_COMPARISON.md",
+      "bytes": 10646,
+      "sha256": "a1af735f4bc6fbaaff1361f244e72633abbf87e2a478155339b95c31cb714aa1",
+      "git_blob_sha": "e8ad5e578275d792b842746e3432501d0d2b83d2"
+    },
+    {
+      "path": "halting-lcs/REVISED_REPLAY.md",
+      "local": "REVISED_REPLAY.md",
+      "bytes": 2809,
+      "sha256": "76a2c78e42b6704f9423b8eb2ac2b52bf1f2183da49cafc603f24f62e5669481",
+      "git_blob_sha": "289802dcf04d9ee3ab0c213c78715fe94d065efa"
+    },
+    {
+      "path": "halting-lcs/REVISED_TARGETS.txt",
+      "local": "REVISED_TARGETS.txt",
+      "bytes": 1448,
+      "sha256": "c2432155a3572f9ab971acf5c7504c1eff99f79a19fc5faf5eee4ac6e009e400",
+      "git_blob_sha": "019f2e9a0e6e271316fbf6101196a1fee20bab69"
+    },
+    {
+      "path": "halting-lcs/REVISED_ENDPOINTS.json",
+      "local": "REVISED_ENDPOINTS.json",
+      "bytes": 7749,
+      "sha256": "6ac1e908e5cbe60060097128208e86461a03e9b66ce30fff759974cb67c6d3b4",
+      "git_blob_sha": "317f31a231c286f43466cce8c2ddcca54cd0977f"
+    },
+    {
+      "path": "halting-lcs/REVISED_ENDPOINT_AXIOMS.json",
+      "local": "REVISED_ENDPOINT_AXIOMS.json",
+      "bytes": 29459,
+      "sha256": "762dba06ca858eb2b197b9fe9a5b5253690e8c7f996e495e05849b74e6335523",
+      "git_blob_sha": "99dd516c4c5e126af574a9ce198c1f8b1d6d2aac"
+    },
+    {
+      "path": "halting-lcs/REVISED_BUILD_AND_AXIOMS.log",
+      "local": "REVISED_BUILD_AND_AXIOMS.log",
+      "bytes": 16950,
+      "sha256": "1d9b71cbf6cb42833f153baa9b91eba285888a1ad1ec52ee95f35a48a42c4884",
+      "git_blob_sha": "5e1a89f0505a21f92e3a4d4acfe045c936c70d36"
+    },
+    {
+      "path": "halting-lcs/REVISED_SOURCE_SHA256SUMS",
+      "local": "REVISED_SOURCE_SHA256SUMS",
+      "bytes": 29172,
+      "sha256": "d96e89c08ab0ad7b2cdbe765ed876e9e6a382567c26f154cc5ab7ad6ecd53927",
+      "git_blob_sha": "0cd2acaa4f467d2801f101582caa9c9f6a9b0591"
+    }
+  ]
+}

@@ -1,0 +1,924 @@
+{
+  "pass_all": true,
+  "modules": {
+    "NativeRevisionQuadraticFinal": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised",
+        "HaltingLCS.NativeRevisionQuadraticFinal.linmip_halting",
+        "HaltingLCS.NativeRevisionQuadraticFinal.all_counts_completeness",
+        "HaltingLCS.NativeRevisionQuadraticFinal.exact_output_count",
+        "HaltingLCS.NativeRevisionQuadraticFinal.weighted_presentation_revised",
+        "HaltingLCS.NativeRevisionQuadraticFinal.recognizable_words",
+        "HaltingLCS.NativeRevisionQuadraticFinal.syntax_pairs",
+        "HaltingLCS.NativeRevisionQuadraticFinal.explicit_machine_tables"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.linmip_halting": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.all_counts_completeness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.exact_output_count": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.weighted_presentation_revised": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.recognizable_words": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.syntax_pairs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.explicit_machine_tables": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionQuadraticFinal.log"
+    },
+    "NativeRevisionQuadraticDecision": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeGridFeasibility.LiteralWire.quadratic_binary_wire_re_complete_poly"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeGridFeasibility.LiteralWire.quadratic_binary_wire_re_complete_poly": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionQuadraticDecision.log"
+    },
+    "NativeRevisionQuadraticMIPComplete": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeAdaptiveTranscript.quadratic_mipStar_eq_RE",
+        "HaltingLCS.NativeAdaptiveTranscript.quadratic_oneRound_mipStar_eq_RE"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeAdaptiveTranscript.quadratic_mipStar_eq_RE": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeAdaptiveTranscript.quadratic_oneRound_mipStar_eq_RE": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionQuadraticMIPComplete.log"
+    },
+    "NativeRevisionGroupQuadratic": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionGroupQuadratic.marked_group_re_complete_three",
+        "HaltingLCS.NativeRevisionGroupQuadratic.finite_marked_group_re_complete_three"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionGroupQuadratic.marked_group_re_complete_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionGroupQuadratic.finite_marked_group_re_complete_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionGroupQuadratic.log"
+    },
+    "NativeRevisionOperatorQuadratic": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionOperator.operator_of_witness",
+        "HaltingLCS.NativeRevisionOperator.quadratic_operator_correct",
+        "HaltingLCS.NativeRevisionOperator.quadratic_operators_polytime",
+        "HaltingLCS.NativeRevisionOperator.quadratic_operators_explicit_tables"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionOperator.operator_of_witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionOperator.quadratic_operator_correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionOperator.quadratic_operators_polytime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionOperator.quadratic_operators_explicit_tables": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionOperatorQuadratic.log"
+    },
+    "NativeRevisionConsequencesActualTrace": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionConsequencesActualTrace.actual_quadratic_trilinear"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionConsequencesActualTrace.actual_quadratic_trilinear": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionConsequencesActualTrace.log"
+    },
+    "NativeRevisionConsequencesActualQC": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionConsequencesActualQC.actual_quadratic_every_output_commuting"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionConsequencesActualQC.actual_quadratic_every_output_commuting": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionConsequencesActualQC.log"
+    },
+    "NativeRevisionConsequencesActualGrowth": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionConsequencesActualGrowth.actual_quadratic_eventual_growth"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionConsequencesActualGrowth.actual_quadratic_eventual_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionConsequencesActualGrowth.log"
+    },
+    "NativeRevisionConsequencesTraceEmitHamming": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionConsequencesTraceEmitHamming.emitted_permutation_hamming"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionConsequencesTraceEmitHamming.emitted_permutation_hamming": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionConsequencesTraceEmitHamming.log"
+    },
+    "NativeRevisionConsequencesTraceCompactSigned": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionConsequencesTraceCompactSigned.compileCompactFinal_positive_signed"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionConsequencesTraceCompactSigned.compileCompactFinal_positive_signed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionConsequencesTraceCompactSigned.log"
+    },
+    "NativeRevisionAffineBarrier": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionAffineBarrier.scalar_iff",
+        "HaltingLCS.NativeRevisionAffineBarrier.decidable_feasibility",
+        "HaltingLCS.NativeRevisionAffineBarrier.no_affine_reduction"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionAffineBarrier.scalar_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionAffineBarrier.decidable_feasibility": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionAffineBarrier.no_affine_reduction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionAffineBarrier.log"
+    },
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracial": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracial.polynomial_decoder"
+      ],
+      "axioms": {
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracial.polynomial_decoder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "Papers_LowTotalDegree_BCSHalting_HaltingLCSRevisedTracial.log"
+    },
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVector": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVector.predictable_vector_parameterized"
+      ],
+      "axioms": {
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVector.predictable_vector_parameterized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "Papers_LowTotalDegree_BCSHalting_HaltingLCSRevisedTracialVector.log"
+    },
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialWeightedBit": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "Papers.LowTotalDegree.BCSHalting.CVY.Weighted.Revised.soundness"
+      ],
+      "axioms": {
+        "Papers.LowTotalDegree.BCSHalting.CVY.Weighted.Revised.soundness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "Papers_LowTotalDegree_BCSHalting_HaltingLCSRevisedTracialWeightedBit.log"
+    },
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernelCompleteness": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernel.honest_legal"
+      ],
+      "axioms": {
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialKernel.honest_legal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "Papers_LowTotalDegree_BCSHalting_HaltingLCSRevisedTracialKernelCompleteness.log"
+    },
+    "NativeRevisionConsequencesActualHamming": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionConsequencesActualHamming.actual_quadratic_hamming"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionConsequencesActualHamming.actual_quadratic_hamming": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionConsequencesActualHamming.log"
+    },
+    "NativeRevisionNoUpperCertificates": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionNoUpperCertificates.no_complete_trace_upper_certificates"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionNoUpperCertificates.no_complete_trace_upper_certificates": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionNoUpperCertificates.log"
+    },
+    "NativeRevisionGroupActualGrowth": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionGroupActualGrowth.actual_group_and_permutation_growth",
+        "HaltingLCS.NativeRevisionGroupActualGrowth.actual_group_order_growth",
+        "HaltingLCS.NativeRevisionGroupActualGrowth.actual_permutation_degree_growth"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionGroupActualGrowth.actual_group_and_permutation_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionGroupActualGrowth.actual_group_order_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionGroupActualGrowth.actual_permutation_degree_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionGroupActualGrowth.log"
+    },
+    "NativeRevisionQuadraticMIP": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionQuadraticMIP.cor_mip_short_protocol",
+        "HaltingLCS.NativeRevisionQuadraticMIP.lower_gap_protocol",
+        "HaltingLCS.NativeRevisionQuadraticMIP.re_subset_mipStarOneRoundConstantGap",
+        "HaltingLCS.NativeRevisionQuadraticMIP.re_subset_mipStarOneRound"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionQuadraticMIP.cor_mip_short_protocol": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticMIP.lower_gap_protocol": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticMIP.re_subset_mipStarOneRoundConstantGap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticMIP.re_subset_mipStarOneRound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionQuadraticMIP.log"
+    },
+    "NativeRevisionUnamplified": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionUnamplified.base_of_witness",
+        "HaltingLCS.NativeRevisionUnamplified.cor_algorithm"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionUnamplified.base_of_witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionUnamplified.cor_algorithm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionUnamplified.log"
+    },
+    "NativeRevisionTighterGap": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTighterGap.value_le_9134",
+        "HaltingLCS.NativeRevisionTighterGap.all_large_repetitions",
+        "HaltingLCS.NativeRevisionTighterGap.all_large_literal_comparison"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTighterGap.value_le_9134": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTighterGap.all_large_repetitions": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTighterGap.all_large_literal_comparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTighterGap.log"
+    },
+    "NativeRevisionArbitraryRepetition": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionArbitraryRepetition.all_large_repetitions_below",
+        "HaltingLCS.NativeRevisionArbitraryRepetition.all_large_simultaneous"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionArbitraryRepetition.all_large_repetitions_below": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionArbitraryRepetition.all_large_simultaneous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionArbitraryRepetition.log"
+    },
+    "NativeRevisionProgramSyntax": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionProgramSyntax.binaryHALT_re",
+        "HaltingLCS.NativeRevisionProgramSyntax.exact_at",
+        "HaltingLCS.NativeRevisionProgramSyntax.malformed"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionProgramSyntax.binaryHALT_re": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionProgramSyntax.exact_at": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionProgramSyntax.malformed": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionProgramSyntax.log"
+    },
+    "NativeQuadraticFiniteModel": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeQuadratic.marker_wordEval_agrees",
+        "HaltingLCS.NativeQuadratic.finite_model"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeQuadratic.marker_wordEval_agrees": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeQuadratic.finite_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeQuadraticFiniteModel.log"
+    },
+    "NativeQuadraticEndToEndEvidence": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeQuadraticEndToEndEvidence.evidence"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeQuadraticEndToEndEvidence.evidence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeQuadraticEndToEndEvidence.log"
+    },
+    "NativeQuadraticJoinedCompiler": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeQuadraticJoinedCompiler.outputData_polytime",
+        "HaltingLCS.NativeQuadraticJoinedCompiler.outputData_exact"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeQuadraticJoinedCompiler.outputData_polytime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeQuadraticJoinedCompiler.outputData_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeQuadraticJoinedCompiler.log"
+    },
+    "NativeQuadraticAnalyticSeparation": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeQuadraticAnalytic.uniform_quadratic_separation",
+        "HaltingLCS.NativeQuadraticAnalytic.quadratic_joint_positive"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeQuadraticAnalytic.uniform_quadratic_separation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeQuadraticAnalytic.quadratic_joint_positive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeQuadraticAnalyticSeparation.log"
+    },
+    "NativeRevisionOperatorActive": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionOperator.active_operator_gap",
+        "HaltingLCS.NativeRevisionOperator.operator_gap_pos",
+        "HaltingLCS.NativeRevisionOperator.active_operator_promise"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionOperator.active_operator_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionOperator.operator_gap_pos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionOperator.active_operator_promise": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionOperatorActive.log"
+    },
+    "NativeRevisionGroupGrowthCore": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionGroupSplit.positive_fixedpointfree_permutation",
+        "HaltingLCS.NativeRevisionGroupSplit.eventual_group_and_perm_growth"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionGroupSplit.positive_fixedpointfree_permutation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionGroupSplit.eventual_group_and_perm_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionGroupGrowthCore.log"
+    },
+    "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral.predictable_table",
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral.predictable_vector_parameterized"
+      ],
+      "axioms": {
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral.predictable_table": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Papers.LowTotalDegree.BCSHalting.HaltingLCSRevisedTracialVectorGeneral.predictable_vector_parameterized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "Papers_LowTotalDegree_BCSHalting_HaltingLCSRevisedTracialVectorGeneral.log"
+    },
+    "NativeRevisionProofRouteAudit": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised",
+        "HaltingLCS.NativeAdaptiveTranscript.quadratic_mipStar_eq_RE",
+        "HaltingLCS.NativeRevisionQuadraticMIP.cor_mip_short_protocol"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeAdaptiveTranscript.quadratic_mipStar_eq_RE": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticMIP.cor_mip_short_protocol": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionProofRouteAudit.log"
+    },
+    "NativeRevisionQuadraticCore": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised",
+        "HaltingLCS.NativeRevisionQuadraticFinal.linmip_halting",
+        "HaltingLCS.NativeRevisionQuadraticFinal.all_counts_completeness",
+        "HaltingLCS.NativeRevisionQuadraticFinal.exact_output_count",
+        "HaltingLCS.NativeRevisionQuadraticFinal.weighted_presentation_revised"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.linmip_halting": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.all_counts_completeness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.exact_output_count": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionQuadraticFinal.weighted_presentation_revised": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionQuadraticCore.log"
+    },
+    "NativeRevisionCoreProofRouteAudit": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionQuadraticFinal.theorem_1_revised": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionCoreProofRouteAudit.log"
+    },
+    "NativeRevisionTracialField": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTracialField.cvy_field",
+        "HaltingLCS.NativeRevisionTracialField.kernel_field"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTracialField.cvy_field": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTracialField.kernel_field": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTracialField.log"
+    },
+    "NativeRevisionTracialKernelFieldSetup": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.selected",
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.setup_polytime",
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.field_condition"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.selected": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.setup_polytime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Kernel.field_condition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTracialKernelFieldSetup.log"
+    },
+    "NativeRevisionTracialFieldSetup": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Bit.selected",
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Bit.modulus_polytime"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Bit.selected": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTracialFieldSetup.Bit.modulus_polytime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTracialFieldSetup.log"
+    },
+    "NativeRevisionTracialLineInventory": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTracialLineInventory.lineList_polytime",
+        "HaltingLCS.NativeRevisionTracialLineInventory.lineList_exact"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTracialLineInventory.lineList_polytime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "HaltingLCS.NativeRevisionTracialLineInventory.lineList_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTracialLineInventory.log"
+    },
+    "NativeRevisionTracialCVYInventory": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTracialCVYInventory.geometry_polytime"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTracialCVYInventory.geometry_polytime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTracialCVYInventory.log"
+    },
+    "NativeRevisionTracialCVYDenseLocations": {
+      "status": "pass",
+      "returncode": 0,
+      "expected": [
+        "HaltingLCS.NativeRevisionTracialCVYDenseLocations.nativeLocations_exact"
+      ],
+      "axioms": {
+        "HaltingLCS.NativeRevisionTracialCVYDenseLocations.nativeLocations_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "missing": [],
+      "unexpected": {},
+      "log": "NativeRevisionTracialCVYDenseLocations.log"
+    }
+  },
+  "endpoint_count": 82
+}
